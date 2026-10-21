@@ -55,6 +55,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/"/>
   </url>
   <url>
+    <loc>https://paleodex.co/blog/how-terror-birds-lost-the-hinge</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/how-terror-birds-lost-the-hinge</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://paleodex.co/blog/did-raptors-hunt-in-packs</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1575,5 +1587,95 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/borealopelta-last-meal"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/borealopelta-last-meal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/borealopelta-last-meal"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/blog/what-killed-lyuba-the-baby-mammoth</loc>
+    <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/what-killed-lyuba-the-baby-mammoth"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/what-killed-lyuba-the-baby-mammoth"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/what-killed-lyuba-the-baby-mammoth"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/what-killed-lyuba-the-baby-mammoth</loc>
+    <lastmod>2026-10-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/what-killed-lyuba-the-baby-mammoth"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/what-killed-lyuba-the-baby-mammoth"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/what-killed-lyuba-the-baby-mammoth"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/blog/why-were-these-trilobites-lined-up</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/why-were-these-trilobites-lined-up"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/why-were-these-trilobites-lined-up"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/why-were-these-trilobites-lined-up"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/why-were-these-trilobites-lined-up</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/why-were-these-trilobites-lined-up"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/why-were-these-trilobites-lined-up"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/why-were-these-trilobites-lined-up"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/blog/how-do-you-find-a-buried-crater</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/how-do-you-find-a-buried-crater"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/how-do-you-find-a-buried-crater"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/how-do-you-find-a-buried-crater"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/how-do-you-find-a-buried-crater</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/how-do-you-find-a-buried-crater"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/how-do-you-find-a-buried-crater"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/how-do-you-find-a-buried-crater"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/blog/could-you-outrun-a-t-rex</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/could-you-outrun-a-t-rex"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/could-you-outrun-a-t-rex"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/could-you-outrun-a-t-rex"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/could-you-outrun-a-t-rex</loc>
+    <lastmod>2026-10-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/could-you-outrun-a-t-rex"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/could-you-outrun-a-t-rex"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/could-you-outrun-a-t-rex"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/blog/what-had-sabre-teeth-before-the-dinosaurs</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/blog/what-had-sabre-teeth-before-the-dinosaurs</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/what-had-sabre-teeth-before-the-dinosaurs"/>
   </url>
 </urlset>

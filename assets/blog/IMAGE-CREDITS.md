@@ -452,3 +452,129 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 - **Author:** Caleb M. Brown, David R. Greenwood, Jessica E. Kalyniuk, Dennis R. Braman, Donald M. Henderson, Cathy L. Greenwood &amp; James F. Basinger
 - **Licence:** CC BY 4.0
 - **Source:** Wikimedia Commons — `File:Borealopelta preserved abdominal mass.jpg`
+
+## t-rex-trix-mount.jpg
+- **Post:** `/blog/could-you-outrun-a-t-rex` and `/es/blog/could-you-outrun-a-t-rex`
+- **Subject:** the mounted *Tyrannosaurus rex* known as Trix (RGM.792000), on display at Naturalis, Leiden, in full left profile. Resized to 1800&nbsp;px wide from the Commons original; nothing cropped.
+- **Author:** AbstractionBlue
+- **Licence:** CC BY 4.0
+- **Source:** Wikimedia Commons — `File:Trix Trex.jpg`
+
+## t-rex-sellers-2017-model.jpg
+- **Post:** `/blog/could-you-outrun-a-t-rex` and `/es/blog/could-you-outrun-a-t-rex`
+- **Subject:** figure 2 of Sellers et al. 2017 &mdash; a snapshot from GaitSym2016 showing the details of the computer model (muscle paths in red, joints in blue) used to test whether the skeleton could carry running loads. Used at the published resolution, uncropped and unedited.
+- **Author:** W.I. Sellers, S.B. Pond, C.A. Brassey, P.L. Manning &amp; K.T. Bates
+- **Licence:** CC BY 4.0
+- **Source:** PeerJ 5:e3420, DOI 10.7717/peerj.3420 (file retrieved from PMC5518979; peerj.com returns 403)
+
+## trilobites-ampyx-linear-clusters.jpg
+- **Post:** `/blog/why-were-these-trilobites-lined-up` and `/es/blog/why-were-these-trilobites-lined-up`
+- **Subject:** figure 2 of Vannier et al. 2019 &mdash; linear clusters of *Ampyx priscus* from the Fezouata Shale, Morocco: two light photographs (outer panels) and three interpretive line drawings (inner panels), the drawings numbering each individual and tracing the row with a blue profile line. Resized to 1800&nbsp;px wide; nothing cropped.
+- **Author:** J. Vannier, M. Vidal, R. Marchant, K. El Hariri, K. Kouraiss, B. Pittet, A. El Albani, A. Mazurier &amp; E. Martin
+- **Licence:** CC BY 4.0
+- **Source:** *Scientific Reports* 9:14941, DOI 10.1038/s41598-019-51012-3 (figures taken at full resolution from the publisher)
+
+## trilobites-ampyx-priscus-spines.jpg
+- **Post:** `/blog/why-were-these-trilobites-lined-up` and `/es/blog/why-were-these-trilobites-lined-up`
+- **Subject:** panel b of figure 1 of Vannier et al. 2019 &mdash; two *Ampyx priscus* showing the glabellar spine (gls) and the genal spines (ges), with the paper's own lettering intact. Cropped from the full figure to the single panel; not otherwise edited.
+- **Author:** J. Vannier, M. Vidal, R. Marchant, K. El Hariri, K. Kouraiss, B. Pittet, A. El Albani, A. Mazurier &amp; E. Martin
+- **Licence:** CC BY 4.0
+- **Source:** *Scientific Reports* 9:14941, DOI 10.1038/s41598-019-51012-3 (figures taken at full resolution from the publisher)
+
+## trilobites-fezouata-storm-layers.jpg
+- **Post:** `/blog/why-were-these-trilobites-lined-up` and `/es/blog/why-were-these-trilobites-lined-up`
+- **Subject:** panel c of figure 3 of Vannier et al. 2019 &mdash; a polished section through one of the cluster-bearing slabs, part and counterpart, showing unbroken horizontal laminae. Cropped from the full figure to the single panel; not otherwise edited.
+- **Author:** J. Vannier, M. Vidal, R. Marchant, K. El Hariri, K. Kouraiss, B. Pittet, A. El Albani, A. Mazurier &amp; E. Martin
+- **Licence:** CC BY 4.0
+- **Source:** *Scientific Reports* 9:14941, DOI 10.1038/s41598-019-51012-3 (figures taken at full resolution from the publisher)
+
+## chicxulub-gravity-map-boreholes.jpg
+- **Post:** `/blog/how-do-you-find-a-buried-crater` and `/es/blog/how-do-you-find-a-buried-crater`
+- **Subject:** the gravity field over the north-western Yucatán with the PEMEX exploration boreholes marked (C1, S1, Y6 among them) and a black circle drawn at roughly 180 km. Used whole; not cropped or otherwise edited.
+- **Author:** David A. Kring
+- **Licence:** &copy; Lunar and Planetary Institute &mdash; all rights reserved, used credited. ⚠️ NOT a free licence. The LPI page states it was produced "for academic use in a classroom" and that any other use "requires permission of David A. Kring and the LPI". It ships under the operator's standing fair-use position (PIPELINE rule 4) and was flagged at the review gate.
+- **Source:** Lunar and Planetary Institute, *Chicxulub Impact Event: Discovering the Impact Site* — https://www.lpi.usra.edu/science/kring/Chicxulub/discovery/
+
+## chicxulub-gravity-gradient.jpg
+- **Post:** `/blog/how-do-you-find-a-buried-crater` and `/es/blog/how-do-you-find-a-buried-crater`
+- **Subject:** the horizontal gradient of the Bouguer gravity anomaly over the Chicxulub structure, showing the semicircular arc. Used whole; not cropped or otherwise edited.
+- **Author:** No individual author named. Traced to the MIAC / Université du Québec à Chicoutimi Chicxulub page via the Internet Archive.
+- **Licence:** Public domain (PD-ineligible). ⚠️ The public-domain status rests on the uploader's "ineligible for copyright" assertion on the Commons file page, not on a release by MIAC. Recorded rather than relied on silently.
+- **Source:** Wikimedia Commons, `File:Chicxulub-Anomaly-Grav-3.jpg`
+
+## chicxulub-shocked-quartz-yucatan6.jpg
+- **Post:** `/blog/how-do-you-find-a-buried-crater` and `/es/blog/how-do-you-find-a-buried-crater`
+- **Subject:** a shocked quartz crystal from the Yucatán-6 exploration borehole in cross-polarised light, one of the microscopic images shown at the 1991 Lunar and Planetary Science Conference. The parallel sets crossing the grain are planar deformation features. Used whole; not cropped or otherwise edited. **This is the real sample** — free shocked-quartz photographs exist on Commons but every one is from a different crater, and a lookalike under this claim would be a substitution.
+- **Author:** David A. Kring
+- **Licence:** &copy; Lunar and Planetary Institute &mdash; all rights reserved, used credited. ⚠️ NOT a free licence; same terms and the same standing fair-use position as the gravity map above.
+- **Source:** Lunar and Planetary Institute, *Chicxulub Impact Event: Discovering the Impact Site* — https://www.lpi.usra.edu/science/kring/Chicxulub/discovery/
+
+## terror-bird-skull-kelenken.jpg
+- **Post:** `/blog/how-terror-birds-lost-the-hinge` and `/es/blog/how-terror-birds-lost-the-hinge`
+- **Subject:** the skull and first cervical vertebrae of the terror bird *Kelenken guillermoi*, in left lateral view against a plain grey ground. Downscaled to 1800 px wide for the web; not cropped or otherwise edited.
+- **Author:** Rjcastillo
+- **Licence:** CC BY-SA 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Esqueleto_Kelenken_guillermoi.jpg
+
+## terror-bird-phorusrhacos-holotype-1891.jpg
+- **Subject:** Moreno & Mercerat's 1891 lithographic plate of the *Phorusrhacos longissimus* holotype mandible — the first time the specimen Florentino Ameghino described in 1887 was figured. Downscaled to 1800 px tall for the web.
+- **Author:** Francisco Moreno, Alcides Mercerat
+- **Licence:** Public domain
+- **Source:** Wikimedia Commons
+
+## terror-bird-seriema-skull-flexion-zones.jpg
+- **Subject:** panel B of Figure 3 — a CT reconstruction of the skull of a living red-legged seriema, *Cariama cristata*, with its three cranial flexion zones boxed and enlarged. **A crop of one panel from a three-panel figure;** nothing inside the panel is altered.
+- **Author:** Federico J. Degrange, Claudia P. Tambussi, Lawrence M. Witmer
+- **Licence:** CC BY 4.0
+- **Source:** *Fossil Studies* 3(3):12 — https://doi.org/10.3390/fossils3030012
+
+## terror-bird-andalgalornis-fused-zones.jpg
+- **Subject:** panel C of the same Figure 3 — the equivalent regions in the terror bird *Andalgalornis steulleti*, thickened and fused, numbered 1–3. **A crop of one panel from a three-panel figure;** nothing inside the panel is altered.
+- **Author:** Federico J. Degrange, Claudia P. Tambussi, Lawrence M. Witmer
+- **Licence:** CC BY 4.0
+- **Source:** *Fossil Studies* 3(3):12 — https://doi.org/10.3390/fossils3030012
+
+## terror-bird-phorusrhacine-skulls.jpg
+- **Subject:** lateral views of four phorusrhacid skulls — *Kelenken guillermoi*, *Devincenzia pozzi*, *Phorusrhacos longissimus* and *Andalgalornis steulleti* — arranged on a simplified phylogeny. Used whole.
+- **Author:** Federico J. Degrange, Drew Eddy, Pablo Puerta, Julia Clarke
+- **Licence:** CC BY 4.0
+- **Source:** *Journal of Paleontology* 93(6):1221–1233 — https://doi.org/10.1017/jpa.2019.53
+
+## lyuba-mammoth-calf-hero.jpg
+- **Subject:** the woolly mammoth calf known as Lyuba, the most complete mammoth specimen known, in side view in her display case at the Royal BC Museum, Victoria. The real specimen, on loan from the Shemanovskiy Museum, Salekhard — not a cast. Used whole.
+- **Author:** Ruth Hartnup
+- **Licence:** CC BY 2.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Lyuba_the_mummified_baby_mammoth.jpg
+
+## lyuba-mammoth-calf-trunk.jpg
+- **Subject:** the head and trunk of the same specimen. **A crop of the image above;** nothing inside the frame is altered.
+- **Author:** Ruth Hartnup
+- **Licence:** CC BY 2.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Lyuba_the_mummified_baby_mammoth.jpg
+
+## lyuba-mammoth-calf-vivianite.jpg
+- **Subject:** a double-terminated vivianite crystal (4.0 × 1.7 × 1.7 cm) from the Tomokoni mine, Potosí, Bolivia. A specimen of the mineral found in the calf's airway, not a sample from the specimen itself. Used whole.
+- **Author:** Ivar Leidus
+- **Licence:** CC BY-SA 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Vivianite_-_Tomokoni_mine,_Cornelio_Saavedra_Province,_Potos%C3%AD,_Bolivia.jpg
+
+## sabre-teeth-inostrancevia-skull.jpg
+- **Post:** what-had-sabre-teeth-before-the-dinosaurs (EN + ES)
+- **Subject:** a mounted Inostrancevia alexandri skull and jaws (exhibition mount), side view. Used whole, resized.
+- **Author:** Tylwyth Eldar
+- **Licence:** CC BY-SA 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File%3ADinosauria_-_Inostrancevia_alexandri_01.jpg
+
+## sabre-teeth-gorgonops-skeleton.jpg
+- **Post:** what-had-sabre-teeth-before-the-dinosaurs (EN + ES)
+- **Subject:** SAM-PK-K10591, a nearly complete Gorgonops torvus skeleton in its block, Karoo Basin, South Africa; panel A of Bendel et al. 2023 (PeerJ 11:e15378), cropped to the photograph panel.
+- **Author:** Eva-Maria Bendel​, Christian F. Kammerer, Roger M. H. Smith, Jörg Fröbisch
+- **Licence:** CC BY 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File%3AThe_skeleton_of_specimen_SAM-PK-K10591_%28Gorgonops_torvus%29.png
+
+## sabre-teeth-thylacosmilus.jpg
+- **Post:** what-had-sabre-teeth-before-the-dinosaurs (EN + ES)
+- **Subject:** skull of Thylacosmilus, a South American sparassodont (a metatherian relative of marsupials), American Museum of Natural History. Used whole.
+- **Author:** Ryan Schwark
+- **Licence:** CC0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File%3AThylacosmilus_skull_at_AMNH.jpg
