@@ -31,3 +31,10 @@ BLOG-PUSH-PRIORITY.md
 BLOG_WORKFLOW.md
 indexing-url-list.txt
 tester-update-email.html
+
+# npm — the INSTALLED tree, never the manifest. `package.json` is tracked on purpose;
+# `node_modules/` is build input and has no business in a deploy. It matters more here
+# than in most repos for the reason given above: netlify.toml sets publish = ".", so
+# every committed file is publicly fetchable, and a committed dependency tree would be
+# served as part of the site.
+node_modules/
