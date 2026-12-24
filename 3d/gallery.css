@@ -159,4 +159,5 @@ h1:focus,h2:focus{outline:none}
   .mcard-name{font-size:16.5px}
   .also{margin-top:46px}
 }
+@media(max-width:350px){.logo-text{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img{transform:none}}
