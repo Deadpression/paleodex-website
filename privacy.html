@@ -2,12 +2,30 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSKCZMYS8"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-YXSKCZMYS8');
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
 </script>
 
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
@@ -127,11 +145,11 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 <main class="doc" data-lang="en">
   <div class="eyebrow">// FIELD MANUAL · DATA</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 3 July 2026 · Effective: 3 July 2026</p>
+  <p class="updated">Last updated: 24 December 2026 · Effective: 24 December 2026</p>
 
   <p class="lead">PaleoDex is built on a simple principle: everything is sourced, and nothing is hidden. That applies to your data too. This policy explains what personal data we collect, why, how we protect it, and the rights you have over it — written to meet the EU/UK GDPR, Chile's Law No. 19.628 as amended by Law No. 21.719, and recognized global best practice.</p>
 
-  <div class="callout"><strong>Plain-language summary.</strong> We collect very little. On this website: what you give us to join the waitlist (first name and email) plus standard website analytics. In the app, everything is on your device by default — we only receive your approximate location if you use "fossils near me" (for a single search, never stored), a display name if you join the leaderboard, and your email if you choose to sign in with Google to back up your progress. We don't sell your data, we run no ads or tracking, we don't knowingly collect data from children, and you can show, correct, or delete your data at any time — in the app via <strong>Settings → "Delete my data"</strong>, or by emailing <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>.</p></div>
+  <div class="callout"><strong>Plain-language summary.</strong> We collect very little. On this website: what you give us to join the waitlist (first name and email) plus website analytics, only if you accept them. In the app, everything is on your device by default — we only receive your approximate location if you use "fossils near me" (for a single search, never stored), a display name if you join the leaderboard, and your email if you choose to sign in with Google to back up your progress. We don't sell your data, we run no ads or tracking, we don't knowingly collect data from children, and you can show, correct, or delete your data at any time — in the app via <strong>Settings → "Delete my data"</strong>, or by emailing <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>.</p></div>
 
   <div class="toc">
     <h2>Contents</h2>
@@ -200,7 +218,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>We use a small number of cookies and similar technologies:</p>
   <ul>
     <li><strong>Strictly necessary</strong> — needed for the site to work and to remember your cookie/consent choices.</li>
-    <li><strong>Analytics &amp; marketing</strong> — set by our CRM/analytics provider (HubSpot) to understand traffic and measure interest. These are used only where you consent, where consent is required.</li>
+    <li><strong>Analytics &amp; marketing</strong> — set by our analytics providers (Google Analytics and HubSpot) to understand traffic and measure interest. These load only after you accept them in our cookie banner.</li>
   </ul>
   <p>You can control cookies through our cookie banner (where shown) and through your browser settings. Blocking some cookies may affect how the site works. Our pages also load web fonts from a third-party font provider, which may receive your IP address as part of serving those files.</p>
 
@@ -209,9 +227,10 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <table>
     <thead><tr><th>Provider</th><th>Purpose</th><th>Region</th></tr></thead>
     <tbody>
+      <tr><td>Google Analytics</td><td>Website analytics, only if you accept analytics cookies</td><td>USA / global</td></tr>
       <tr><td>HubSpot</td><td>CRM, waitlist, email, website analytics</td><td>USA / EU</td></tr>
       <tr><td>Zoho Mail</td><td>Our email inbox (hello@paleodex.co)</td><td>EU / global</td></tr>
-      <tr><td>Cloudways / DigitalOcean</td><td>Website hosting &amp; server logs</td><td>Configurable region</td></tr>
+      <tr><td>Netlify</td><td>Website hosting &amp; server logs</td><td>USA / global</td></tr>
       <tr><td>MapTiler (app)</td><td>Serving map tiles in the app (by map area — never your personal location)</td><td>EU</td></tr>
       <tr><td>Supabase (app)</td><td>App backend — the online leaderboard, optional cloud backup, and the one-off "nearby fossils" location query (not stored)</td><td>Global</td></tr>
       <tr><td>Google (app)</td><td>"Sign in with Google" — authentication and your email, only if you enable cloud backup</td><td>USA / global</td></tr>
@@ -223,7 +242,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>We may also disclose data if required by law, to protect our rights or users' safety, or in connection with a future business transfer — in which case we will tell you.</p>
 
   <h2 id="transfers">6. International data transfers</h2>
-  <p>Some of our providers (for example HubSpot) process data outside Chile and outside the EU/EEA, including in the United States. When personal data is transferred across borders, we rely on appropriate safeguards required by the GDPR and Chile's Law No. 21.719 — such as transfers to countries recognized as providing an adequate level of protection, or <strong>Standard Contractual Clauses</strong> and equivalent contractual guarantees. You can ask us for details of the safeguards that apply.</p>
+  <p>Some of our providers (for example Google, HubSpot and Netlify) process data outside Chile and outside the EU/EEA, including in the United States. When personal data is transferred across borders, we rely on appropriate safeguards required by the GDPR and Chile's Law No. 21.719 — such as transfers to countries recognized as providing an adequate level of protection, or <strong>Standard Contractual Clauses</strong> and equivalent contractual guarantees. You can ask us for details of the safeguards that apply.</p>
 
   <h2 id="retention">7. How long we keep data</h2>
   <ul>
@@ -275,11 +294,11 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 <main class="doc" data-lang="es">
   <div class="eyebrow">// MANUAL DE CAMPO · DATOS</div>
   <h1>Política de Privacidad</h1>
-  <p class="updated">Última actualización: 3 de julio de 2026 · Vigencia: 3 de julio de 2026</p>
+  <p class="updated">Última actualización: 24 de diciembre de 2026 · Vigencia: 24 de diciembre de 2026</p>
 
   <p class="lead">PaleoDex se basa en un principio simple: todo tiene fuente y nada se oculta. Eso también vale para tus datos. Esta política explica qué datos personales recopilamos, por qué, cómo los protegemos y qué derechos tienes sobre ellos — redactada para cumplir con el RGPD de la UE/Reino Unido, la Ley N° 19.628 de Chile modificada por la Ley N° 21.719, y las buenas prácticas internacionales reconocidas.</p>
 
-  <div class="callout"><strong>Resumen en lenguaje simple.</strong> Recopilamos muy poco. En este sitio web: lo que nos entregas para unirte a la lista de espera (nombre y correo) y analítica web estándar. En la app, todo queda en tu dispositivo por defecto — solo recibimos tu ubicación aproximada si usas "fósiles cerca de mí" (para una sola búsqueda, nunca almacenada), un nombre visible si te unes a la tabla de clasificación, y tu correo si eliges iniciar sesión con Google para respaldar tu progreso. No vendemos tus datos, no usamos publicidad ni seguimiento, no recopilamos datos de niños a sabiendas, y puedes ver, corregir o eliminar tus datos cuando quieras — en la app con <strong>Ajustes → "Eliminar mis datos"</strong>, o escribiendo a <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>.</p></div>
+  <div class="callout"><strong>Resumen en lenguaje simple.</strong> Recopilamos muy poco. En este sitio web: lo que nos entregas para unirte a la lista de espera (nombre y correo) y analítica web, solo si la aceptas. En la app, todo queda en tu dispositivo por defecto — solo recibimos tu ubicación aproximada si usas "fósiles cerca de mí" (para una sola búsqueda, nunca almacenada), un nombre visible si te unes a la tabla de clasificación, y tu correo si eliges iniciar sesión con Google para respaldar tu progreso. No vendemos tus datos, no usamos publicidad ni seguimiento, no recopilamos datos de niños a sabiendas, y puedes ver, corregir o eliminar tus datos cuando quieras — en la app con <strong>Ajustes → "Eliminar mis datos"</strong>, o escribiendo a <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>.</p></div>
 
   <div class="toc">
     <h2>Contenido</h2>
@@ -345,7 +364,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>Usamos un número reducido de cookies y tecnologías similares:</p>
   <ul>
     <li><strong>Estrictamente necesarias</strong> — para que el sitio funcione y para recordar tus preferencias de cookies/consentimiento.</li>
-    <li><strong>Analítica y marketing</strong> — establecidas por nuestro proveedor de CRM/analítica (HubSpot) para entender el tráfico y medir el interés. Se usan solo con tu consentimiento, cuando este es exigible.</li>
+    <li><strong>Analítica y marketing</strong> — establecidas por nuestros proveedores de analítica (Google Analytics y HubSpot) para entender el tráfico y medir el interés. Se cargan solo después de que las aceptes en nuestro banner de cookies.</li>
   </ul>
   <p>Puedes controlar las cookies mediante nuestro banner (cuando se muestre) y la configuración de tu navegador. Bloquear algunas cookies puede afectar el funcionamiento del sitio. Nuestras páginas también cargan tipografías web desde un proveedor externo, que puede recibir tu dirección IP al servir esos archivos.</p>
 
@@ -354,9 +373,10 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <table>
     <thead><tr><th>Proveedor</th><th>Finalidad</th><th>Región</th></tr></thead>
     <tbody>
+      <tr><td>Google Analytics</td><td>Analítica web, solo si aceptas las cookies de analítica</td><td>EE.UU. / global</td></tr>
       <tr><td>HubSpot</td><td>CRM, lista de espera, correo, analítica web</td><td>EE.UU. / UE</td></tr>
       <tr><td>Zoho Mail</td><td>Nuestro buzón de correo (hello@paleodex.co)</td><td>UE / global</td></tr>
-      <tr><td>Cloudways / DigitalOcean</td><td>Hosting del sitio y registros del servidor</td><td>Región configurable</td></tr>
+      <tr><td>Netlify</td><td>Hosting del sitio y registros del servidor</td><td>EE.UU. / global</td></tr>
       <tr><td>MapTiler (app)</td><td>Entrega de mosaicos de mapa en la app (por zona del mapa — nunca tu ubicación personal)</td><td>UE</td></tr>
       <tr><td>Supabase (app)</td><td>Backend de la app — la tabla de clasificación, el respaldo en la nube opcional y la consulta única de "fósiles cercanos" (no almacenada)</td><td>Global</td></tr>
       <tr><td>Google (app)</td><td>"Iniciar sesión con Google" — autenticación y tu correo, solo si activas el respaldo en la nube</td><td>EE.UU. / global</td></tr>
@@ -368,7 +388,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>También podríamos divulgar datos si la ley lo exige, para proteger nuestros derechos o la seguridad de los usuarios, o en relación con una futura transferencia del negocio — en cuyo caso te informaremos.</p>
 
   <h2 id="transfers-es">6. Transferencias internacionales</h2>
-  <p>Algunos proveedores (por ejemplo HubSpot) tratan datos fuera de Chile y fuera de la UE/EEE, incluido EE.UU. Cuando hay transferencias transfronterizas, aplicamos las garantías adecuadas exigidas por el RGPD y la Ley N° 21.719 — como transferencias a países reconocidos con un nivel adecuado de protección, o <strong>Cláusulas Contractuales Tipo</strong> y garantías contractuales equivalentes. Puedes pedirnos detalle de las garantías aplicables.</p>
+  <p>Algunos proveedores (por ejemplo Google, HubSpot y Netlify) tratan datos fuera de Chile y fuera de la UE/EEE, incluido EE.UU. Cuando hay transferencias transfronterizas, aplicamos las garantías adecuadas exigidas por el RGPD y la Ley N° 21.719 — como transferencias a países reconocidos con un nivel adecuado de protección, o <strong>Cláusulas Contractuales Tipo</strong> y garantías contractuales equivalentes. Puedes pedirnos detalle de las garantías aplicables.</p>
 
   <h2 id="retention-es">7. Cuánto conservamos los datos</h2>
   <ul>
@@ -468,7 +488,7 @@ function setLang(lang){
   var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
           es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
   function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
-  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; if(choice==='granted') loadHS(); };
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
   window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
   var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
   if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }

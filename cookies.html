@@ -2,12 +2,30 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YXSKCZMYS8"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-YXSKCZMYS8');
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
 </script>
 
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
@@ -17,7 +35,7 @@ gtag('config', 'G-YXSKCZMYS8');
 <script>try{localStorage.setItem('pdx_lang', localStorage.getItem('pdx_lang')|| ((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'));}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookie Policy — PaleoDex</title>
-<meta name="description" content="Which cookies and similar technologies PaleoDex uses, why, and how to control them. HubSpot analytics cookies load only with your consent.">
+<meta name="description" content="Which cookies and similar technologies PaleoDex uses, why, and how to control them. Google Analytics and HubSpot cookies load only with your consent.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#07120c">
 <meta property="og:title" content="Cookie Policy — PaleoDex">
@@ -116,10 +134,10 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 <main class="doc" data-lang="en">
   <div class="eyebrow">// FIELD MANUAL · COOKIES</div>
   <h1>Cookie Policy</h1>
-  <p class="updated">Last updated: 28 June 2026 · Effective: 28 June 2026</p>
+  <p class="updated">Last updated: 24 December 2026 · Effective: 24 December 2026</p>
   <p class="lead">This page explains the cookies and similar technologies the PaleoDex website uses, what each one does, and how you can control them. It complements our <a href="/privacy">Privacy Policy</a>.</p>
 
-  <div class="callout"><strong>Consent first.</strong> When you arrive, only strictly-necessary storage is active. Analytics cookies (from HubSpot) load <strong>only after you click "Accept"</strong> in our cookie banner. You can change your mind anytime — use the <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Cookie settings</button> button (also in the footer of every page).</p></div>
+  <div class="callout"><strong>Consent first.</strong> When you arrive, only strictly-necessary storage is active. Analytics cookies (from Google Analytics and HubSpot) load <strong>only after you click "Accept"</strong> in our cookie banner. You can change your mind anytime — use the <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Cookie settings</button> button (also in the footer of every page).</p></div>
 
   <h2 id="what">1. What are cookies?</h2>
   <p>Cookies are small text files placed on your device when you visit a website. "Similar technologies" include things like <em>local storage</em>, which a site can use to remember preferences. Together they help a site work, remember your choices, and — with consent — understand how it's used.</p>
@@ -128,7 +146,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>We group what we use into two categories:</p>
   <ul>
     <li><strong>Strictly necessary</strong> — required for the site to function and to remember your cookie and language choices. These do not need consent and cannot be switched off.</li>
-    <li><strong>Analytics</strong> — set by HubSpot to help us understand traffic and measure interest in PaleoDex. These load only if you consent, and you can withdraw consent anytime.</li>
+    <li><strong>Analytics</strong> — set by Google Analytics and HubSpot to help us understand traffic and measure interest in PaleoDex. These load only if you consent, and you can withdraw consent anytime.</li>
   </ul>
   <p>We do <strong>not</strong> use advertising cookies and we do not sell your data.</p>
 
@@ -137,6 +155,8 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <div class="tablewrap"><table>
     <thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th></tr></thead>
     <tbody>
+      <tr><td>_ga</td><td>Google Analytics</td><td>Tells one visitor apart from another.</td><td>2 years</td></tr>
+      <tr><td>_ga_YXSKCZMYS8</td><td>Google Analytics</td><td>Remembers the state of your current visit (session).</td><td>2 years</td></tr>
       <tr><td>__hstc</td><td>HubSpot</td><td>Main analytics cookie — identifies a visitor across sessions (domain, a token, first/last/current visit, and a session count).</td><td>6 months</td></tr>
       <tr><td>hubspotutk</td><td>HubSpot</td><td>Stores the visitor's identity token; sent with form submissions to link browsing to a contact record.</td><td>6 months</td></tr>
       <tr><td>__hssc</td><td>HubSpot</td><td>Counts page views within a single session.</td><td>30 minutes</td></tr>
@@ -158,13 +178,13 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 
   <h2 id="manage">5. How to manage cookies</h2>
   <ul>
-    <li><strong>On this site:</strong> use the <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Cookie settings</button> button to accept or reject analytics cookies at any time.</li>
+    <li><strong>On this site:</strong> use the <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Cookie settings</button> button to accept or reject analytics cookies at any time. If you reject them after accepting, we also delete the analytics cookies listed above.</li>
     <li><strong>In your browser:</strong> you can block or delete cookies through your browser settings. Doing so may affect how some sites work. Most browsers also offer a "Do Not Track" signal.</li>
-    <li><strong>HubSpot details:</strong> see HubSpot's own list of cookies it may set, linked in Section 6.</li>
+    <li><strong>Provider details:</strong> see Google's and HubSpot's own lists of the cookies they may set, linked in Section 6.</li>
   </ul>
 
   <h2 id="more">6. More information</h2>
-  <p>For the full picture of how we handle personal data — including your rights, international transfers, and how to contact us — see our <a href="/privacy">Privacy Policy</a>. HubSpot publishes a detailed list of the cookies it can set at <a href="https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser" rel="nofollow noopener" target="_blank">knowledge.hubspot.com</a>.</p>
+  <p>For the full picture of how we handle personal data — including your rights, international transfers, and how to contact us — see our <a href="/privacy">Privacy Policy</a>. Google explains its Analytics cookies at <a href="https://support.google.com/analytics/answer/11397207" rel="nofollow noopener" target="_blank">support.google.com</a>, and HubSpot publishes a detailed list of the cookies it can set at <a href="https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser" rel="nofollow noopener" target="_blank">knowledge.hubspot.com</a>.</p>
   <p>Questions: <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>. We may update this policy as our tools or the law change; we'll post the new version here with an updated date.</p>
 </main>
 
@@ -172,10 +192,10 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 <main class="doc" data-lang="es">
   <div class="eyebrow">// MANUAL DE CAMPO · COOKIES</div>
   <h1>Política de Cookies</h1>
-  <p class="updated">Última actualización: 28 de junio de 2026 · Vigencia: 28 de junio de 2026</p>
+  <p class="updated">Última actualización: 24 de diciembre de 2026 · Vigencia: 24 de diciembre de 2026</p>
   <p class="lead">Esta página explica las cookies y tecnologías similares que usa el sitio web de PaleoDex, qué hace cada una y cómo puedes controlarlas. Complementa nuestra <a href="/privacy">Política de Privacidad</a>.</p>
 
-  <div class="callout"><strong>Primero el consentimiento.</strong> Al llegar, solo está activo el almacenamiento estrictamente necesario. Las cookies de analítica (de HubSpot) se cargan <strong>solo después de que hagas clic en "Aceptar"</strong> en nuestro banner de cookies. Puedes cambiar de opinión cuando quieras — usa el botón <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Preferencias de cookies</button> (también en el pie de cada página).</p></div>
+  <div class="callout"><strong>Primero el consentimiento.</strong> Al llegar, solo está activo el almacenamiento estrictamente necesario. Las cookies de analítica (de Google Analytics y HubSpot) se cargan <strong>solo después de que hagas clic en "Aceptar"</strong> en nuestro banner de cookies. Puedes cambiar de opinión cuando quieras — usa el botón <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Preferencias de cookies</button> (también en el pie de cada página).</p></div>
 
   <h2 id="what-es">1. ¿Qué son las cookies?</h2>
   <p>Las cookies son pequeños archivos de texto que se guardan en tu dispositivo al visitar un sitio web. Las "tecnologías similares" incluyen, por ejemplo, el <em>almacenamiento local</em>, que un sitio puede usar para recordar preferencias. En conjunto, ayudan a que el sitio funcione, recuerde tus elecciones y — con tu consentimiento — entienda cómo se usa.</p>
@@ -184,7 +204,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <p>Agrupamos lo que usamos en dos categorías:</p>
   <ul>
     <li><strong>Estrictamente necesarias</strong> — requeridas para que el sitio funcione y para recordar tus preferencias de cookies e idioma. No requieren consentimiento y no pueden desactivarse.</li>
-    <li><strong>Analítica</strong> — establecidas por HubSpot para ayudarnos a entender el tráfico y medir el interés en PaleoDex. Se cargan solo si das tu consentimiento, y puedes retirarlo cuando quieras.</li>
+    <li><strong>Analítica</strong> — establecidas por Google Analytics y HubSpot para ayudarnos a entender el tráfico y medir el interés en PaleoDex. Se cargan solo si das tu consentimiento, y puedes retirarlo cuando quieras.</li>
   </ul>
   <p><strong>No</strong> usamos cookies de publicidad y no vendemos tus datos.</p>
 
@@ -193,6 +213,8 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   <div class="tablewrap"><table>
     <thead><tr><th>Nombre</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th></tr></thead>
     <tbody>
+      <tr><td>_ga</td><td>Google Analytics</td><td>Distingue a un visitante de otro.</td><td>2 años</td></tr>
+      <tr><td>_ga_YXSKCZMYS8</td><td>Google Analytics</td><td>Recuerda el estado de tu visita actual (sesión).</td><td>2 años</td></tr>
       <tr><td>__hstc</td><td>HubSpot</td><td>Cookie principal de analítica — identifica a un visitante entre sesiones (dominio, un token, primera/última/actual visita y un contador de sesiones).</td><td>6 meses</td></tr>
       <tr><td>hubspotutk</td><td>HubSpot</td><td>Guarda el token de identidad del visitante; se envía con los formularios para vincular la navegación a un contacto.</td><td>6 meses</td></tr>
       <tr><td>__hssc</td><td>HubSpot</td><td>Cuenta las páginas vistas dentro de una misma sesión.</td><td>30 minutos</td></tr>
@@ -214,13 +236,13 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
 
   <h2 id="manage-es">5. Cómo gestionar las cookies</h2>
   <ul>
-    <li><strong>En este sitio:</strong> usa el botón <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Preferencias de cookies</button> para aceptar o rechazar las cookies de analítica cuando quieras.</li>
+    <li><strong>En este sitio:</strong> usa el botón <button class="btn" style="padding:6px 12px; font-size:11px;" onclick="pdxManageCookies()">Preferencias de cookies</button> para aceptar o rechazar las cookies de analítica cuando quieras. Si las rechazas después de haberlas aceptado, también borramos las cookies de analítica indicadas arriba.</li>
     <li><strong>En tu navegador:</strong> puedes bloquear o eliminar cookies desde la configuración de tu navegador. Hacerlo puede afectar el funcionamiento de algunos sitios. La mayoría de los navegadores también ofrecen una señal "Do Not Track".</li>
-    <li><strong>Detalles de HubSpot:</strong> consulta la propia lista de cookies de HubSpot, enlazada en la Sección 6.</li>
+    <li><strong>Detalles de los proveedores:</strong> consulta las listas de cookies de Google y de HubSpot, enlazadas en la Sección 6.</li>
   </ul>
 
   <h2 id="more-es">6. Más información</h2>
-  <p>Para el panorama completo de cómo tratamos los datos personales — incluidos tus derechos, las transferencias internacionales y cómo contactarnos — consulta nuestra <a href="/privacy">Política de Privacidad</a>. HubSpot publica una lista detallada de las cookies que puede establecer en <a href="https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser" rel="nofollow noopener" target="_blank">knowledge.hubspot.com</a>.</p>
+  <p>Para el panorama completo de cómo tratamos los datos personales — incluidos tus derechos, las transferencias internacionales y cómo contactarnos — consulta nuestra <a href="/privacy">Política de Privacidad</a>. Google explica sus cookies de Analytics en <a href="https://support.google.com/analytics/answer/11397207?hl=es" rel="nofollow noopener" target="_blank">support.google.com</a>, y HubSpot publica una lista detallada de las cookies que puede establecer en <a href="https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser" rel="nofollow noopener" target="_blank">knowledge.hubspot.com</a>.</p>
   <p>Consultas: <a href="mailto:hello@paleodex.co">hello@paleodex.co</a>. Podemos actualizar esta política si cambian nuestras herramientas o la ley; publicaremos la nueva versión aquí con la fecha actualizada.</p>
 </main>
 
@@ -255,7 +277,7 @@ footer { border-top:1px solid var(--border); background:var(--surface); }
   var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
           es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
   function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
-  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; if(choice==='granted') loadHS(); };
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
   window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
   var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
   if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }
