@@ -1,0 +1,162 @@
+/* The 3D gallery only. Colours, type and page frame come from the style block of each page, as on the rest of the site. */
+::selection{background:rgba(70,224,138,.28)}
+:root{scrollbar-color:#24513a var(--bg);accent-color:var(--green);--scene:radial-gradient(circle at 50% 45%,#1f2c38,#0b1118 78%)}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+h1:focus,h2:focus{outline:none}
+[hidden]{display:none!important}
+.nav-inner,.doc,.footer{max-width:1240px}
+.doc h1{font-size:clamp(34px,5vw,56px);line-height:1.02;margin:0;text-wrap:balance}
+.doc h2{border:0;padding:0;text-wrap:balance}
+.lead{margin-top:14px}
+.crumb{margin:0 0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:901px){
+  .doc{padding-top:30px}
+  /* Title and introduction share a line, so the fossils start on the first screen. */
+  #g3d-index{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:48px;align-items:end}
+  #g3d-index .crumb,#g3d-list{grid-column:1/-1}
+  #g3d-index .lead{margin:0;font-size:16px;line-height:1.5;max-width:70ch}
+}
+.g3d-one #g3d-index,html:not(.g3d-one) #g3d-model{display:none}
+
+/* Search and filters */
+.tools{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:26px}
+.field label,.chips legend{display:block;font-size:13.5px;color:var(--muted);margin-bottom:7px;padding:0}
+.field input,.results select{width:100%;height:46px;font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid rgba(70,224,138,.28);border-radius:10px;padding:0 14px;caret-color:var(--green)}
+.field input::placeholder{color:var(--muted);opacity:1}
+.field input::-webkit-search-cancel-button{filter:invert(1) grayscale(1);opacity:.6}
+.field input:hover,.results select:hover{border-color:rgba(70,224,138,.5)}
+.chips{border:0;min-width:0}
+.chips-row{position:relative;display:flex;flex-wrap:wrap;gap:6px}
+.chip{position:relative;cursor:pointer;flex:none}
+.chip input{position:absolute;inset:0;opacity:0;margin:0;cursor:inherit}
+.chip span{display:flex;align-items:center;gap:6px;min-height:36px;padding:0 9px;font-size:14px;line-height:1.2;border:1px solid var(--border);border-radius:10px;background:var(--surface);white-space:nowrap;transition:background-color .16s,border-color .16s,color .16s}
+.chip b{font-weight:500;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip:hover span{border-color:rgba(70,224,138,.5)}
+.chip input:checked+span{background:var(--green);border-color:var(--green);color:var(--ongreen);font-weight:600}
+.chip input:checked+span b{color:var(--ongreen)}
+.chip input:focus-visible+span{outline:2px solid var(--green);outline-offset:3px}
+.chip input:disabled{cursor:default}
+.chip input:disabled+span{color:var(--muted2);background:transparent;border-color:rgba(70,224,138,.09)}
+/* Ages are one connected strip, oldest on the left, because their order means something. */
+.chips-age .chips-row{gap:0}
+.chips-age .chip span{border-radius:0;margin-left:-1px}
+.chips-age .chip:first-child span,.chips-age .chip:nth-child(2) span{border-radius:10px 0 0 10px}
+.chips-age .chip:first-child{margin-right:9px}
+.chips-age .chip:first-child span{border-radius:10px}
+.chips-age .chip:last-child span{border-radius:0 10px 10px 0}
+.results{display:flex;align-items:center;gap:10px;margin:18px 0 14px;font-size:14.5px;color:var(--muted)}
+.results p{margin:0 auto 0 0;font-size:15.5px;font-variant-numeric:tabular-nums}
+.results select{width:auto;height:44px;font-size:15px;padding:0 10px}
+
+/* Cards: the picture is the card, the words sit under it. */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:28px 18px}
+.mcard{display:flex;flex-direction:column;color:var(--text);line-height:1.35}
+.mcard:hover{text-decoration:none}
+.mcard-pic{position:relative;display:block;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--scene);margin-bottom:11px;box-shadow:inset 0 0 0 1px var(--border)}
+.mcard-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.mcard:hover img{transform:scale(1.05)}
+.mcard-pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--border);transition:box-shadow .16s}
+.mcard:hover .mcard-pic::after{box-shadow:inset 0 0 0 2px var(--green)}
+.mcard-badge{position:absolute;left:8px;bottom:8px;z-index:1;font-size:12.5px;font-weight:600;line-height:1;padding:6px 9px;border-radius:6px;background:var(--amber);color:#1c1203}
+.mcard-name{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.mcard:hover .mcard-name{color:var(--green)}
+.mcard-piece{font-size:14.5px;margin-top:2px}
+.mcard-age{font-size:13.5px;color:var(--muted);margin-top:2px}
+
+/* Messages */
+.wait{color:var(--muted);padding:60px 0}
+.notice,.empty{padding:48px 0 60px}
+.notice h2{margin:0 0 8px}
+.notice p,.empty p{color:var(--muted);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font:inherit;font-weight:600;color:var(--ongreen);background:var(--green);border:0;border-radius:10px;cursor:pointer}
+.btn:hover{background:#6aeaa3;text-decoration:none}
+.btn-quiet{background:transparent;color:var(--green);border:1px solid rgba(70,224,138,.4)}
+.btn-quiet:hover{background:rgba(70,224,138,.1)}
+.linkish{font:inherit;color:var(--green);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* One model: the viewer leads, the facts sit beside it (below it on a phone). */
+.one{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"view head" "view facts";grid-template-rows:auto 1fr;gap:0 44px}
+.one-head{grid-area:head}.one-view{grid-area:view;min-width:0}.one-facts{grid-area:facts}
+.one-head h1{font-size:clamp(32px,3.6vw,46px);overflow-wrap:anywhere}
+.one-piece{font-size:18px;margin:8px 0 0}
+.one-kind{color:var(--amber);margin:4px 0 0;line-height:1.45}
+.stage{position:relative;height:min(72vh,680px);min-height:380px;border-radius:14px;overflow:hidden;background:var(--scene)}
+.scene{position:absolute;inset:0}
+.stage::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--border);pointer-events:none}
+.stage model-viewer{width:100%;height:100%;background:transparent;--poster-color:transparent;--progress-bar-color:transparent;cursor:grab}
+.stage model-viewer:active{cursor:grabbing}
+.cover{position:absolute;inset:0;background:var(--scene);display:grid;place-items:center;pointer-events:none}
+/* The thumbnail is a square with its own dark background: fade its four edges into the stage. */
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(90deg,transparent calc(50% - 50cqmin),#000 calc(50% - 40cqmin),#000 calc(50% + 40cqmin),transparent calc(50% + 50cqmin)),linear-gradient(0deg,transparent calc(50% - 50cqmin),#000 calc(50% - 40cqmin),#000 calc(50% + 40cqmin),transparent calc(50% + 50cqmin));-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent calc(50% - 50cqmin),#000 calc(50% - 40cqmin),#000 calc(50% + 40cqmin),transparent calc(50% + 50cqmin)),linear-gradient(0deg,transparent calc(50% - 50cqmin),#000 calc(50% - 40cqmin),#000 calc(50% + 40cqmin),transparent calc(50% + 50cqmin));mask-composite:intersect}
+.scene{container-type:size}
+.cover-foot{position:absolute;left:0;right:0;bottom:0;text-align:center;background:linear-gradient(transparent,rgba(7,12,17,.88) 45%);padding-top:50px}
+.cover-foot p{margin:0 16px 6px;font-size:14.5px;font-variant-numeric:tabular-nums}
+.cover-note{color:var(--amber)}
+.track{height:4px;margin-top:12px;background:rgba(70,224,138,.16)}
+.track i{display:block;height:100%;background:var(--green);transform-origin:0 0;transform:scaleX(0);transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.cover.still .cover-foot{display:none}
+.cover.still img{opacity:.32}
+.problem{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center}
+.problem p{margin:0;max-width:40ch;font-size:17px;text-wrap:balance}
+.toolbar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:10px;pointer-events:none}
+.toolbar.off{visibility:hidden}
+.hint{margin-right:auto;padding-left:6px;font-size:13.5px;color:#b9c9d6;text-shadow:0 1px 3px #0b1118}
+.tool{pointer-events:auto;width:44px;height:44px;display:grid;place-items:center;color:var(--text);background:rgba(11,17,24,.78);border:1px solid rgba(216,232,222,.2);border-radius:10px;cursor:pointer}
+.tool:hover{color:var(--green);border-color:var(--green)}
+.tool svg,.step svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.stage.is-full{position:fixed;inset:0;height:auto;z-index:60;border-radius:0}
+.g3d-full,.g3d-full body{overflow:hidden}
+.g3d-full .nav{visibility:hidden}
+.steps{display:flex;justify-content:space-between;gap:16px;margin-top:10px}
+.step{display:flex;align-items:center;gap:10px;min-height:48px;color:var(--text);font-weight:600;line-height:1.25;min-width:0;overflow-wrap:anywhere}
+.step small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+.step-next{text-align:right}
+.step:hover{color:var(--green);text-decoration:none}
+
+.one-facts dl{margin:22px 0 24px;border-top:1px solid var(--border)}
+.one-facts dt{font-size:13.5px;color:var(--muted);padding-top:12px;line-height:1.4}
+.one-facts dd{padding:1px 0 12px;border-bottom:1px solid var(--border);line-height:1.5;font-size:15.5px;overflow-wrap:break-word}
+.one-facts dd a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(70,224,138,.45)}
+.time{display:block;margin-top:9px}
+.time-bar{display:flex;gap:3px}
+.time-bar i{flex:1;height:8px;background:#1d3a2a;border-radius:2px}
+.time-bar i.on{background:var(--green)}
+/* The name sits under its own segment; an end word steps aside when the name needs its place. */
+.time-ends{position:relative;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:5px}
+.time-ends b{position:absolute;color:var(--green);font-weight:600;transform:translateX(-50%)}
+.time-ends .gone{visibility:hidden}
+.also{margin-top:60px}
+.also h2{margin:0 0 18px}
+.posts{list-style:none;margin:0}
+.posts li{margin:0 0 8px;font-size:17px}
+.also .mgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.cta-band{margin-top:80px}
+
+@media(max-width:900px){
+  .one{display:flex;flex-direction:column}
+  .one-head{order:0;margin-bottom:16px}.one-view{order:1}.one-facts{order:2}
+  .stage{height:min(62vh,560px);min-height:320px}
+  .one-facts dl{margin-top:16px}
+}
+@media(max-width:760px){
+  .nav-link{display:none}   /* the same links are in the footer */
+  .doc{padding-top:22px}
+  .crumb{margin-bottom:14px}
+  .lead{font-size:16px;margin-top:10px;line-height:1.5}
+  .nav-inner{gap:12px}
+  .nav-cta{padding:9px 12px;white-space:nowrap}
+  .tools{gap:14px;margin-top:20px}
+  /* The rows of choices scroll sideways instead of pushing the fossils off the screen. */
+  .chips-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*clamp(20px,5vw,40px));padding:3px clamp(20px,5vw,40px) 4px}
+  .chips-row::-webkit-scrollbar{display:none}
+  .chip span{min-height:44px;padding:0 13px;font-size:14.5px}
+  .results label{position:absolute;clip-path:inset(50%)}   /* the count needs the room; the label is still read aloud */
+  .results select{max-width:48vw;font-size:16px}
+  .toolbar{flex-wrap:wrap;justify-content:flex-end}
+  .hint{flex:1 0 100%;margin:0;padding:0;text-align:center}
+  .mgrid,.also .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+  .mcard-name{font-size:16.5px}
+  .also{margin-top:46px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img{transform:none}}

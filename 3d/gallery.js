@@ -1,0 +1,521 @@
+// The 3D fossil gallery, shared by /3d/ (English) and /es/3d/ (Spanish). No build step, no dependencies.
+// The list comes from the published catalog, so a new model appears here without touching this file.
+// Wording of pieces and kinds is the same as in the app (model3d in its lib/i18n files).
+
+// ── The only addresses in the gallery. Change BASE here and nowhere else. ────────────────────────
+const BASE = 'https://pub-2e9af6f02b8046149d5526294cea76ae.r2.dev';   // test address, rate-limited, not for launch
+const VIEWER = 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
+const DECODER = 'https://www.gstatic.com/draco/versioned/decoders/1.5.6/';
+
+const LANG = document.documentElement.lang === 'es' ? 'es' : 'en';
+const HOME = LANG === 'es' ? '/es/3d/' : '/3d/';
+const BLOG = LANG === 'es' ? '/es/blog/' : '/blog/';
+
+// ── Words ────────────────────────────────────────────────────────────────────────────────────────
+const W = {
+  en: {
+    search: 'Search', searchHint: 'Genus, piece or place', piece: 'Type of piece', age: 'Age, oldest to youngest', all: 'All', notStated: 'Not stated',
+    sort: 'Order', sorts: { piece: 'Skeletons first', az: 'Genus A–Z', age: 'Oldest first' },
+    count: (n, total, genera) => n === total ? `${total} models, ${genera} genera` : `${n} of ${total} models`,
+    none: 'Nothing matches that.', suggest: 'Did you mean', clear: 'Clear search and filters',
+    listLoading: 'Loading the list of models', listFail: 'The list of models could not be loaded.', listOffline: 'You are offline. Reconnect to see the models.',
+    notYet: '3D models are not available on this site yet.',
+    noModel: 'There is no model at this address.', noModelBody: 'It may have been renamed or withdrawn.', allModels: 'All models',
+    loading: 'Loading 3D model', loaded: '3D model ready', slow: 'The connection is slow. Still loading.',
+    hintTouch: 'Drag to turn · pinch to zoom', hintMouse: 'Drag to turn · scroll to zoom',
+    zoomIn: 'Zoom in', zoomOut: 'Zoom out', reset: 'Back to the first view', full: 'Full screen', fullOff: 'Leave full screen', retry: 'Try again',
+    share: 'Copy link', shared: 'Link copied', prev: 'Previous', next: 'Next',
+    size: 'Size of this piece', specimen: 'Specimen', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
+    source: 'Source', museumRecord: 'Museum record', viewSource: 'View source', newTab: 'opens in a new tab',
+    older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex',
+    title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
+    describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
+    kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', other: '3D model' },
+    badge: { cast_scan: 'Cast', relief_slab: 'From a photo' },
+    pieces: { skeleton: 'Skeleton', slab: 'Fossil slab', skull: 'Skull', jaw: 'Jaw', tooth: 'Tooth', limb_bone: 'Limb bone', vertebra: 'Vertebra', bone: 'Bone', exoskeleton: 'Exoskeleton', shell: 'Shell', plant: 'Fossil plant', trackway: 'Trackway', other: 'Fossil' },
+    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton' },
+    error: { offline: 'You are offline. Reconnect to load this model.', model: 'This model could not be loaded.', viewer: 'The 3D viewer could not start.', stalled: 'This is taking too long. Check your connection.', graphics: 'This device ran out of graphics memory.', webgl: 'This browser cannot show 3D, so here is a picture instead. Try another browser or device to turn the model.' },
+  },
+  es: {
+    search: 'Buscar', searchHint: 'Género, pieza o lugar', piece: 'Tipo de pieza', age: 'Edad, de más antigua a más reciente', all: 'Todo', notStated: 'Sin precisar',
+    sort: 'Orden', sorts: { piece: 'Esqueletos primero', az: 'Género A–Z', age: 'Más antiguos primero' },
+    count: (n, total, genera) => n === total ? `${total} modelos, ${genera} géneros` : `${n} de ${total} modelos`,
+    none: 'No hay nada que coincida.', suggest: '¿Quisiste decir', clear: 'Borrar búsqueda y filtros',
+    listLoading: 'Cargando la lista de modelos', listFail: 'No se pudo cargar la lista de modelos.', listOffline: 'Sin conexión. Conéctate para ver los modelos.',
+    notYet: 'Los modelos 3D todavía no están disponibles en este sitio.',
+    noModel: 'No hay ningún modelo en esta dirección.', noModelBody: 'Puede que haya cambiado de nombre o se haya retirado.', allModels: 'Todos los modelos',
+    loading: 'Cargando modelo 3D', loaded: 'Modelo 3D listo', slow: 'La conexión es lenta. Sigue cargando.',
+    hintTouch: 'Arrastra para girar · pellizca para ampliar', hintMouse: 'Arrastra para girar · usa la rueda para ampliar',
+    zoomIn: 'Acercar', zoomOut: 'Alejar', reset: 'Volver a la vista inicial', full: 'Pantalla completa', fullOff: 'Salir de pantalla completa', retry: 'Reintentar',
+    share: 'Copiar enlace', shared: 'Enlace copiado', prev: 'Anterior', next: 'Siguiente',
+    size: 'Tamaño de esta pieza', specimen: 'Ejemplar', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
+    source: 'Fuente', museumRecord: 'Registro del museo', viewSource: 'Ver fuente', newTab: 'se abre en otra pestaña',
+    older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex',
+    title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
+    describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
+    kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', other: 'Modelo 3D' },
+    badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto' },
+    pieces: { skeleton: 'Esqueleto', slab: 'Losa fósil', skull: 'Cráneo', jaw: 'Quijada', tooth: 'Diente', limb_bone: 'Hueso de extremidad', vertebra: 'Vértebra', bone: 'Hueso', exoskeleton: 'Exoesqueleto', shell: 'Concha', plant: 'Planta fósil', trackway: 'Rastro de huellas', other: 'Fósil' },
+    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado' },
+    error: { offline: 'Sin conexión. Conéctate para cargar este modelo.', model: 'No se pudo cargar este modelo.', viewer: 'No se pudo iniciar el visor 3D.', stalled: 'Está tardando demasiado. Revisa tu conexión.', graphics: 'El dispositivo se quedó sin memoria gráfica.', webgl: 'Este navegador no puede mostrar 3D, así que aquí tienes una imagen. Prueba con otro navegador o dispositivo para girar el modelo.' },
+  },
+}[LANG];
+
+// Posts on this site about a genus in the gallery: address and the post's own title in each language.
+const POSTS = {
+  arch: ['archaeopteryx-fossil-that-arrived-on-cue', 'Archaeopteryx: The Fossil That Arrived Right on Cue for Darwin', 'Archaeopteryx: el fósil que llegó justo a tiempo para Darwin'],
+  steg: ['stegosaurus-had-no-second-brain', 'Did Stegosaurus Have a Second Brain?', '¿Tenía el estegosaurio un segundo cerebro?'],
+  tric: ['triceratops-fought-triceratops', 'Triceratops Horns Weren’t Just For T. rex', 'Los Cuernos Del Triceratops No Eran Solo Para El T. rex'],
+  wars: ['the-bone-wars', 'The Bone Wars', 'Las Guerras de los Huesos'],
+  lyuba: ['what-killed-lyuba-the-baby-mammoth', 'What Killed Lyuba, the Baby Mammoth?', '¿Qué mató a Lyuba, la cría de mamut?'],
+  last: ['when-did-the-last-mammoth-die', 'When Did the Last Mammoth Actually Die?', '¿Cuándo murió realmente el último mamut?'],
+  wolf: ['what-colossal-actually-brought-back', 'They Brought Back the Dire Wolf. Did They?', 'Revivieron Al Lobo Terrible. ¿O No?'],
+};
+const READ = { Archaeopteryx: ['arch'], Stegosaurus: ['steg', 'wars'], Triceratops: ['tric', 'wars'], Allosaurus: ['wars'], Mammuthus: ['lyuba', 'last'], Canis: ['wolf'] };
+
+// ── The catalog ──────────────────────────────────────────────────────────────────────────────────
+const RANK = ['skeleton', 'slab', 'skull', 'jaw', 'tooth', 'limb_bone', 'vertebra', 'bone', 'exoskeleton', 'shell', 'plant', 'trackway'];
+const GLB = /^models\/[A-Za-z0-9._-]+\.glb$/, THUMB = /^thumbs\/[A-Za-z0-9._-]+\.webp$/;
+const str = v => (typeof v === 'string' && v.trim() ? v : null);
+const link = v => (/^https?:\/\//i.test(v) ? v.replace(/^http:\/\/n2t\.net\//, 'https://n2t.net/') : null);
+
+function readCatalog(c) {
+  if (c?.schema !== 1 || !Array.isArray(c.models)) return null;
+  const list = c.models.filter(m => str(m?.genus) && str(m.slug) && GLB.test(m.glb) && THUMB.test(m.thumb)).map(m => {
+    const age = readAge(str(m.geologic_age));
+    const detail = Object.hasOwn(W.details, m.depicts_detail ?? '') ? W.details[m.depicts_detail] : null;
+    const code = RANK.includes(m.depicts) ? m.depicts : 'other';
+    // Sometimes the detail is the whole name: "Skeleton · mounted skeleton" says the same thing twice.
+    const alone = detail && /mounted|sea-urchin/.test(m.depicts_detail);
+    const kind = Object.hasOwn(W.kind, m.kind) ? m.kind : 'other';
+    const out = {
+      key: `${m.genus}-${m.slug}`.toLowerCase(), genus: m.genus, slug: m.slug, glb: `${BASE}/${m.glb}`, bytes: m.glb_bytes, thumb: `${BASE}/${m.thumb}`,
+      code, kind, piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail,
+      metres: m.length_m > 0 ? m.length_m : null, orbit: str(m.camera_orbit) ?? '0deg 75deg auto', age, place: readPlace(str(m.locality)),
+      specimen: str(m.specimen), credit: str(m.credit), creditRequired: m.credit_required === true, changes: str(m.changes),
+      licence: str(m.licence), licenceUrl: link(m.licence_url), source: link(m.source_url),
+    };
+    out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, m.locality, m.geologic_age].join(' '));
+    return out;
+  });
+  return list.length ? list : null;
+}
+const rank = m => { const i = RANK.indexOf(m.code); return i < 0 ? RANK.length : i; };
+const byName = (a, b) => (a.genus < b.genus ? -1 : a.genus > b.genus ? 1 : 0);
+const byPiece = (a, b) => rank(a) - rank(b) || (b.metres ?? 0) - (a.metres ?? 0) || byName(a, b) || (a.slug < b.slug ? -1 : 1);
+const SORTS = { piece: byPiece, az: (a, b) => byName(a, b) || byPiece(a, b), age: (a, b) => (a.age?.order ?? 1e6) - (b.age?.order ?? 1e6) || byName(a, b) || byPiece(a, b) };
+
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const num = (n, d) => n.toLocaleString(LANG, { maximumFractionDigits: d });
+function metres(m) {      // same steps as the app
+  if (m >= 1) return `${num(m, 1)} m`;
+  if (m >= 0.1) return `${Math.round(m * 100)} cm`;
+  if (m >= 0.01) return `${num(m * 100, 1)} cm`;
+  return `${num(Number((m * 1000).toPrecision(2)), 1)} mm`;
+}
+
+// ── Ages and places. Known names are translated; anything else stays as the record writes it. ─────
+const PERIODS = ['Cambrian', 'Ordovician', 'Silurian', 'Devonian', 'Carboniferous', 'Permian', 'Triassic', 'Jurassic', 'Cretaceous', 'Paleogene', 'Neogene', 'Quaternary'];
+const EPOCHS = ['Paleocene', 'Eocene', 'Oligocene', 'Miocene', 'Pliocene', 'Pleistocene', 'Holocene'];
+const PARTS = ['Early', 'Middle', 'Late'];
+const WITHIN = { Mississippian: 'Carboniferous', Pennsylvanian: 'Carboniferous' };
+const GEO_ES = {
+  Cambrian: 'Cámbrico', Ordovician: 'Ordovícico', Silurian: 'Silúrico', Devonian: 'Devónico', Carboniferous: 'Carbonífero', Permian: 'Pérmico', Triassic: 'Triásico', Jurassic: 'Jurásico', Cretaceous: 'Cretácico', Paleogene: 'Paleógeno', Neogene: 'Neógeno', Quaternary: 'Cuaternario', Tertiary: 'Terciario',
+  Paleocene: 'Paleoceno', Eocene: 'Eoceno', Oligocene: 'Oligoceno', Miocene: 'Mioceno', Pliocene: 'Plioceno', Pleistocene: 'Pleistoceno', Holocene: 'Holoceno', Early: 'Temprano', Middle: 'Medio', Late: 'Tardío',
+  Albian: 'Albiense', Cenomanian: 'Cenomaniense', Campanian: 'Campaniense', Maastrichtian: 'Maastrichtiense', Kimmeridgian: 'Kimmeridgiense',
+};
+const geo = s => (LANG === 'es' && GEO_ES[s]) || s;
+const period = geo;
+
+// "Mesozoic / Jurassic / Late / Kimmeridgian" → Late Jurassic (Kimmeridgian). Null when the record gives no age.
+function readAge(text) {
+  if (!text) return null;
+  const spans = text.split(/\s+to\s+/).map(s => s.split('/').map(t => t.trim()).filter(Boolean)).filter(s => s.length).map(tokens => {
+    const names = [];
+    for (const t of tokens) {
+      if (/^(Paleozoic|Mesozoic|Cenozoic)$/.test(t)) continue;
+      if (PARTS.includes(t) && names.length) names.at(-1).part = t; else names.push({ name: t });
+    }
+    const known = n => PERIODS.includes(n.name) || EPOCHS.includes(n.name) || n.name in WITHIN || n.name === 'Tertiary';
+    const main = names.findLast(known);
+    if (!main) return null;
+    const label = !main.part ? geo(main.name) : LANG === 'es' ? `${geo(main.name)} ${geo(main.part)}` : `${main.part} ${main.name}`;
+    const p = names.map(n => WITHIN[n.name] ?? n.name).find(n => PERIODS.includes(n)) ?? null;
+    return { label, stage: names.slice(names.indexOf(main) + 1).map(n => geo(n.name)).join(', '), period: p,
+      order: p ? PERIODS.indexOf(p) * 100 + (EPOCHS.indexOf(main.name) + 1) * 10 + PARTS.indexOf(main.part) + 1 : 9e5 };
+  });
+  if (!spans.length || spans.includes(null)) return { short: text, long: text, period: null, order: 9e5 };
+  return { short: spans.map(s => s.label).join(` ${W.to} `), long: spans.map(s => s.label + (s.stage ? ` (${s.stage})` : '')).join(` ${W.to} `), period: spans[0].period, order: spans[0].order };
+}
+
+const PLACE_ES = { 'United States': 'Estados Unidos', 'New Zealand': 'Nueva Zelanda', 'South Africa': 'Sudáfrica', France: 'Francia', Morocco: 'Marruecos', Peru: 'Perú', Panama: 'Panamá', Oregon: 'Oregón', 'New Mexico': 'Nuevo México', 'North Carolina': 'Carolina del Norte', 'South Dakota': 'Dakota del Sur', 'West Virginia': 'Virginia Occidental', 'Orange Free State': 'Estado Libre de Orange' };
+function readPlace(text) {
+  if (!text) return null;
+  const parts = text.split(', ');
+  if (parts.length > 1 && /^(North America|South America|Africa|Europe|Asia|Oceania|Antarctica)$/.test(parts.at(-1))) parts.pop();
+  if (LANG === 'en') return parts.join(', ');
+  return parts.map(p => PLACE_ES[p] ?? p.replace(/^(.+) County$/, 'Condado de $1').replace(/^(.+) Province$/, 'Provincia de $1')).join(', ');
+}
+
+// ── Small helpers ────────────────────────────────────────────────────────────────────────────────
+// Text always goes in as text, never as HTML, because it comes from a fetched file.
+function el(tag, props = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? '' : v);
+  }
+  n.append(...kids.flat().filter(k => k != null && k !== false));
+  return n;
+}
+const ICONS = { in: 'M12 5v14M5 12h14', out: 'M5 12h14', reset: 'M4 5v5h5M4.6 10A8 8 0 1 1 4 13.5', full: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', off: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5', prev: 'M14.5 5l-7 7 7 7', next: 'M9.5 5l7 7-7 7' };
+function icon(name) {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); p.setAttribute('d', ICONS[name]); s.append(p);
+  return s;
+}
+const out = (url, label) => el('a', { href: url, target: '_blank', rel: 'noopener', 'aria-label': `${label} (${W.newTab})` }, label);
+const $ = id => document.getElementById(id);
+const say = text => { $('g3d-say').textContent = text; };
+
+// ── State lives in the address, so every view can be shared and Back works ───────────────────────
+const indexBox = $('g3d-index'), modelBox = $('g3d-model'), listBox = $('g3d-list');
+let models = null, shown = [], cards = new Map(), indexScroll = 0, indexUrl = HOME, viewer = null;
+const filters = { q: '', piece: '', age: '', sort: 'piece' };
+
+function readFilters() {
+  const p = new URLSearchParams(location.search);
+  filters.q = p.get('q') ?? '';
+  filters.piece = p.get('piece') ?? '';
+  filters.age = p.get('age') ?? '';
+  filters.sort = Object.hasOwn(SORTS, p.get('sort') ?? '') ? p.get('sort') : 'piece';
+}
+function filterUrl() {
+  const p = new URLSearchParams();
+  if (filters.q.trim()) p.set('q', filters.q.trim());
+  if (filters.piece) p.set('piece', filters.piece);
+  if (filters.age) p.set('age', filters.age);
+  if (filters.sort !== 'piece') p.set('sort', filters.sort);
+  const s = p.toString();
+  return HOME + (s && `?${s}`);
+}
+const modelUrl = m => `${HOME}?m=${encodeURIComponent(m.key)}`;
+
+// ── Index ────────────────────────────────────────────────────────────────────────────────────────
+const ageKey = m => m.age?.period ?? 'none';
+const matches = (m, skip) => (skip === 'piece' || !filters.piece || m.code === filters.piece) && (skip === 'age' || !filters.age || ageKey(m) === filters.age)
+  && fold(filters.q).split(/\s+/).every(w => m.text.includes(w));
+
+function card(m) {
+  const twin = models.some(o => o !== m && o.genus === m.genus && o.piece === m.piece && o.detail === m.detail);   // tell equal-looking cards apart
+  return el('a', { class: 'mcard', href: modelUrl(m), 'data-key': m.key },
+    el('span', { class: 'mcard-pic' },
+      el('img', { src: m.thumb, alt: '', width: 512, height: 512, loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() }),
+      W.badge[m.kind] && el('span', { class: 'mcard-badge' }, W.badge[m.kind])),
+    el('span', { class: 'mcard-name' }, m.genus),
+    el('span', { class: 'mcard-piece' }, m.piece + (m.detail ? ` · ${m.detail}` : '')),
+    m.age && el('span', { class: 'mcard-age' }, m.age.short),
+    twin && el('span', { class: 'mcard-age' }, m.specimen));
+}
+
+function chips(name, legend, options) {
+  return el('fieldset', { class: `chips chips-${name}` }, el('legend', {}, legend),
+    el('div', { class: 'chips-row' }, options.map(([value, label]) => el('label', { class: 'chip' },
+      el('input', { type: 'radio', name, value, onchange: () => { filters[name] = value; apply(); } }), el('span', {}, label, ' ', el('b', { 'data-count': value }))))));
+}
+
+function buildIndex() {
+  const codes = [...RANK, 'other'].filter(c => models.some(m => m.code === c));
+  const ages = PERIODS.filter(p => models.some(m => ageKey(m) === p)).map(p => [p, period(p)]);
+  if (models.some(m => ageKey(m) === 'none')) ages.push(['none', W.notStated]);
+  const search = el('input', { type: 'search', id: 'g3d-q', placeholder: W.searchHint, autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search', oninput: e => { filters.q = e.target.value; apply(); } });
+  const sort = el('select', { id: 'g3d-sort', onchange: e => { filters.sort = e.target.value; apply(); } }, Object.entries(W.sorts).map(([v, t]) => el('option', { value: v }, t)));
+  cards = new Map(models.map(m => [m.key, card(m)]));
+  listBox.replaceChildren(
+    el('form', { class: 'tools', role: 'search', onsubmit: e => { e.preventDefault(); search.blur(); } },
+      el('div', { class: 'field field-q' }, el('label', { for: 'g3d-q' }, W.search), search),
+      chips('piece', W.piece, [['', W.all], ...codes.map(c => [c, W.pieces[c]])]),
+      chips('age', W.age, [['', W.all], ...ages])),
+    el('div', { class: 'results' }, el('p', { id: 'g3d-count', role: 'status' }), el('label', { for: 'g3d-sort' }, W.sort), sort),
+    el('div', { class: 'mgrid', id: 'g3d-grid' }, [...cards.values()]),
+    el('div', { class: 'empty', id: 'g3d-empty', hidden: true }));
+}
+
+function apply(keepUrl) {
+  shown = models.filter(m => matches(m)).sort(SORTS[filters.sort]);
+  $('g3d-q').value !== filters.q && ($('g3d-q').value = filters.q);
+  $('g3d-sort').value = filters.sort;
+  for (const name of ['piece', 'age']) {
+    const pool = models.filter(m => matches(m, name));
+    for (const input of listBox.querySelectorAll(`input[name=${name}]`)) {
+      const n = input.value ? pool.filter(m => (name === 'piece' ? m.code : ageKey(m)) === input.value).length : pool.length;
+      input.checked = input.value === filters[name];
+      if (keepUrl && input.checked && input.value) input.closest('.chips-row').scrollLeft = input.parentNode.offsetLeft - 40;   // a shared address may pick one that is out of sight
+      input.disabled = !n && !input.checked;
+      input.parentNode.querySelector('b').textContent = n;
+    }
+  }
+  const keep = new Set(shown.map(m => m.key));
+  for (const [key, node] of cards) node.hidden = !keep.has(key);
+  $('g3d-grid').append(...shown.map(m => cards.get(m.key)));
+  for (const m of shown.slice(0, 10)) cards.get(m.key).querySelector('img')?.setAttribute('loading', 'eager');
+  $('g3d-count').textContent = W.count(shown.length, models.length, new Set(models.map(m => m.genus)).size);
+  const empty = $('g3d-empty');
+  empty.hidden = shown.length > 0;
+  if (!shown.length) {
+    const guess = nearest(filters.q);
+    empty.replaceChildren(el('p', {}, W.none, guess && ` ${W.suggest} `, guess && el('button', { type: 'button', class: 'linkish', onclick: () => { Object.assign(filters, { q: guess, piece: '', age: '' }); apply(); } }, guess), guess && '?'),
+      el('button', { type: 'button', class: 'btn', onclick: () => { Object.assign(filters, { q: '', piece: '', age: '' }); apply(); $('g3d-q').focus(); } }, W.clear));
+  }
+  indexUrl = filterUrl();
+  if (!keepUrl) history.replaceState(null, '', indexUrl);
+  languageLinks();
+}
+
+// "estegosaurio" → Stegosaurus. Only asked when a search finds nothing.
+function nearest(q) {
+  const a = fold(q.trim());
+  if (a.length < 4) return null;
+  const best = [...new Set(models.map(m => m.genus))].map(g => [distance(a, fold(g)), g]).sort((x, y) => x[0] - y[0])[0];
+  return best[0] <= Math.max(1, Math.floor(a.length / 3)) ? best[1] : null;
+}
+function distance(a, b) {
+  let row = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length];
+}
+
+// ── One model ────────────────────────────────────────────────────────────────────────────────────
+function findModel(id) {
+  const key = id.toLowerCase();
+  // The whole address first; a genus alone (?m=bison) opens its best piece, the same one the app shows.
+  return models.find(m => m.key === key) ?? models.filter(m => m.genus.toLowerCase() === key).sort(byPiece)[0] ?? null;
+}
+
+function modelPage(m) {
+  const row = (label, ...value) => value[0] && [el('dt', {}, label), el('dd', {}, ...value)];
+  const name = m.piece + (m.detail ? ` · ${m.detail}` : '');
+  const order = shown.includes(m) ? shown : [...models].sort(SORTS[filters.sort]);
+  const at = order.indexOf(m);
+  const step = (o, dir) => o ? el('a', { class: `step step-${dir}`, href: modelUrl(o), rel: dir }, dir === 'prev' && icon('prev'), el('span', {}, el('small', {}, W[dir]), o.genus), dir === 'next' && icon('next')) : el('span');
+  const family = models.filter(o => o.genus === m.genus && o !== m).sort(byPiece);
+  const alike = family.length ? family : models.filter(o => o.code === m.code && o !== m).sort(byPiece).slice(0, 6);
+  const posts = (READ[m.genus] ?? []).map(k => POSTS[k]);
+  const share = el('button', { type: 'button', class: 'btn btn-quiet', onclick: async () => {
+    try { await navigator.clipboard.writeText(location.origin + modelUrl(m)); share.textContent = W.shared; say(W.shared); setTimeout(() => { share.textContent = W.share; }, 2500); } catch { prompt(W.share, location.origin + modelUrl(m)); }
+  } }, W.share);
+  const stage = el('div', { class: 'stage' });
+  modelBox.replaceChildren(
+    el('p', { class: 'crumb' }, el('a', { href: LANG === 'es' ? '/es/' : '/' }, 'PaleoDex'), ' → ', el('a', { href: indexUrl, 'data-back': '' }, W.allModels), ` → ${m.genus}`),
+    el('div', { class: 'one' },
+      el('header', { class: 'one-head' }, el('h1', { tabindex: '-1' }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, W.kind[m.kind])),
+      el('div', { class: 'one-view' }, stage, el('nav', { class: 'steps' }, step(order[at - 1], 'prev'), step(order[at + 1], 'next'))),
+      el('div', { class: 'one-facts' },
+        el('dl', {},
+          row(W.size, m.metres && metres(m.metres)),
+          row(W.specimen, m.specimen),
+          row(W.ageRow, m.age?.long, m.age?.period && timeline(m.age.period)),
+          row(W.place, m.place),
+          row(W.credit, m.credit),
+          row(W.licence, m.licence && (m.licenceUrl ? out(m.licenceUrl, m.licence) : m.licence)),
+          m.creditRequired && row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
+          row(W.source, m.source && out(m.source, /^https:\/\/n2t\.net\//.test(m.source) ? W.museumRecord : W.viewSource))),
+        share)),
+    posts.length ? el('section', { class: 'also' }, el('h2', {}, W.read), el('ul', { class: 'posts' }, posts.map(p => el('li', {}, el('a', { href: BLOG + p[0] }, p[LANG === 'es' ? 2 : 1]))))) : '',
+    alike.length ? el('section', { class: 'also' }, el('h2', {}, family.length ? W.more(m.genus) : W.alike), el('div', { class: 'mgrid' }, alike.map(card))) : '');
+  viewer = openViewer(stage, m, name);
+}
+
+function timeline(p) {
+  const i = PERIODS.indexOf(p), last = PERIODS.length - 1;
+  const at = i === 0 ? 'left:0;transform:none' : i === last ? 'right:0;transform:none' : `left:${((i + 0.5) / PERIODS.length * 100).toFixed(1)}%`;
+  return el('span', { class: 'time' },
+    el('span', { class: 'time-bar', 'aria-hidden': 'true' }, PERIODS.map(x => el('i', { class: x === p ? 'on' : null, title: period(x) }))),
+    el('span', { class: 'time-ends' }, el('span', { class: i < 3 && 'gone' }, W.older), el('b', { style: at }, period(p)), el('span', { class: i > last - 3 && 'gone' }, W.younger)));
+}
+
+// ── The viewer. One at a time: closing it removes the model from memory. ─────────────────────────
+function hasWebGL() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl2');
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
+    return !!gl;
+  } catch { return false; }
+}
+
+function openViewer(stage, m, name) {
+  let mv = null, finished = false, closed = false, attempt = 0, timer = 0, pct = 0, quiet = 0, drawn = false, seconds = 0;
+  const bar = el('i'), status = el('p', { class: 'cover-text' }), note = el('p', { class: 'cover-note' });
+  const cover = el('div', { class: 'cover' }, el('img', { src: m.thumb, alt: '', onerror: e => e.target.remove() }), el('div', { class: 'cover-foot' }, status, note, el('div', { class: 'track' }, bar)));
+  const problem = el('div', { class: 'problem', hidden: true });
+  const tool = (ic, label, act) => el('button', { type: 'button', class: 'tool', 'aria-label': label, title: label, onclick: act }, icon(ic));
+  const fullBtn = tool('full', W.full, () => setFull(!stage.classList.contains('is-full')));
+  const hint = matchMedia('(pointer: coarse)').matches ? W.hintTouch : W.hintMouse;
+  const tools = el('div', { class: 'toolbar' }, el('span', { class: 'hint' }, hint),
+    tool('in', W.zoomIn, () => mv?.zoom(3)), tool('out', W.zoomOut, () => mv?.zoom(-3)), tool('reset', W.reset, reset), fullBtn);
+  const scene = el('div', { class: 'scene' }, cover, problem);
+  stage.replaceChildren(scene, tools);
+
+  function setFull(on) {
+    stage.classList.toggle('is-full', on);
+    document.documentElement.classList.toggle('g3d-full', on);
+    fullBtn.replaceChildren(icon(on ? 'off' : 'full'));
+    fullBtn.setAttribute('aria-label', on ? W.fullOff : W.full); fullBtn.title = on ? W.fullOff : W.full;
+    if (mv) mv.touchAction = on ? 'none' : 'pan-y';   // in the page, an up-down swipe must still scroll the page
+  }
+  const onKey = e => { if (e.key === 'Escape') setFull(false); };
+  document.addEventListener('keydown', onKey);
+
+  async function reset() {
+    if (!mv) return;
+    // The viewer ignores a view equal to the last one it was given, so hand it the present one first.
+    mv.cameraOrbit = mv.getCameraOrbit().toString(); mv.cameraTarget = mv.getCameraTarget().toString(); mv.fieldOfView = `${mv.getFieldOfView()}deg`;
+    await mv.updateComplete;
+    mv.cameraOrbit = m.orbit; mv.cameraTarget = 'auto auto auto'; mv.fieldOfView = 'auto';
+  }
+
+  function show(code) {
+    clearInterval(timer);
+    mv?.remove(); mv = null;
+    tools.classList.add('off');
+    cover.classList.add('still');
+    problem.replaceChildren(el('p', { role: 'alert' }, W.error[code]), code === 'webgl' ? '' : el('button', { type: 'button', class: 'btn', onclick: () => {
+      // The viewer library can only start once per page, so those two failures need a fresh page.
+      if (code === 'viewer' || code === 'graphics') location.reload(); else start();
+    } }, W.retry));
+    problem.hidden = false;
+    if (code === 'offline') addEventListener('online', () => { if (!closed && !problem.hidden) start(); }, { once: true });
+  }
+  // One error per attempt. A dropped connection can break the download before the browser says it is offline, so wait a moment.
+  function fail(code, n) {
+    if (closed || finished || n !== attempt) return;
+    finished = true;
+    let sent = false;
+    const report = () => { if (sent || closed || n !== attempt) return; sent = true; show(code !== 'graphics' && navigator.onLine === false ? 'offline' : code); };
+    if (code === 'graphics' || navigator.onLine === false) return report();
+    addEventListener('offline', report, { once: true });
+    setTimeout(report, 1500);
+  }
+
+  async function start() {
+    const n = ++attempt;
+    clearInterval(timer);
+    finished = false; pct = 0; quiet = 0; seconds = 0;
+    problem.hidden = true; cover.hidden = false; cover.classList.remove('still'); tools.classList.add('off');
+    note.textContent = ''; progress(0);
+    if (!hasWebGL()) { finished = true; return show('webgl'); }
+    // Slow is fine, stuck is not: give up after 25 s without progress, counting only seconds in which the page was drawn.
+    (function frame() { drawn = true; if (!closed && !finished && n === attempt) requestAnimationFrame(frame); })();
+    timer = setInterval(() => {
+      if (finished) return clearInterval(timer);
+      if (!drawn) { quiet = 0; return; }
+      drawn = false;
+      if (++seconds === 8) { note.textContent = W.slow; say(W.slow); }
+      if (++quiet > 25) fail('stalled', n);
+    }, 1000);
+    try {
+      self.ModelViewerElement = self.ModelViewerElement || { dracoDecoderLocation: DECODER };
+      await import(VIEWER);
+      customElements.get('model-viewer').modelCacheSize = 0;   // keep no closed model in memory
+    } catch { return fail('viewer', n); }
+    if (closed || n !== attempt) return;
+    mv = el('model-viewer', { 'camera-controls': '', 'disable-tap': '', 'interaction-prompt': 'none', 'shadow-intensity': '0.6', loading: 'eager', 'touch-action': stage.classList.contains('is-full') ? 'none' : 'pan-y',
+      alt: `${m.genus}. ${name}`, 'camera-orbit': m.orbit,
+      // Screen-reader words in the page's language; the twelve "view from" positions stay silent, as in the app.
+      a11y: JSON.stringify({ 'interaction-prompt': hint, ...Object.fromEntries(['', 'upper-', 'lower-'].flatMap(p => ['front', 'right', 'back', 'left'].map(s => [p + s, '']))) }),
+      onprogress: e => { const p = Math.round(e.detail.totalProgress * 100); if (n === attempt && p !== pct) { quiet = 0; progress(p); } },
+      onload: () => { if (closed || finished || n !== attempt) return; finished = true; cover.hidden = true; tools.classList.remove('off'); say(W.loaded); },
+      onerror: e => { const lost = e.detail?.type === 'webglcontextlost'; if (lost && finished && n === attempt) finished = false; fail(lost ? 'graphics' : 'model', n); } },
+      // The library puts an invisible dot in the exact centre, and a press on it does not turn the model. This empties it.
+      el('span', { slot: 'pan-target' }));
+    // A second try asks for the file again instead of reusing the copy that failed.
+    mv.setAttribute('src', m.glb + (n > 1 ? `?try=${n}` : ''));
+    scene.prepend(mv);
+  }
+  function progress(p) {
+    pct = p;
+    bar.style.transform = `scaleX(${p / 100})`;
+    status.textContent = `${W.loading} · ${p}%` + (m.bytes ? ` · ${num(m.bytes / 1e6, 1)} MB` : '');
+  }
+  say(W.loading);
+  start();
+  return { close() { closed = true; clearInterval(timer); document.removeEventListener('keydown', onKey); setFull(false); mv?.remove(); mv = null; stage.replaceChildren(); } };
+}
+
+// ── Moving between the two views ─────────────────────────────────────────────────────────────────
+const plainTitle = document.title, plainDescription = document.querySelector('meta[name=description]').content;
+function languageLinks() {
+  const q = location.search, set = (sel, attr, v) => document.querySelectorAll(sel).forEach(n => n.setAttribute(attr, v));
+  set('.langsw a', 'href', (LANG === 'es' ? '/3d/' : '/es/3d/') + q);
+  const m = new URLSearchParams(q).get('m'), tail = m ? `?m=${encodeURIComponent(m)}` : '';
+  set('link[rel=canonical], link[rel=alternate][hreflang=' + LANG + ']', 'href', `https://paleodex.co${HOME}${tail}`);
+  set('link[rel=alternate][hreflang=en], link[rel=alternate][hreflang=x-default]', 'href', `https://paleodex.co/3d/${tail}`);
+  set('link[rel=alternate][hreflang=es]', 'href', `https://paleodex.co/es/3d/${tail}`);
+}
+function message(box, title, body, ...actions) { box.replaceChildren(el('div', { class: 'notice' }, el('h2', { tabindex: '-1' }, title), body && el('p', {}, body), actions)); }
+
+function route(moved) {
+  viewer?.close(); viewer = null;
+  const id = new URLSearchParams(location.search).get('m');
+  document.documentElement.classList.toggle('g3d-one', id !== null);
+  if (id === null) {
+    modelBox.replaceChildren();
+    document.title = plainTitle; document.querySelector('meta[name=description]').content = plainDescription;
+    readFilters(); apply(true);
+    if (moved) scrollTo({ top: indexScroll, behavior: 'instant' });
+    return;
+  }
+  const m = findModel(id);
+  if (!m) {
+    message(modelBox, W.noModel, W.noModelBody, el('a', { class: 'btn', href: HOME, 'data-back': '' }, W.allModels));
+    document.title = `${W.noModel} — PaleoDex`;
+  } else {
+    if (id !== m.key) history.replaceState(null, '', modelUrl(m));
+    modelPage(m);
+    const name = m.detail ?? m.piece;
+    document.title = W.title(m.genus, name.toLowerCase());
+    document.querySelector('meta[name=description]').content = W.describe(m.genus, cap(name), W.kind[m.kind]);
+  }
+  languageLinks();
+  if (moved) { scrollTo({ top: 0, behavior: 'instant' }); modelBox.querySelector('h1, h2')?.focus({ preventScroll: true }); }
+}
+
+document.addEventListener('click', e => {
+  const a = e.target.closest?.('a[href]');
+  if (!a || !models || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target) return;
+  const url = new URL(a.href);
+  if (url.origin !== location.origin || url.pathname !== HOME || url.hash) return;
+  e.preventDefault();
+  if (!document.documentElement.classList.contains('g3d-one')) indexScroll = scrollY;
+  history.pushState(null, '', url.pathname + url.search);
+  route(true);
+});
+addEventListener('popstate', () => { if (models) route(true); });
+// Remember where the list was when Back or Forward leaves it, too.
+addEventListener('scroll', () => { if (!document.documentElement.classList.contains('g3d-one')) indexScroll = scrollY; }, { passive: true });
+
+async function load() {
+  const one = document.documentElement.classList.contains('g3d-one'), box = one ? modelBox : listBox;
+  const host = new URL(BASE).hostname;
+  // The test address must never serve the public site: say so plainly instead.
+  if (/(^|\.)r2\.dev$/.test(host) && /(^|\.)paleodex\.co$/.test(location.hostname)) return message(box, W.notYet);
+  box.replaceChildren(el('p', { class: 'wait', role: 'status' }, W.listLoading));
+  try {
+    const res = await fetch(`${BASE}/catalog.json`, { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
+    models = res.ok ? readCatalog(await res.json()) : null;
+  } catch { models = null; }
+  if (!models) {
+    message(box, navigator.onLine === false ? W.listOffline : W.listFail, null, el('button', { type: 'button', class: 'btn', onclick: load }, W.retry));
+    return;
+  }
+  history.scrollRestoration = 'manual';
+  buildIndex();
+  readFilters(); apply(true);
+  route(false);
+}
+load();
