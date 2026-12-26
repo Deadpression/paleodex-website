@@ -33,6 +33,25 @@
 }
 ]
 },
+"Albicetus": {
+"lang": "en",
+"title": "Albicetus",
+"url": "https://en.wikipedia.org/w/index.php?title=Albicetus&oldid=1381621767",
+"lead": "Albicetus is a genus of stem-sperm whales that lived during the Miocene Epoch, around 15 million years ago, and was discovered in Santa Barbara, California in 1909. It was categorized for decades as belonging to a group of extinct walruses erroneously thought to be sperm whales. It was named Albicetus, meaning \"white whale\", is a reference to the leviathan in Herman Melville's classic 1851 novel Moby-Dick. Albicetus is estimated to be to about 6 meters (20 ft) long.",
+"sections": [
+{
+"heading": "Description",
+"short": "[…] It is thought to have primarily preyed on vertebrates such as whales, pinnipeds, and fish.",
+"more": "The type specimen, USNM 10923, consists of a partial skull (mainly remains of the beak) and isolated tooth fragments. Comparing the occipital condyle length with antorbital notch (slits in the skull right before the snout) width of other primitive sperm whale, the total body length is estimated to be between 5.9–6.3 m (19–21 ft). The preserved length of the beak is 81.9 cm (2.69 ft). The estimated total skull length is about 1.44 meters (4.7 ft)."
+},
+{
+"heading": "Etymology",
+"short": "The genus Albicetus derives from the Latin albus \"white\" and cetus \"whale\", and so literally means \"white whale\". It was named in reference to the antagonist Moby Dick from Herman Melville's novel Moby-Dick.",
+"more": "This reference was done both in honor of Melville and as a reference to the most notable traits of the Moby Dick–including an \"unwonted magnitude\", light color, and a crooked and deformed lower jaw–which coincidentally also describe the traits found in the Albicetus oxymycterus holotype specimen (the fossils themselves possess a light hue). The species name oxymycterus is derived from the Ancient Greek ὀξύς oxy \"sharp\" and μυκτήρ mycter \"nose\"."
+}
+],
+"version": "2026-10-23"
+},
 "Allosaurus": {
 "lang": "en",
 "title": "Allosaurus",
@@ -140,6 +159,24 @@
 }
 ]
 },
+"Bennettazhia": {
+"lang": "en",
+"title": "Bennettazhia",
+"url": "https://en.wikipedia.org/wiki/Bennettazhia",
+"lead": "Bennettazhia is a genus of tapejaromorph pterosaur which lived during the Albian stage of the Early Cretaceous from what is now the Hudspeth Formation of the state of Oregon in the United States. Although originally identified as a species of the pteranodontoid pterosaur Pteranodon, Bennettazhia is now thought to have been a different animal. The type and only species is B. oregonensis.",
+"sections": [
+{
+"heading": "Description",
+"short": "Bennettazhia was a medium-sized pterosaur with an estimated wingspan of 4 metres (13 ft). In 2007, American biologist Michael Habib revealed the result of a study by CAT-scan of the type specimen of Bennettazhia.",
+"more": "The humerus, 183 millimeters (7.2 in) long, is uncrushed, which is uncommon for a pterosaur fossil and therefore offered a rare opportunity to investigate the bone structure. Apart from the thin bone wall, the humerus was filled with a spongy tissue consisting of trabeculae, very thin bone layers and struts, forming a light yet strong construction. Habib inferred that such strength would have allowed even very large pterosaurs to launch themselves from the ground using their forelimbs. The same investigation made a better classification possible. The humerus has an elongated deltopectoral crest that is unwarped. Both dsungaripterids and azhdarchoids show this feature, but only the latter group is typified by such a very thin outer bone wall. Habib concluded that Bennettazhia was a member of the Azhdarchoidea, a more encompassing group than the Azhdarchidae."
+},
+{
+"heading": "Discovery and history",
+"short": "In 1928, Charles Gilmore named a new species of Pteranodon: P. oregonensis.",
+"more": "A humerus (holotype MPUC V.126713), two fused dorsal vertebrae and the broken-off end of some joint bone had been unearthed from the Lower Cretaceous (Albian stage) beds of the Hudspeth Formation in Wheeler County, Oregon, United States, to which the specific epithet refers. Gilmore noted similarities to Nyctosaurus though the specimens were larger. In 1989, S. Christopher Bennett concluded that the remains might be those of a member of the Azhdarchidae instead of a pteranodontid. In 1991, Russian paleontologist Lev Nessov therefore named a new azhdarchid genus: Bennettazhia. The genus name honors Bennett and combines his name with Persian azhdarha, \"dragon\", a reference to Azhdarcho, the type genus of the Azhdarchidae. Bennett himself in 1994 changed his opinion and stated that it belonged to the Dsungaripteridae. Since then, some authors including Bennett himself have classified this genus as a sister group to the Tapejaridae or possibly a member of the Thalassodrominae. In 2023, the discovery of guano and unusual fragmentation of ammonites from the Hudspeth Formation have been interpreted as evidence that this pterosaur ate molluscs and formed large colonies on nearby cliffs similar to modern seagull rookeries. New remains of this pterosaur are also reported, including two isolated teeth (F127985A and F127910B) and an edentulous (teeth-lacking) section of the lower mandible (F127960). However, in 2025, it was noted that these remains were referred to Bennettazhia without any overlap with the holotype specimen. These specimens were considered to be material of a dsungaripteromorph, representing a distinct taxon from Bennettazhia."
+}
+]
+},
 "Bison": {
 "lang": "en",
 "title": "Bison",
@@ -211,6 +248,19 @@
 "heading": "Reproduction",
 "short": "Calamites reproduced by means of spores, which were produced in small sacs organized into cones. They are also known to have possessed massive underground rhizomes, which allowed for the production of clones of one tree.",
 "more": "This is the only group of trees of their period known to have a clonal habit. This type of asexual reproduction would allow them to spread quickly into new territory, and help to anchor them firmly in the unstable ground along rivers and in newly deposited delta sediments. The rhizomes of Calamites look quite similar to the stems in most cases, but have nodes that get progressively closer together as they approach the apical area (the growth tip that spreads outward through the soil)."
+}
+]
+},
+"Camelops": {
+"lang": "en",
+"title": "Camelops",
+"url": "https://en.wikipedia.org/wiki/Camelops",
+"lead": "Camelops is an extinct genus of camel that lived in North and Central America from the middle Pliocene to the end of the Pleistocene. […] Its name is derived from the Ancient Greek κάμηλος and ὄψ, i.e. \"camel-face\". Camelops lived across Western North America, ranging from the Pacific Coast to the Great Plains, southwards to Honduras and northwards to Alaska.",
+"sections": [
+{
+"heading": "Description",
+"short": "Camelops hesternus was a large camel with a bodyform similar to a living dromedary, reaching a shoulder height of 2.3 m (7 ft 7 in) with body mass estimates ranging from 437 kilograms (963 lb) to 826 kilograms (1,821 lb), to around 1,000 kilograms (2,200 lb), though the size of the species was variable, with individuals known from the far north of the species range in Alaska and Yukon being considerably smaller than those from elsewhere.",
+"more": "Whether Camelops had humps or not like living camels is uncertain. The skull has 1 incisor, 1 canine, 2 premolars and 3 molars in each half of the upper jaw, and 3 incisors, 1 canine, 1 premolar and 3 molars in each half of the lower jaw. The upper first premolar and both upper and lower second premolars are absent, with the lower first premolar usually absent and only occasionally present. The molar and premolar teeth are very high-crowned (hypsodont), with the molars being slender relative to their length, with the canines, upper third premolar and lower fourth premolar being reduced in size. The premaxilla bone is robust, with the rostrum of the skull being elongate, with the facial region of the skull not exhibiting considerable shortening. The nasal bones are strongly arched. The brain is relatively large, estimated at 990 grams (2.18 lb). The mandible is relatively deep. The limbs are relatively elongate (around 20% longer than those of living dromedaries) but robust. The metapodial bones are robust and relatively short."
 }
 ]
 },
@@ -545,6 +595,19 @@
 "heading": "Description",
 "short": "Meniscotherium was an herbivore and had hooves. Fossils have been found in Utah, New Mexico and Colorado.",
 "more": "Many individuals have been found together, indicating that it lived in groups. Body mass in M. chamense is estimated to be 5–17 kg, making it about the size of a small dog. The molars of Meniscotherium were crescentic in pattern, with the upper molars bearing two cusps that formed an outer wall. The lower molars had two crescents, similar to other ungulate groups like perissodactyls and artiodactyls. The feet are similar to those of hyraxes, which has led to Meniscotheriinae being placed within Hyracoidea historically, though this proposal has fallen out of favor. A 2014 cladistic analysis places it within stem perissodactyls. Historically, Meniscotherium and relatives were placed within Condylarthra, alongside other Phenacodontids. This grouping is no longer supported, as well as their placement in the obsolete family Meniscotheriidae."
+}
+]
+},
+"Merycodus": {
+"lang": "en",
+"title": "Merycodus",
+"url": "https://en.wikipedia.org/wiki/Merycodus",
+"lead": "Merycodus is an extinct genus of the artiodactyl family Antilocapridae. Fossils of this genus have been found in the Santa Fe Group of New Mexico.",
+"sections": [
+{
+"heading": "Description",
+"short": "Merycodus had relatively short horn shafts with tines of nearly equal size that were about as long as the shaft. Species traditionally included in Meryceros had horns that were generally larger and more laterally compressed.",
+"more": "The horns typically have 3 tines. Merycodus had hypsodont teeth. There is no indication of lateral digits in any of the feet of Merycodus."
 }
 ]
 },

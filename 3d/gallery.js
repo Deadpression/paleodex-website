@@ -25,7 +25,7 @@ const W = {
     hintTouch: 'Drag to turn · pinch to zoom', hintMouse: 'Drag to turn · scroll to zoom',
     zoomIn: 'Zoom in', zoomOut: 'Zoom out', reset: 'Back to the first view', full: 'Full screen', fullOff: 'Leave full screen', retry: 'Try again',
     share: 'Copy link', shared: 'Link copied', prev: 'Previous', next: 'Next',
-    size: 'Size of this piece', specimen: 'Specimen', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
+    size: 'Size of this piece', specimen: 'Specimen', titled: 'Museum title', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
     source: 'Source', museumRecord: 'Museum record', viewSource: 'View source', newTab: 'opens in a new tab',
     older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex',
     about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: '[…] marks a passage left out.', inEnglish: null, unfold: 'Read more', fold: 'Show less',
@@ -49,7 +49,7 @@ const W = {
     hintTouch: 'Arrastra para girar · pellizca para ampliar', hintMouse: 'Arrastra para girar · usa la rueda para ampliar',
     zoomIn: 'Acercar', zoomOut: 'Alejar', reset: 'Volver a la vista inicial', full: 'Pantalla completa', fullOff: 'Salir de pantalla completa', retry: 'Reintentar',
     share: 'Copiar enlace', shared: 'Enlace copiado', prev: 'Anterior', next: 'Siguiente',
-    size: 'Tamaño de esta pieza', specimen: 'Ejemplar', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
+    size: 'Tamaño de esta pieza', specimen: 'Ejemplar', titled: 'Título en el museo', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
     source: 'Fuente', museumRecord: 'Registro del museo', viewSource: 'Ver fuente', newTab: 'se abre en otra pestaña',
     older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex',
     about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: '[…] indica un pasaje omitido.', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
@@ -75,6 +75,11 @@ const POSTS = {
 };
 const READ = { Archaeopteryx: ['arch'], Stegosaurus: ['steg', 'wars'], Triceratops: ['tric', 'wars'], Allosaurus: ['wars'], Mammuthus: ['lyuba', 'last'], Canis: ['wolf'] };
 
+// A genus that is less certain than the rest, by specimen. It says so only while the catalog gives the piece this genus.
+const DOUBT = {
+  'USNM V 1031': ['Merycodus', { en: 'The museum places this piece in Antilocapridae, the pronghorn family. The genus is less certain.', es: 'El museo clasifica esta pieza en Antilocapridae, la familia del berrendo. El género es menos seguro.' }[LANG]],
+};
+
 // ── The catalog ──────────────────────────────────────────────────────────────────────────────────
 const RANK = ['skeleton', 'slab', 'skull', 'jaw', 'tooth', 'limb_bone', 'vertebra', 'bone', 'exoskeleton', 'shell', 'plant', 'trackway'];
 const GLB = /^models\/[A-Za-z0-9._-]+\.glb$/, THUMB = /^thumbs\/[A-Za-z0-9._-]+\.webp$/;
@@ -94,14 +99,15 @@ function readCatalog(c) {
       key: `${m.genus}-${m.slug}`.toLowerCase(), genus: m.genus, slug: m.slug, glb: `${BASE}/${m.glb}`, bytes: m.glb_bytes, thumb: `${BASE}/${m.thumb}`,
       code, kind, piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail,
       metres: m.length_m > 0 ? m.length_m : null, orbit: str(m.camera_orbit) ?? '0deg 75deg auto', age, place: readPlace(str(m.locality)),
-      specimen: str(m.specimen), credit: str(m.credit), creditRequired: m.credit_required === true, changes: str(m.changes),
+      specimen: str(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), creditRequired: m.credit_required === true, changes: str(m.changes),
       licence: str(m.licence), licenceUrl: link(m.licence_url), source: link(m.source_url),
     };
-    out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, m.locality, m.geologic_age].join(' '));
+    out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, out.titled, m.locality, m.geologic_age].join(' '));
     return out;
   });
   return list.length ? list : null;
 }
+const museumGenus = m => m.titled?.split(' ')[0];   // only where the museum's name for the piece differs from ours
 const rank = m => { const i = RANK.indexOf(m.code); return i < 0 ? RANK.length : i; };
 const byName = (a, b) => (a.genus < b.genus ? -1 : a.genus > b.genus ? 1 : 0);
 const byPiece = (a, b) => rank(a) - rank(b) || (b.metres ?? 0) - (a.metres ?? 0) || byName(a, b) || (a.slug < b.slug ? -1 : 1);
@@ -218,6 +224,7 @@ function card(m) {
     el('span', { class: 'mcard-name' }, m.genus),
     el('span', { class: 'mcard-piece' }, m.piece + (m.detail ? ` · ${m.detail}` : '')),
     m.age && el('span', { class: 'mcard-age' }, m.age.short),
+    m.titled && el('span', { class: 'mcard-age' }, `${W.titled}: ${m.titled}`),   // why a search for the museum's name finds this one
     twin && el('span', { class: 'mcard-age' }, m.specimen));
 }
 
@@ -279,7 +286,7 @@ function apply(keepUrl) {
 function nearest(q) {
   const a = fold(q.trim());
   if (a.length < 4) return null;
-  const best = [...new Set(models.map(m => m.genus))].map(g => [distance(a, fold(g)), g]).sort((x, y) => x[0] - y[0])[0];
+  const best = [...new Set(models.flatMap(m => [m.genus, museumGenus(m)]).filter(Boolean))].map(g => [distance(a, fold(g)), g]).sort((x, y) => x[0] - y[0])[0];
   return best[0] <= Math.max(1, Math.floor(a.length / 3)) ? best[1] : null;
 }
 function distance(a, b) {
@@ -296,7 +303,11 @@ function distance(a, b) {
 function findModel(id) {
   const key = id.toLowerCase();
   // The whole address first; a genus alone (?m=bison) opens its best piece, the same one the app shows.
-  return models.find(m => m.key === key) ?? models.filter(m => m.genus.toLowerCase() === key).sort(byPiece)[0] ?? null;
+  const exact = models.find(m => m.key === key) ?? models.filter(m => m.genus.toLowerCase() === key).sort(byPiece)[0];
+  if (exact) return exact;
+  // An address from before the catalog corrected a genus: the specimen in it is still the same, or the name is the museum's.
+  const before = models.filter(m => /^[a-z]+$/.test(key.slice(0, -m.slug.length - 1)) && key.endsWith(`-${m.slug.toLowerCase()}`));
+  return (before.length === 1 ? before[0] : models.filter(m => museumGenus(m)?.toLowerCase() === key).sort(byPiece)[0]) ?? null;
 }
 
 function modelPage(m) {
@@ -315,12 +326,13 @@ function modelPage(m) {
   modelBox.replaceChildren(
     el('p', { class: 'crumb' }, el('a', { href: LANG === 'es' ? '/es/' : '/' }, 'PaleoDex'), ' → ', el('a', { href: indexUrl, 'data-back': '' }, W.allModels), ` → ${m.genus}`),
     el('div', { class: 'one' },
-      el('header', { class: 'one-head' }, el('h1', { tabindex: '-1' }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, W.kind[m.kind])),
+      el('header', { class: 'one-head' }, el('h1', { tabindex: '-1' }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, W.kind[m.kind]), m.doubt && el('p', { class: 'one-kind' }, m.doubt)),
       el('div', { class: 'one-view' }, stage, el('nav', { class: 'steps' }, step(order[at - 1], 'prev'), step(order[at + 1], 'next'))),
       el('div', { class: 'one-facts' },
         el('dl', {},
           row(W.size, m.metres && metres(m.metres)),
           row(W.specimen, m.specimen),
+          row(W.titled, m.titled),
           row(W.ageRow, m.age?.long, m.age?.period && timeline(m.age.period)),
           row(W.place, m.place),
           row(W.credit, m.credit),
@@ -515,7 +527,7 @@ function route(moved) {
     modelPage(m);
     const name = m.detail ?? m.piece;
     document.title = W.title(m.genus, name.toLowerCase());
-    document.querySelector('meta[name=description]').content = W.describe(m.genus, cap(name), W.kind[m.kind]);
+    document.querySelector('meta[name=description]').content = W.describe(m.genus, cap(name), W.kind[m.kind]) + (m.doubt ? ` ${m.doubt}` : '');
   }
   languageLinks();
   if (moved) { scrollTo({ top: 0, behavior: 'instant' }); modelBox.querySelector('h1, h2')?.focus({ preventScroll: true }); }

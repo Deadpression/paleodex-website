@@ -28,6 +28,25 @@
 }
 ]
 },
+"Albicetus": {
+"lang": "en",
+"title": "Albicetus",
+"url": "https://en.wikipedia.org/w/index.php?title=Albicetus&oldid=1381621767",
+"lead": "Albicetus is a genus of stem-sperm whales that lived during the Miocene Epoch, around 15 million years ago, and was discovered in Santa Barbara, California in 1909. It was categorized for decades as belonging to a group of extinct walruses erroneously thought to be sperm whales. It was named Albicetus, meaning \"white whale\", is a reference to the leviathan in Herman Melville's classic 1851 novel Moby-Dick. Albicetus is estimated to be to about 6 meters (20 ft) long.",
+"sections": [
+{
+"heading": "Description",
+"short": "[…] It is thought to have primarily preyed on vertebrates such as whales, pinnipeds, and fish.",
+"more": "The type specimen, USNM 10923, consists of a partial skull (mainly remains of the beak) and isolated tooth fragments. Comparing the occipital condyle length with antorbital notch (slits in the skull right before the snout) width of other primitive sperm whale, the total body length is estimated to be between 5.9–6.3 m (19–21 ft). The preserved length of the beak is 81.9 cm (2.69 ft). The estimated total skull length is about 1.44 meters (4.7 ft)."
+},
+{
+"heading": "Etymology",
+"short": "The genus Albicetus derives from the Latin albus \"white\" and cetus \"whale\", and so literally means \"white whale\". It was named in reference to the antagonist Moby Dick from Herman Melville's novel Moby-Dick.",
+"more": "This reference was done both in honor of Melville and as a reference to the most notable traits of the Moby Dick–including an \"unwonted magnitude\", light color, and a crooked and deformed lower jaw–which coincidentally also describe the traits found in the Albicetus oxymycterus holotype specimen (the fossils themselves possess a light hue). The species name oxymycterus is derived from the Ancient Greek ὀξύς oxy \"sharp\" and μυκτήρ mycter \"nose\"."
+}
+],
+"version": "2026-10-23"
+},
 "Allosaurus": {
 "lang": "es",
 "title": "Allosaurus",
@@ -140,6 +159,13 @@
 }
 ]
 },
+"Bennettazhia": {
+"lang": "es",
+"title": "Bennettazhia",
+"url": "https://es.wikipedia.org/wiki/Bennettazhia",
+"lead": "Bennettazhia es un género extinto de pterosaurio (reptil volador). En 1928 Charles Gilmore nombró una nueva especie de Pteranodon: P. oregonensis. Un húmero (holotipo MPUC V.126713), dos vértebras dorsales y el extremo roto de la articulación de algún hueso habían sido desenterrados de los lechos del Cretácico Inferior (Albiense) en la formación Hudspeth en el Condado Wheeler, en el estado de Oregón, EE. UU., al cual debe su nombre científico de especie.",
+"sections": []
+},
 "Bison": {
 "lang": "es",
 "title": "Bison",
@@ -213,6 +239,13 @@
 "more": "Algunas de las ramificaciones del rizoma crecen erectas al suelo formado un tronco vertical hueco organizado también en entrenudos y nudos. En los nudos desarrolla ramificaciones primarias similares y hojas en verticilos o estróbilos portadores de esporangióforos. Así Calamites presenta un tronco o fuste erecto formado por nudos y entrenudos bien caracterizados. Algunos ejemplares fósiles parciales presentan un diámetro de tronco de hasta 15 centímetros. Considerando que las proporciones de crecimiento de estos vegetales se mantienen constantes estos especímenes pudieron alcanzar alturas medias de 4,5 a 6 metros y en casos excepcionales superar los 12 metros como demuestran algunos fustes excepcionalmente conservados de 10 metros. Los fustes de Calamites poseían una gran cavidad interna que se extendía longitudinalmente y sin interrupción desde la base hasta el ápice. Debido a que estos huecos centrales solían llenarse de sedimento una vez muerto el organismo son habituales las impresiones internas de ellos. Se aprecia en estas impresiones unas marcas o ribetes longitudinales de nudo a nudo de hasta 3 milímetros de grosor. En los nudos los ribetes de haces adyacentes podían formar estructuras zigzagueantes al tener diferente disposición de un internudo a otro. Los lugares de inserción de las ramificaciones quedaban marcados en los ribetes internos a modo de cicatriz vascular. En los tallos de mayor tamaño se ha identificado un cilindro de tejido secundario caracterizado por la presencia de canales carinales similares a los que presenta hoy el género Equisetum y formados por protoxilema. En estos canales carinales se observan traqueidas anulares y espirales que dan lugar a un xilema primario de traqueidas con punteaduras escaleriformes. Hacia el exterior se ha observado la presencia de xilema secundario y una epidermis lisa o longitudinalmente estriada. Las ramificaciones originadas en los nudos del fuste tenían una anatomía similar a la de este y en sus nudos formaban otras ramificaciones secundarias, hojas o fructificaciones. Atendiendo a la anatomía de las ramificaciones primarias observada en sus fósiles suelen diferenciarse tres subgéneros dentro de este grupo. El subgénero Stylocalamites posee ramificaciones escasas e irregularmente insertas en el eje principal."
 }
 ]
+},
+"Camelops": {
+"lang": "es",
+"title": "Camelops",
+"url": "https://es.wikipedia.org/wiki/Camelops",
+"lead": "Camelops es un género extinto de mamíferos artiodáctilos de la familia de los camélidos, propio del oeste de Norteamérica, de donde desapareció al final del Pleistoceno hace unos 10 000 años. Su nombre deriva del griego κάμελος («camello») y ὀψ («cara»), por lo que viene a significar «cara de camello».",
+"sections": []
 },
 "Canis": {
 "lang": "es",
@@ -476,6 +509,19 @@
 "url": "https://es.wikipedia.org/wiki/Meniscotherium",
 "lead": "Meniscotherium es un género extinto de mamíferos del tamaño de un perro que existieron hace entre 54 y 38 millones de años. Eran herbívoros y tenían pezuñas. Los fósiles fueron encontrados en Utah, Nuevo México y Colorado. Se han encontrado grupos de varios individuos, lo que indica que vivían en grupos.",
 "sections": []
+},
+"Merycodus": {
+"lang": "es",
+"title": "Merycodus",
+"url": "https://es.wikipedia.org/wiki/Merycodus",
+"lead": "Merycodus es un género extinto de mamífero antilocáprido del orden Artiodactyla que vivió en América del Norte hace 15 a 19 millones de años.",
+"sections": [
+{
+"heading": "Descripción",
+"short": "Es un rumiante ungulado, con características mezcla de ciervo y antílope, y con astas de dos a tres puntas.",
+"more": "Sus molares, especialmente el m3, presentan hipsodoncia, que es un mayor desarrollo de la corona y esmalte más duro lo que le otorga al animal una mayor capacidad para deshacer las duras fibras de las plantas, y reducir el desgaste de sus dientes por la abrasión de este tipo de alimentación. Las pezuñas laterales se encuentran muy reducidas, con rudimentos distales de falanges, no quedando trazas de metapodiales."
+}
+]
 },
 "Mesocyon": {
 "lang": "en",
