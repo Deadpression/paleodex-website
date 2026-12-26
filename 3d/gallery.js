@@ -27,7 +27,7 @@ const W = {
     share: 'Copy link', shared: 'Link copied', prev: 'Previous', next: 'Next',
     size: 'Size of this piece', specimen: 'Specimen', titled: 'Museum title', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
     source: 'Source', museumRecord: 'Museum record', viewSource: 'View source', newTab: 'opens in a new tab',
-    older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex', open: 'Read the article', photo: 'Photo: ', cropped: ', cropped',
+    older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, similar: 'similar fossils', others: 'other fossils', and: 'and', read: 'Read more on PaleoDex', open: 'Read the article', photo: 'Photo: ', cropped: ', cropped',
     about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: '[…] marks a passage left out.', inEnglish: null, unfold: 'Read more', fold: 'Show less',
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
@@ -51,7 +51,7 @@ const W = {
     share: 'Copiar enlace', shared: 'Enlace copiado', prev: 'Anterior', next: 'Siguiente',
     size: 'Tamaño de esta pieza', specimen: 'Ejemplar', titled: 'Título en el museo', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
     source: 'Fuente', museumRecord: 'Registro del museo', viewSource: 'Ver fuente', newTab: 'se abre en otra pestaña',
-    older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex', open: 'Leer el artículo', photo: 'Foto: ', cropped: ', recortada',
+    older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, similar: 'fósiles parecidos', others: 'otros fósiles', and: 'y', read: 'Sigue leyendo en PaleoDex', open: 'Leer el artículo', photo: 'Foto: ', cropped: ', recortada',
     about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: '[…] indica un pasaje omitido.', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
@@ -357,8 +357,7 @@ function modelPage(m) {
   const order = shown.includes(m) ? shown : [...models].sort(SORTS[filters.sort]);
   const at = order.indexOf(m);
   const step = (o, dir) => o ? el('a', { class: `step step-${dir}`, href: modelUrl(o), rel: dir }, dir === 'prev' && icon('prev'), el('span', {}, el('small', {}, W[dir]), o.genus), dir === 'next' && icon('next')) : el('span');
-  const family = models.filter(o => o.genus === m.genus && o !== m).sort(byPiece);
-  const alike = family.length ? family : models.filter(o => o.code === m.code && o !== m).sort(byPiece).slice(0, 6);
+  const more = morePieces(m);
   const posts = READ[m.genus] ?? [];
   const share = el('button', { type: 'button', class: 'btn btn-quiet share', onclick: async () => {
     try { await navigator.clipboard.writeText(location.origin + modelUrl(m)); share.textContent = W.shared; say(W.shared); setTimeout(() => { share.textContent = W.share; }, 2500); } catch { prompt(W.share, location.origin + modelUrl(m)); }
@@ -385,10 +384,27 @@ function modelPage(m) {
       el('dl', { class: 'facts one-below' })),
     about,
     posts.length ? el('section', { class: 'also' }, el('h2', {}, W.read), el('div', { class: posts.length > 1 ? 'reads' : 'reads reads-one' }, posts.map(teaser))) : '',
-    alike.length ? el('section', { class: 'also' }, el('h2', {}, family.length ? W.more(m.genus) : W.alike), el('div', { class: 'mgrid' }, alike.map(card))) : '');
+    more.pieces.length ? el('section', { class: 'also' }, el('h2', {}, more.title), el('div', { class: 'mgrid' }, more.pieces.map(card))) : '');
   fit();
   viewer = openViewer(stage, m, name);
   aboutGenus(about, m.genus);
+}
+
+// The cards at the end of the page come in sixes, which fill rows of six, three and two (see .also .mgrid). First every other piece of
+// the same genus. Then the same type of piece, one per genus before any genus comes twice: the same part (claw, lower jaw) first, then the
+// nearest age, then the nearest place. Only if the type runs out, other types by age and place. The catalog names no animal groups, so
+// none are used, and the title says "similar" only when every added piece is of the same type.
+function morePieces(m) {
+  const family = models.filter(o => o !== m && o.genus === m.genus).sort(byPiece), here = m.place?.split(', ') ?? [];
+  const part = o => (o.piece === m.piece && o.detail === m.detail ? 0 : 1);
+  const years = o => (o.age?.period && m.age?.period ? Math.abs(o.age.order - m.age.order) : 1e6);
+  const near = o => o.place?.split(', ').filter(p => here.includes(p)).length ?? 0;
+  const rest = models.filter(o => o.genus !== m.genus).sort((a, b) => part(a) - part(b) || years(a) - years(b) || near(b) - near(a) || byPiece(a, b));
+  const same = rest.filter(o => o.code === m.code), different = rest.filter(o => o.code !== m.code), seen = new Set();
+  const once = o => !seen.has(o.genus) && seen.add(o.genus);
+  const added = [...new Set([...same.filter(once), ...same, ...different.filter(once), ...different])].slice(0, Math.max(6, Math.ceil(family.length / 6) * 6) - family.length);
+  const title = [family.length && W.more(m.genus), added.length && (added.every(o => o.code === m.code) ? W.similar : W.others)].filter(Boolean).join(` ${W.and} `);
+  return { pieces: [...family, ...added], title: cap(title) };
 }
 
 // The facts stand beside the viewer, and the viewer grows with them as far as the first screen allows. When they are taller than that,
