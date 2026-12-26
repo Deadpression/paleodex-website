@@ -578,3 +578,569 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 - **Author:** Ryan Schwark
 - **Licence:** CC0
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File%3AThylacosmilus_skull_at_AMNH.jpg
+
+## spike-allosaurus-denver-mount.jpg
+- **Post:** did-a-stegosaurus-really-spike-an-allosaurus (EN + ES)
+- **Subject:** the Allosaurus-versus-Stegosaurus mount at the Denver Museum of Nature & Science (museum reconstruction). Used whole, downscaled to 2400 px on the long side.
+- **Author:** mrwynd from Denver, USA
+- **Licence:** CC BY 2.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Allosaurus_attacks_Stegosaurus.jpg
+
+## spike-allosaurus-vertebra.jpg
+- **Post:** did-a-stegosaurus-really-spike-an-allosaurus (EN + ES)
+- **Subject:** five views of the Allosaurus tail vertebra UMNH 10781 with the describer's arrows on the hole. Cropped from the full figure to the five views (the same crop as the video build, `images/multi/carp_views.jpg`), converted from TIFF to JPEG.
+- **Author:** Kenneth Carpenter
+- **Licence:** CC BY-SA 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Thagomizer.tif
+
+## spike-allosaurus-spike-fit.jpg
+- **Post:** did-a-stegosaurus-really-spike-an-allosaurus (EN + ES)
+- **Subject:** a Stegosaurus tail spike seated through the punctured vertebra (the describer's test fit). Used whole, downscaled to 2400 px on the long side.
+- **Author:** Kenneth Carpenter
+- **Licence:** CC BY-SA 4.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Thagomizer_(spike).jpg
+
+## did-lucy-fall-out-of-a-tree (2026-10-23)
+- `lucy-fall-cast-laid-out.jpg` — Cast of Lucy (AL 288-1), Muséum national d'histoire naturelle, Paris, laid out on black. 120 — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Lucy_blackbg.jpg
+  Self-hosted under `/assets/blog/`; same image as the video build (`images/multi/lucy_blackbg.jpg`), otherwise unaltered.
+- `lucy-fall-cleveland-cast.jpg` — Lucy cast, Cleveland Museum of Natural History. Andrew from Cleveland, Ohio, USA — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg
+  Self-hosted; same image as the video build (`images/multi/lucy_cleveland.jpg`), downscaled to 2000 px on the long side.
+- `lucy-fall-hadar-fossils.jpg` — Fossil bones on the ground at Hadar, 1973 mission. Raymonde Bonnefille (Fonds Raymonde Bonnefille, IRD / CNRS / INSU, MédiHAL) — **Licence Ouverte** — https://commons.wikimedia.org/wiki/File:Fonds_Raymonde_Bonnefille_-_Ethiopie,_Hadar_-_Mission_1973_-_Fossiles_dispos%C3%A9s_au_sol_lors_des_explorations_arch%C3%A9ologiques_dans_la_r%C3%A9gion_du_Hadar_(M%C3%A9diHAL_5363943).jpg
+  Self-hosted; same image as the video build (`images/multi/hadar_fossils.jpg`), downscaled to 2000 px on the long side.
+
+## the-first-face-of-a-denisovan (2026-10-25)
+- `denisovan-face-harbin-frontal.jpg` — The Harbin cranium, frontal photograph. Fu, Cao, Dai, Bennett, Feng, Yang, Ping, Pääbo & Ji 2025, *Cell* 188:3919, Figure 1A (panel cropped out of the plate) — **CC BY 4.0** — https://doi.org/10.1016/j.cell.2025.05.040
+  Self-hosted under `/assets/blog/`; same crop as the video build (`images/multi/harbin_frontal_cell2025.jpg`), downscaled to 2000 px on the long side.
+- `denisovan-face-xiahe-mandible.jpg` — The Xiahe mandible, lateral view. Dongju Zhang — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Xiahe_mandible.jpg
+  Self-hosted; same image as the video build (`images/multi/xiahe_mandible.jpg`), downscaled to 2000 px on the long side.
+- `denisovan-face-forensic-approximation.jpg` — Forensic facial approximation of the Harbin cranium (an artist's approximation, labelled as such in the caption; NOT a fossil photograph). Cicero Moraes — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Homo_longi_-_forensic_facial_approximation.jpg
+  Self-hosted; downscaled to 1600 px.
+
+## why-did-nigersaurus-have-500-teeth (2026-10-26)
+- `nigersaurus-teeth-skull-front.jpg` — Mounted Nigersaurus skull, frontal view. Tomoaki INABA from Ibaraki, Japan — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Nigersaurus_front.jpg
+  Self-hosted under `/assets/blog/`; same image as the video build (`images/multi/nig_front_inaba.jpg`), unaltered.
+- `nigersaurus-teeth-ct-battery.jpg` — CT-based skull model with the tooth batteries. Sereno et al. 2007, *PLoS ONE* 2:e1230, Fig. 1E (panel cropped, letter removed) — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Nigersaurus_taqueti_skull_dental_battery.jpg
+  Same crop as the video build (`images/multi/nig_battery_E.jpg`).
+- `nigersaurus-teeth-skeletal.jpg` — Skeletal reconstruction with human scale. Sereno et al. 2007, *PLoS ONE* 2:e1230, Fig. 3A (insets removed) — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Nigersaurus_taqueti_skeleton.png
+  Same crop as the video build (`images/multi/nig_skeletal_A.jpg`), downscaled to 2000 px.
+
+## did-otzi-the-iceman-freeze-to-death (2026-10-27)
+- `otzi-iceman-reconstruction-face.jpg` — Museum RECONSTRUCTION of Ötzi (a modelled likeness; NOT a photograph of the mummy; labelled as such in the caption). Mannivu — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ARicostruzione_di_%C3%96tzi_-_Particolare_del_volto.jpg
+  Self-hosted under `/assets/blog/`; same image as the video build (`images/multi/otzi_recon_face.jpg`), downscaled to 2000 px.
+- `otzi-iceman-find-area.jpg` — The find area with the Tisenjoch marked. Mai-Sachme — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AFundstelle_%C3%96tzi.jpg
+  Same image as the video build (`images/multi/otzi_site.jpg`), unaltered.
+- `otzi-iceman-tisenjoch.jpg` — Peaks around the Tisenjoch / Hauslabjoch with the find spot marked. Kogo — **GFDL** — https://commons.wikimedia.org/wiki/File%3ATisenjoch_%26_Hauslabjoch.jpg
+  Same image as the video build (`images/multi/otzi_tisenjoch.jpg`), downscaled to 1920 px.
+- NOT self-hosted: the Weber et al. 2025 CT figures used in the video and carousel (CC BY-NC-ND 4.0; this is a commercial site).
+
+## how-did-tall-fronds-eat-in-the-dark (2026-10-28)
+- `mistaken-point-frond-fossil.jpg` — A frond fossil at Mistaken Point with a coin for scale. Alicejmichel — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AEdiacaran_fossils_Mistaken_Point_Newfoundland.jpg
+  Same image as the video build (`images/multi/mp_fossils.jpg`), unaltered, downscaled to 1800 px.
+- `mistaken-point-coast.jpg` — The Mistaken Point coast today. Tracyanne — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AMistaken_Point%2C_Newfoundland_%26_Labrador%2C_Canada.png
+  Same image as the video build (`images/multi/mp_coast.jpg`), downscaled to 2000 px.
+- `fractofusus-fossil-mistaken-point.jpg` — A Fractofusus in the rock. djpmapleferryman — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3AFractofusus_misrai.jpg
+  Same image as the video build (`images/multi/fracto_photo.jpg`), unaltered.
+- `pectinifrons-flow-graphical-abstract.jpg` — Graphical abstract of Darroch et al. 2023, iScience 26:105989 — **CC BY 4.0** — https://doi.org/10.1016/j.isci.2023.105989 (via PMC9900436)
+  Same image as the video build (`images/multi/dar_fx1.jpg`), unaltered.
+- NOT self-hosted: the artist's rendering of Fractofusus (3D Epix) and the Eden et al. 2022 reconstruction, which stay in the video and carousel, clearly labelled.
+
+## what-did-megalodon-actually-look-like (2026-10-29)
+- `megalodon-tooth-whole.jpg` — A fossil megalodon tooth. Géry Parent — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Carcharocles_megalodon_(Agassz,_1837)_1.jpg
+  Same image as the video build (`images/multi/tooth_parent.jpg`), unaltered, downscaled to 1960 px.
+- `megalodon-published-reconstruction.jpg` — Palaeoart reconstruction of megalodon (Oliver E. Demuth), body only. Cooper JA, Pimiento C, Ferrón HG, Benton MJ (illustration by Oliver E. Demuth) — **CC BY 4.0** — https://doi.org/10.1038/s41598-020-71387-y
+  Crop of Fig. 2d of Cooper et al. 2020, Scientific Reports 10:14596 (CC BY 4.0); the human-for-scale figure, scale bar and neighbouring panels were painted out. Credited as the figure's own artwork.
+- `great-white-shark-living.jpg` — A living great white shark. Terry Goss — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:White_shark.jpg
+  Same image as the video build (`images/multi/gws_goss.jpg`), unaltered.
+- `megalodon-teeth-museum-case.jpg` — Fossil megalodon teeth in a museum case. JJonahJackalope — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Carcharodon_megalodon_teeth,_Tellus_Science_Museum.jpg
+  Same image as the video build (`images/multi/teeth_tellus.jpg`), unaltered, downscaled to 2000 px.
+- NOT self-hosted: the Cooper et al. 2022 (CC BY-NC) and Sternes et al. 2024 (CC BY-NC-SA) figures and the second tooth, which stay in the video and carousel, credited.
+
+## is-dimetrodon-a-dinosaur (2026-10-31)
+- `dimetrodon-skeleton-karlsruhe.jpg` — A mounted Dimetrodon skeleton (Karlsruhe). H. Zell — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Dimetrodon_incisivum_01.jpg
+  Same image as the video build (`images/multi/dim_karlsruhe.jpg`), unaltered, downscaled to 2000 px.
+- `dimetrodon-life-restoration.jpg` — An artist's life restoration of Dimetrodon. DiBgd at English Wikipedia — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Dimetrodon_grandis.jpg
+  Same image as the video build; a reconstruction, captioned as one.
+- `dimetrodon-skull-nmnh.jpg` — A Dimetrodon skull, side view. Jeff Kubina from Columbia, Maryland — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Dimetrodon_skull.jpg
+  Same image as the video build (`images/multi/dim_skull2.jpg`), unaltered.
+- `dimetrodon-mount-amnh.jpg` — A mounted Dimetrodon skeleton (AMNH). Smokeybjb — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Dimetrodon_limbatus_AMNH_4636.JPG
+  Same image as the video build (`images/multi/dim_amnh.jpg`), unaltered.
+- `dimetrodon-family-tree-en.jpg` / `-es.jpg` — original PaleoDex diagram after Angielczyk 2009 Fig. 4b, simplified; no third-party image.
+- NOT self-hosted: the Eoraptor skeleton photograph (GFDL 1.2) and the Pexels desert footage, which stay in the video and carousel, credited.
+
+## opabinia-the-fossil-that-made-the-room-laugh (2026-11-03)
+- `opabinia-fossil-usnm.jpg` — A fossil of Opabinia regalis (USNM). Han Zeng — **CC0** — https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg
+  Same image as the video build (`images/multi/usnm_57683.jpg`), unaltered, downscaled to 2000 px.
+- `opabinia-modern-reconstruction.jpg` — A modern reconstruction of Opabinia. Junnn11 — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:20191108_Opabinia_regalis.png
+  Same image as the video build (`images/multi/modern_recon.png`), unaltered, downscaled to 2000 px.
+- `opabinia-whittington-1975.jpg` — Whittington's 1975 reconstruction, from Briggs 2015 fig. 2c. Derek E. G. Briggs — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:1975_outdated_Opabinia_regalis.jpg
+  Same image as the video build (`images/multi/recon_1975.jpg`), unaltered, downscaled to 2000 px.
+- `opabinia-reconstructions-1930-2007.jpg` — Five published reconstructions, Briggs 2015 fig. 2. Derek E. G. Briggs — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Rstb20140313f02.jpg
+  Same image as the video build (`images/multi/recon_all.jpg`), unaltered, downscaled to 2000 px.
+- `charles-walcott-portrait.jpg` — Portrait of Charles Walcott. Unknown author (photographic portrait of Charles D. Walcott) — **Public domain** — https://commons.wikimedia.org/wiki/File:Charles_Doolittle_Walcott.jpg
+  Same image as the video build (`images/multi/walcott.jpg`), unaltered, downscaled to 2000 px.
+- NOT self-hosted: the Nobu Tamura restoration, the bee/crab/spider strip and the Pexels clip, which stay in the video and carousel, credited.
+
+## did-neanderthals-paint-spanish-caves (2026-11-04)
+- `neanderthal-cave-hand-stencil.jpg` — Hand stencil in Maltravieso cave, photograph and false-colour view, Standish et al. 2025 fig. 5. Standish, Pettitt, Collado, Aguilar, Milton, García-Diez, Hoffmann, Zilhão & Pike — **CC BY 4.0** — https://doi.org/10.1016/j.jasrep.2024.104891
+  Same image as the video build (`images/multi/standish_gr5.jpg`), unaltered, downscaled to 2000 px.
+- `neanderthal-cave-mineral-crust.jpg` — Cave passage with mineral crusts, Standish et al. 2025 fig. 2. Standish, Pettitt, Collado, Aguilar, Milton, García-Diez, Hoffmann, Zilhão & Pike — **CC BY 4.0** — https://doi.org/10.1016/j.jasrep.2024.104891
+  Same image as the video build (`images/multi/standish_gr2.jpg`), unaltered, downscaled to 2000 px.
+- `neanderthal-cave-sampled-paint.jpg` — Painted rock with sampling points, Standish et al. 2025 fig. 4. Standish, Pettitt, Collado, Aguilar, Milton, García-Diez, Hoffmann, Zilhão & Pike — **CC BY 4.0** — https://doi.org/10.1016/j.jasrep.2024.104891
+  Same image as the video build (`images/multi/standish_gr4.jpg`), unaltered, downscaled to 2000 px.
+- `neanderthal-cave-uranium-thorium-chart.jpg` — Uranium-thorium data for Maltravieso crusts, Standish et al. 2025 fig. 3. Standish, Pettitt, Collado, Aguilar, Milton, García-Diez, Hoffmann, Zilhão & Pike — **CC BY 4.0** — https://doi.org/10.1016/j.jasrep.2024.104891
+  Same image as the video build (`images/multi/standish_gr3.jpg`), unaltered, downscaled to 2000 px.
+- `maltravieso-cave-entrance.jpg` — Entrance of Maltravieso cave. Edurne Castillo Prieto — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Cueva_de_Maltravieso_01.jpg
+  Same image as the video build (`images/multi/malt_cave_01.jpg`), unaltered, downscaled to 2000 px.
+- NOT self-hosted: the museum reconstructions, the relief map, the cave-plan figure and the other Commons photographs, which stay in the video and carousel, credited.
+
+## did-this-sea-reptile-die-giving-birth (2026-11-06)
+- `ichthyosaur-chaohusaurus-mother-slab.jpg` — Terrestrial Origin of Viviparity in Mesozoic Marine Reptiles Indicated by Early Triassic Embryonic Fossils, fig. 2 (the Chaohusaurus mother AGM I-1: photograph above, interpretive drawing below). Motani R, Jiang D-y, Tintori A, Rieppel O, Chen G-b — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0088640
+  Same image as the video build (`images/multi/ich_mother_photo_m.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `ichthyosaur-chaohusaurus-embryo-skull.jpg` — Terrestrial Origin of Viviparity in Mesozoic Marine Reptiles Indicated by Early Triassic Embryonic Fossils, fig. 2 (the Chaohusaurus mother AGM I-1: photograph above, interpretive drawing below). Motani R, Jiang D-y, Tintori A, Rieppel O, Chen G-b — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0088640
+  Same image as the video build (`images/multi/ich_embryo_m.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `ichthyosaur-cartorhynchus-skeleton.jpg` — File:Cartorhynchus lenticarpus BMNHC.jpg. Jonathan Chen — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Cartorhynchus_lenticarpus_BMNHC.jpg
+  Same image as the video build (`images/multi/cart_01.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `ichthyosaur-stenopterygius-holzmaden.jpg` — File:Stenopterygius quadriscissus (fossil ichthyosaurs) (Posidonia Shale, Lower Jurassic; Holzmaden area, Germany) (35788640735).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Stenopterygius_quadriscissus_(fossil_ichthyosaurs)_(Posidonia_Shale,_Lower_Jurassic;_Holzmaden_area,_Germany)_(35788640735).jpg
+  Same image as the video build (`images/multi/car_holz.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `ichthyosaur-stenopterygius-baby-drawing.jpg` — Terrestrial Origin of Viviparity in Mesozoic Marine Reptiles Indicated by Early Triassic Embryonic Fossils, fig. 4 (stylised reconstructions of Chaohusaurus, its embryo and Stenopterygius -- authors' drawings). Motani R, Jiang D-y, Tintori A, Rieppel O, Chen G-b — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0088640
+  Same image as the video build (`images/multi/car_fig4C.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `bottlenose-dolphin-comparison.jpg` — File:Tursiops truncatus 01.jpg. NASA — **Public domain** — https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg
+  Same image as the video build (`images/multi/dolphin_01.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- NOT self-hosted: the NHM slab, the ROM cast and the Anhui museum photographs, which stay in the video and carousel, credited or unused.
+
+## did-homo-naledi-bury-their-dead (2026-11-10)
+- `homo-naledi-skull-cast.jpg` — File:HomoNalediSkull.jpg. Martinvl — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHomoNalediSkull.jpg
+  Same image as the video build (`images/multi/skull_mvl.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `homo-naledi-fossils-laid-out.jpg` — File:Homo naledi skeletal specimens.jpg. Lee Roger Berger research team — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AHomo_naledi_skeletal_specimens.jpg
+  Same image as the video build (`images/multi/bones_layout.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `homo-naledi-les1-cranium.jpg` — File:Homo naledi LES1 cranium.jpg. John Hawks, Marina Elliott, Peter Schmid et al. — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AHomo_naledi_LES1_cranium.jpg
+  Same image as the video build (`images/multi/les1_lat.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `dinaledi-feature-1-excavation.jpg` — Evidence for deliberate burial of the dead by Homo naledi, Figure 12, Dinaledi Feature 1. Lee R. Berger, Tebogo Makhubela, Keneiloe Molopyane et al. — **CC BY 4.0** — https://doi.org/10.7554/eLife.89106.3
+  Same image as the video build (`images/multi/feature1_floor.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `hill-antechamber-feature-block.jpg` — Evidence for deliberate burial of the dead by Homo naledi, Figure 5, Hill Antechamber Feature. Lee R. Berger, Tebogo Makhubela, Keneiloe Molopyane et al. — **CC BY 4.0** — https://doi.org/10.7554/eLife.89106.3
+  Same image as the video build (`images/multi/hill_block.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `hill-antechamber-stone-and-hand.jpg` — Evidence for deliberate burial of the dead by Homo naledi, Figure 6, Hill Antechamber Feature associated elements. Lee R. Berger, Tebogo Makhubela, Keneiloe Molopyane et al. — **CC BY 4.0** — https://doi.org/10.7554/eLife.89106.3
+  Same image as the video build (`images/multi/hill_stone_hand.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `hill-antechamber-stone-model.jpg` — Evidence for deliberate burial of the dead by Homo naledi, Appendix 6 figure 21, Hill Antechamber Artifact 1 (synchrotron model). Lee R. Berger, Tebogo Makhubela, Keneiloe Molopyane et al. — **CC BY 4.0** — https://doi.org/10.7554/eLife.89106.3
+  Same image as the video build (`images/multi/hill_stone.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `rising-star-cave-cross-section.jpg` — File:Cross-section of the Rising Star Cave system Dinaledi Chamber.svg. Animalparty — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ACross-section_of_the_Rising_Star_Cave_system_Dinaledi_Chamber.svg
+  Same image as the video build (`images/multi/xsection_crop.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- `rising-star-cave-cross-section-es.jpg` — File:Cross-section of the Rising Star Cave system Dinaledi Chamber.svg. Animalparty — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ACross-section_of_the_Rising_Star_Cave_system_Dinaledi_Chamber.svg
+  Same image as the video build (`images/multi/xsection_crop_es.jpg`), cropped where noted in credits.json, downscaled to 2000 px.
+- NOT self-hosted: the CT sections, the sediment section and the forensic face reconstruction, which stay in the video and carousel, credited.
+
+## why-was-therizinosaurus-first-called-a-turtle (2026-11-11)
+- `therizinosaurus-hand-cast-aathal.jpg` — File:Therizinosaurus claw.jpg. Woudloper — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus_claw.jpg
+  Same image as the video build (`images/multi/claw_aathal.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-claw-bone.jpg` — File:Therizinosaurus-Kralle.jpg. Haplochromis — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus-Kralle.jpg
+  Same image as the video build (`images/multi/kralle.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-holotype-unguals.jpg` — File:Therizinosaurus PIN 551-483 unguals.jpg. Pavel Bochkov — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus_PIN_551-483_unguals.jpg
+  Same image as the video build (`images/multi/holotype_unguals.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-arms-mount.jpg` — File:Therizinosaurus arms.jpg. Yuya Tamai from Gifu, Japan — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus_arms.jpg
+  Same image as the video build (`images/multi/arms.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-life-reconstruction.jpg` — File:Therizinosaurus Restoration.png. PaleoNeolitic — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus_Restoration.png
+  Same image as the video build (`images/multi/restoration.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaur-claws-compared.jpg` — File:Therizinosauria unguals comparison.png. Yoshitsugu Kobayashi, Ryuji Takasaki, Anthony R. Fiorillo, Tsogtbaatar Chinzorig & Yoshinori Hikida — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosauria_unguals_comparison.png
+  Same image as the video build (`images/multi/unguals_comp.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaur-claws-compared-es.jpg` — File:Therizinosauria unguals comparison.png. Yoshitsugu Kobayashi, Ryuji Takasaki, Anthony R. Fiorillo, Tsogtbaatar Chinzorig & Yoshinori Hikida — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosauria_unguals_comparison.png
+  Same image as the video build (`images/multi/unguals_comp_es_m.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-claw-functional-test.jpg` — File:Therizinosaurus ungual functional test.jpg. Zichuan Qin, Chun-Chi Liao, Michael J. Benton & Emily J. Rayfield — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus_ungual_functional_test.jpg
+  Same image as the video build (`images/multi/func_test.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `therizinosaurus-browsing-paleoart.jpg` — File:Therizinosaurus, Tylocephale & Adasaurus.jpg. ABelov2014 — **CC BY 3.0** — https://commons.wikimedia.org/wiki/File%3ATherizinosaurus%2C_Tylocephale_%26_Adasaurus.jpg
+  Same image as the video build (`images/multi/pa_trio.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## did-maiasaura-really-raise-its-babies (2026-11-13)
+- `maiasaura-nestling-fossil.jpg` — File:WDC - Maiasaura nestling.jpg. CryolophosaurusEllioti — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AWDC_-_Maiasaura_nestling.jpg
+  Same image as the video build (`images/multi/wdc_nestling.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-nestling-skeleton.jpg` — File:Maiasaura nestling - Museum of the Rockies - 2013-07-08.jpg. Tim Evanson — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_nestling_-_Museum_of_the_Rockies_-_2013-07-08.jpg
+  Same image as the video build (`images/multi/nestling_mor.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-adult-mount.jpg` — File:Maiasaura MOR.jpg. Montanoceratops — **CC0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_MOR.jpg
+  Same image as the video build (`images/multi/mor_mount.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-nest-reconstruction.jpg` — File:Maiasaura nest with eggs.jpg. D. Gordon E. Robertson — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_nest_with_eggs.jpg
+  Same image as the video build (`images/multi/nest_cmn.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-hatchling-cast.jpg` — File:Maiasaura hatchling - reconstructed cast - Teton County Montana - Museum of the Rockies - 2013-07-08.jpg. Tim Evanson — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_hatchling_-_reconstructed_cast_-_Teton_County_Montana_-_Museum_of_the_Rockies_-_2013-07-08.jpg
+  Same image as the video build (`images/multi/hatchling.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-femora-growth-series.jpg` — File:Maiasaura peeblesorum - ontogenic stages femura.jpg. Ghedoghedo — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_peeblesorum_-_ontogenic_stages_femura.jpg
+  Same image as the video build (`images/multi/femora_mat.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `maiasaura-nest-hatchlings.jpg` — File:Maiasaura Nest Model.001 - Natural History Museum of London.JPG. Fernando Losada Rodríguez — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AMaiasaura_Nest_Model.001_-_Natural_History_Museum_of_London.JPG
+  Same image as the video build (`images/multi/nest_nhm2.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## where-did-helicoprion-keep-its-spiral-of-teeth (2026-11-14)
+- `helicoprion-restoration-2013.jpg` — File:Helicoprion as chimeroid.jpg. ДиБгд — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHelicoprion_as_chimeroid.jpg
+  Same image as the video build (`images/multi/chimeroid.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicoprion-karpinsky-1899.jpg` — File:Karpinsky 1899 Helicoprion bessonowi Fig. 73.png. Alexander Karpinsky — **Public domain** — https://commons.wikimedia.org/wiki/File%3AKarpinsky_1899_Helicoprion_bessonowi_Fig._73.png
+  Same image as the video build (`images/multi/karp73.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicoprion-imnh-37899-whorl.jpg` — File:Helicoprion ferrieri (fossil shark tooth whorl) in phosphatic limestone (Phosphoria Formation, mid-Permian; Waterloo Mine, near Montpelier, Idaho, USA) 1 (34367874135).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3AHelicoprion_ferrieri_%28fossil_shark_tooth_whorl%29_in_phosphatic_limestone_%28Phosphoria_Formation%2C_mid-Permian%3B_Waterloo_Mine%2C_near_Montpelier%2C_Idaho%2C_USA%29_1_%2834367874135%29.jpg
+  Same image as the video build (`images/multi/imnh1.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicoprion-long-jaw-restoration.jpg` — bog_bess_head.jpg. Dmitry Bogdanov — **CC BY 3.0** — https://commons.wikimedia.org/wiki/File%3AHelicoprion_bessonovi1DB.jpg
+  Same image as the video build (`images/multi/bog_bess_head.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicoprion-skull-diagram.jpg` — skull_np_diagram.jpg. Neil Pezzoni — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AHelicoprion_skull_diagram_%28NP%29.png
+  Same image as the video build (`images/multi/skull_np_diagram.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicoprion-complete-whorl.jpg` — File:Helicoprion tooth whorl.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3AHelicoprion_tooth_whorl.jpg
+  Same image as the video build (`images/multi/whorl_fhpr.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `spotted-ratfish.jpg` — File:Hydrolagus colliei 30649646.jpg. J Straka — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AHydrolagus_colliei_30649646.jpg
+  Same image as the video build (`images/multi/ratfish.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-can-an-ammonite-tell-you-how-old-a-rock-is (2026-11-16)
+- `polished-ammonite-shop.jpg` — File:Polished fossil ammonite 06.jpg. Amir Ali Iranshahi 3 — **CC0** — https://commons.wikimedia.org/wiki/File%3APolished_fossil_ammonite_06.jpg
+  Same image as the video build (`images/multi/polished_06.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `baculites-pierre-shale.jpg` — File:Baculites sp. (fossil ammonite) (Pierre Shale, Upper Cretaceous; Meade County, South Dakota, USA).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3ABaculites_sp._%28fossil_ammonite%29_%28Pierre_Shale%2C_Upper_Cretaceous%3B_Meade_County%2C_South_Dakota%2C_USA%29.jpg
+  Same image as the video build (`images/multi/bac_sd.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `didymoceras-stevensoni-wyoming.jpg` — File:Didymoceras stevensoni (fossil ammonite) (Mesaverde Group, Upper Cretaceous; Wyoming, USA) 1.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3ADidymoceras_stevensoni_%28fossil_ammonite%29_%28Mesaverde_Group%2C_Upper_Cretaceous%3B_Wyoming%2C_USA%29_1.jpg
+  Same image as the video build (`images/multi/didy_stevensoni.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `niobrara-pierre-outcrop.jpg` — File:Outcrop of Niobrara and Pierre Formations (GeoDIL number - 2850).jpg. Joseph H. Hartman — **CC0** — https://commons.wikimedia.org/wiki/File%3AOutcrop_of_Niobrara_and_Pierre_Formations_%28GeoDIL_number_-_2850%29.jpg
+  Same image as the video build (`images/multi/pierre_outcrop.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `fairport-bentonite-ash-bed.jpg` — File:Fairport Chalk bentonite marker bed F-1 20171230.jpg. IveGoneAway — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AFairport_Chalk_bentonite_marker_bed_F-1_20171230.jpg
+  Same image as the video build (`images/multi/fairport_bentonite.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `sanidine-crystals.jpg` — File:Sanidine-477065.jpg. Val Collins — **Public domain** — https://commons.wikimedia.org/wiki/File%3ASanidine-477065.jpg
+  Same image as the video build (`images/multi/sanidine.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `hoploscaphites-restoration.jpg` — File:Hoploscaphites restoration.jpg. El fosilmaníaco — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHoploscaphites_restoration.jpg
+  Same image as the video build (`images/multi/hoplo_restoration.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## did-pachycephalosaurus-really-head-butt (2026-11-17)
+- `pachycephalosaurus-amnh-1696-skull.jpg` — File:AMNH 1696 Pachycephalosaurus.jpg. Skye McDavid — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AAMNH_1696_Pachycephalosaurus.jpg
+  Same image as the video build (`images/multi/amnh1696.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `pachycephalosaurus-life-restoration-wierum.jpg` — File:Pachycephalosaurus Reconstruction.jpg. Fred Wierum — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3APachycephalosaurus_Reconstruction.jpg
+  Same image as the video build (`images/multi/recon_4k.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `stegoceras-dome-ct-section.jpg` — Snively & Theodor 2011, doi 10.1371/journal.pone.0021422 Fig. 2 (panel crop, scratch/make_crops.py). Snively & Theodor — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0021422
+  Same image as the video build (`images/multi/stego_dome_sliced.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `stegoceras-dome-stress-model.jpg` — Snively & Theodor 2011, doi 10.1371/journal.pone.0021422 Fig. 12 (panel crop, scratch/make_crops.py). Snively & Theodor — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0021422
+  Same image as the video build (`images/multi/stego_dome_fea.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `pachycephalosaur-domes-with-lesions.jpg` — Peterson, Dischler & Longrich 2013, doi 10.1371/journal.pone.0068620 Fig. 1. Peterson, Dischler & Longrich — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0068620
+  Same image as the video build (`images/multi/pone.0068620.g001.png`), downscaled to 2000 px; derived files noted in credits.json.
+- `bighorn-sheep-skull-lesions.jpg` — Peterson, Dischler & Longrich 2013, doi 10.1371/journal.pone.0068620 Fig. 8 (panel crop, scratch/make_crops.py). Peterson, Dischler & Longrich — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0068620
+  Same image as the video build (`images/multi/ovis_lesions.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `pachycephalosaurus-dome-lesion-side.jpg` — Peterson & Vittore 2012, doi 10.1371/journal.pone.0036227 Fig. 1 (panel crop, scratch/make_crops.py). Peterson & Vittore — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0036227
+  Same image as the video build (`images/multi/pachy_dome_lesion.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `pachycephalosaurus-head-with-lesion-steiskal.jpg` — Peterson, Dischler & Longrich 2013, doi 10.1371/journal.pone.0068620 Fig. 9. Ryan Steiskal / Peterson, Dischler & Longrich — **CC BY (PLoS ONE)** — https://doi.org/10.1371/journal.pone.0068620
+  Same image as the video build (`images/multi/pachy_recon_lesion.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-do-we-know-the-colours-of-psittacosaurus (2026-11-18)
+- `psittacosaurus-smf-r-4970-senckenberg.jpg` — File:Psittacosaurus mongoliensis - Naturmuseum Senckenberg - DSC02251.JPG. Daderot — **CC0** — https://commons.wikimedia.org/wiki/File%3APsittacosaurus_mongoliensis_-_Naturmuseum_Senckenberg_-_DSC02251.JPG
+  Same image as the video build (`images/multi/smf_display.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-pigment-close-up.jpg` — Fig 2J crop: pigment patterns on the lateral torso. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f2j_pigment.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-pigment-map.jpg` — Fig 1B crop: interpretative drawing of the pigment distribution. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f1b_pigmap.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-reconstruction-nicholls.jpg` — Fig 3A crop: model, left lateral view (modelled and painted by Robert Nicholls) -- a RECONSTRUCTION. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f3a_model.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-grey-model-direct-sun.jpg` — Fig 4D crop: grey cast under direct illumination. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f4d_grey_sun.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-grey-model-diffuse-light.jpg` — Fig 4A crop: grey cast under closed-habitat (diffuse) light. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f4a_grey_shade.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-countershading-boundaries.jpg` — Fig 4G crop: predicted dark-to-light boundaries, closed (blue) vs open (orange) habitat; legend painted out. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f4g_boundaries.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `psittacosaurus-tail-countershading.jpg` — Fig 2B crop: tail region showing the countershading gradient. Jakob Vinther, Robert Nicholls, Stephan Lautenschlager, Michael Pittman, Thomas G. Kaye, Emily Rayfield, Gerald Mayr & Innes C. Cuthill (Current Biology 2016) — **CC BY 4.0** — https://doi.org/10.1016/j.cub.2016.06.065
+  Same image as the video build (`images/multi/vin_f2b_tail.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-do-you-weigh-a-dinosaur (2026-11-20)
+- `patagotitan-cast-skull-amnh.jpg` — File:Detail of Patagotitan skull at the American Museum of Natural History.jpg. Ryan Schwark — **CC0** — https://commons.wikimedia.org/wiki/File%3ADetail_of_Patagotitan_skull_at_the_American_Museum_of_Natural_History.jpg
+  Same image as the video build (`images/multi/patagotitan_skull_amnh.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `limb-bone-scaling-mammals-reptiles.jpg` — Fig 2. Limb scaling patterns in quadrupedal terrestrial tetrapods. Nicolás E. Campione & David C. Evans (BMC Biology 2012) — **CC BY 2.0** — https://doi.org/10.1186/1741-7007-10-60
+  Same image as the video build (`images/multi/campione2012_fig2d.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `limb-bone-regression-campione-evans.jpg` — Fig 4. Raw OLS regression for body mass estimation. Nicolás E. Campione & David C. Evans (BMC Biology 2012) — **CC BY 2.0** — https://doi.org/10.1186/1741-7007-10-60
+  Same image as the video build (`images/multi/campione2012_fig4a.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `patagotitan-femur-mef-trelew.jpg` — File:Fémur del Titanosauria del Chubut en el MEF 01.JPG. Gastón Cuello — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AF%C3%A9mur_del_Titanosauria_del_Chubut_en_el_MEF_01.JPG
+  Same image as the video build (`images/multi/patagotitan_femur_mef_916.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `argentinosaurus-digitised-skeleton.jpg` — Fig 2. Orthographic views of the digitised skeleton. William I. Sellers, Lee Margetts, Rodolfo A. Coria & Phillip L. Manning (PLoS ONE 2013) — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0078733
+  Same image as the video build (`images/multi/sellers2013_fig2_skeleton.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `argentinosaurus-hull-model.jpg` — Fig 3. Orthographic views of the hulled segments. William I. Sellers, Lee Margetts, Rodolfo A. Coria & Phillip L. Manning (PLoS ONE 2013) — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0078733
+  Same image as the video build (`images/multi/sellers2013_fig3a_hull.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `patagotitan-life-restoration-lanzas.jpg` — File:Patagotitan restoration 2019.jpg. Mariol Lanzas — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3APatagotitan_restoration_2019.jpg
+  Same image as the video build (`images/multi/patagotitan_restoration_lanzas.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `argentinosaurus-reconstruction-plaza-huincul.jpg` — Fig 1. Argentinosaurus huinculensis reconstruction at Museo Municipal Carmen Funes, Plaza Huincul. William I. Sellers, Lee Margetts, Rodolfo A. Coria & Phillip L. Manning (PLoS ONE 2013) — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0078733
+  Same image as the video build (`images/multi/sellers2013_fig1.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## is-homo-heidelbergensis-a-real-species (2026-11-20)
+- `homo-heidelbergensis-mauer-jaw-cast.jpg` — File:Homo heidelbergensis (Mauer 1 cast) at Göteborgs Naturhistoriska Museum 8780.jpg. Gunnar Creutz — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHomo_heidelbergensis_%28Mauer_1_cast%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8780.jpg
+  Same image as the video build (`images/multi/mauer_got.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `heidelberg-jaw-after-schoetensack-1908.jpg` — File:The Heidelberg Jaw. Type of Homo Heidelbergensis. Wellcome M0001123.jpg. Wellcome Collection (figure after Schoetensack 1908) — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AThe_Heidelberg_Jaw._Type_of_Homo_Heidelbergensis._Wellcome_M0001123.jpg
+  Same image as the video build (`images/multi/mauer_wellcome.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `petralona-skull.jpg` — File:Petralona1.JPG. Knop92 — **Public domain** — https://commons.wikimedia.org/wiki/File%3APetralona1.JPG
+  Same image as the video build (`images/multi/petralona1.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `kabwe-1-broken-hill-skull.jpg` — File:Broken Hill skull 01.jpg. Jonathan Cardy — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File%3ABroken_Hill_skull_01.jpg
+  Same image as the video build (`images/multi/kabwe_bh01.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `sima-de-los-huesos-crania.jpg` — File:Sima de los Huesos Crania.png. UtaUtaNapishtim — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ASima_de_los_Huesos_Crania.png
+  Same image as the video build (`images/multi/sima_crania.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `bodo-cranium-cast.jpg` — File:Bodo NMNH.jpg. Jonathan Chen — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ABodo_NMNH.jpg
+  Same image as the video build (`images/multi/bodo_nmnh.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `mauer-jaw-and-label.jpg` — File:Homo heidelbergensis jawbone.jpg. Netha Hussain — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHomo_heidelbergensis_jawbone.jpg
+  Same image as the video build (`images/multi/mauer_jaw2.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## what-caused-the-first-great-mass-extinction (2026-11-23)
+- `ordovician-seafloor-diorama-cincinnati.jpg` — File:Diorama of a Cincinnatian seafloor (Late Ordovician) (44702899525).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File%3ADiorama_of_a_Cincinnatian_seafloor_%28Late_Ordovician%29_%2844702899525%29.jpg
+  Same image as the video build (`images/multi/cincinnatian_diorama.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `isotelus-maximus-trilobite.jpg` — File:Isotelus maximus.jpg. JensKunstfreund — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AIsotelus_maximus.jpg
+  Same image as the video build (`images/multi/isotelus_maximus.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `hirnantian-graptolites.jpg` — File:Hirnantian graptolites.png. Jörg Maletz, Chuanshang Wang, Wei Kai & Xiaofeng Wang — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AHirnantian_graptolites.png
+  Same image as the video build (`images/multi/hirnantian_graptolites.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `big-five-extinctions-harper-2024.jpg` — Harper 2024, Fig. 1: proportion of genus extinction, big five highlighted. David A. T. Harper — **CC BY 4.0** — https://doi.org/10.1093/nsr/nwad319
+  Same image as the video build (`images/multi/harper2024_fig1.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `earth-450-million-years-ago-map.jpg` — File:Earth Paleogeography 450 Ma (Late Ordovician, Katian).png. JGBlue1509 — **CC0** — https://commons.wikimedia.org/wiki/File%3AEarth_Paleogeography_450_Ma_%28Late_Ordovician%2C_Katian%29.png
+  Same image as the video build (`images/multi/paleogeography_450ma.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `gondwana-hirnantian-ice-flow.jpg` — Harper 2024, Fig. 2: Gondwana in the Hirnantian, ice-flow directions. David A. T. Harper — **CC BY 4.0** — https://doi.org/10.1093/nsr/nwad319
+  Same image as the video build (`images/multi/harper2024_fig2.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `late-ordovician-extinction-two-pulses.jpg` — Zhang et al. 2025, Fig. 5: LOME I (cooling) and LOME II (warming). Zhang, Yang et al. — **CC BY 4.0** — https://doi.org/10.1126/sciadv.adv6788
+  Same image as the video build (`images/multi/zhang2025_fig5.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `wangjiawan-hirnantian-gssp.jpg` — File:Hirnantian GSSP 1.jpg. Woudloper — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AHirnantian_GSSP_1.jpg
+  Same image as the video build (`images/multi/hirnantian_gssp_wangjiawan.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `guiyu-oneiros-jawed-fish.jpg` — File:Guiyu oneiros PMC.jpg. Sun Jiao (Interaccoonale) — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File%3AGuiyu_oneiros_PMC.jpg
+  Same image as the video build (`images/multi/guiyu_oneiros.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## why-are-so-many-giant-dinosaurs-from-patagonia (2026-11-24)
+- `patagotitan-life-size-replica-trelew.jpg` — File:A life sized replica of the Patagotitan mayorum stands near Trelew, Argentina (2024).jpg. Stch2022 — **CC0** — https://commons.wikimedia.org/wiki/File%3AA_life_sized_replica_of_the_Patagotitan_mayorum_stands_near_Trelew%2C_Argentina_%282024%29.jpg
+  Same image as the video build (`images/multi/patagotitan_replica_trelew.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `argentinosaurus-mount-carmen-funes.jpg` — File:Argentinosaurus skeleton, PLoS ONE.png. William Irvin Sellers, Lee Margetts, Rodolfo Aníbal Coria, Phillip Lars Manning — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File%3AArgentinosaurus_skeleton%2C_PLoS_ONE.png
+  Same image as the video build (`images/multi/argmount_01.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `neuquen-province-locator-map.jpg` — File:Neuquen in Argentina (+Falkland hatched)-2.svg. NordNordWest, GrandEscogriffe — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ANeuquen_in_Argentina_%28%2BFalkland_hatched%29-2.svg
+  Same image as the video build (`images/multi/neuquen_loc.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `patagotitan-cast-field-museum.jpg` — File:FMNH Patagotitan.jpg. Zissoudisctrucker — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AFMNH_Patagotitan.jpg
+  Same image as the video build (`images/multi/maximo_01.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `chubut-province-locator-map.jpg` — File:Chubut in Argentina (+Falkland hatched)-2.svg. NordNordWest, GrandEscogriffe — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AChubut_in_Argentina_%28%2BFalkland_hatched%29-2.svg
+  Same image as the video build (`images/multi/chubut_loc.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `titanosaur-bones-mef-trelew.jpg` — File:Argentinosaurus y titanosauria del Chubut, MEF.JPG. Gastón Cuello — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AArgentinosaurus_y_titanosauria_del_Chubut%2C_MEF.JPG
+  Same image as the video build (`images/multi/patamount_04.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `dreadnoughtus-skeletal-reconstruction.jpg` — File:Dreadnoughtus Published Reconstruction (Version 2).jpg. ArcaneHalveKnot — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ADreadnoughtus_Published_Reconstruction_%28Version_2%29.jpg
+  Same image as the video build (`images/multi/dread_recon.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `phosphatotitan-holotype-morocco.jpg` — Fig 3. Phosphatotitan khouribgaensis holotype MHNM.KHG.888 prior to preparation. Nicholas R. Longrich, A. Pérez-Moreno, V. Díez Díaz, X. Pereda-Suberbiola, N. Bardet & N.-E. Jalil (Diversity 2026) — **CC BY 4.0** — https://doi.org/10.3390/d18050241
+  Same image as the video build (`images/multi/longrich2026_fig3_specimen.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## what-was-in-60000-year-old-red-ochre (2026-11-25)
+- `klipdrift-ochre-surface-closeup.jpg` — Fig 1c. Close-up view of the sediment in the ochre surface. Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026); photo Magnus M. Haaland & Ole F. Unhammer — **CC BY 4.0** — https://doi.org/10.1098/rspb.2025.3300
+  Same image as the video build (`images/multi/haghighi_fig1c_surface.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `klipdrift-complex-cliffs.jpg` — Fig S1. View of Klipdrift Complex: Klipdrift Shelter (KDS), Klipdrift Cave (KDC), Klipdrift Cave Lower (KDCL). Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026); photo Ole F. Unhammer — **CC BY 4.0** — https://doi.org/10.6084/m9.figshare.33288281
+  Same image as the video build (`images/multi/haghighi_figs1_klipdrift.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `klipdrift-ochre-layer-profile.jpg` — Fig 1d. Profile view of the ochre surface during excavation (layer PBE). Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026); photo Magnus M. Haaland & Ole F. Unhammer — **CC BY 4.0** — https://doi.org/10.1098/rspb.2025.3300
+  Same image as the video build (`images/multi/haghighi_fig1d_profile.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `klipdrift-ochre-surface-plan.jpg` — Fig 1b. Planar view of the potential outline of the ochre surface in layer PBE. Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026); photo Magnus M. Haaland & Ole F. Unhammer — **CC BY 4.0** — https://doi.org/10.1098/rspb.2025.3300
+  Same image as the video build (`images/multi/haghighi_fig1b_plan.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `klipdrift-proteomics-samples.jpg` — Fig S5. Macroscopic and microscopic images of samples analysed for proteomics. Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026) — **CC BY 4.0** — https://doi.org/10.6084/m9.figshare.33288281
+  Same image as the video build (`images/multi/haghighi_figs5_samples.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `eland-collagen-peptides.jpg` — Fig 2b. Supporting peptides covering the eland-specific substitution 878T (highlighted). Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026) — **CC BY 4.0** — https://doi.org/10.1098/rspb.2025.3300
+  Same image as the video build (`images/multi/haghighi_fig2b_peptides.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `common-eland-malolotja.jpg` — File:Common eland (Taurotragus oryx) Malolotja 2.jpg. Charles J. Sharp — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ACommon_eland_%28Taurotragus_oryx%29_Malolotja_2.jpg
+  Same image as the video build (`images/multi/eland_malolotja2.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `san-rock-art-eland-cave.jpg` — File:ELANDS - Eland figures in San rock art at Eland Cave, South Africa, 2017.jpg. Josep M. Gracia — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AELANDS_-_Eland_figures_in_San_rock_art_at_Eland_Cave%2C_South_Africa%2C_2017.jpg
+  Same image as the video build (`images/multi/elandcave_figs.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `southern-cape-stone-age-sites-map.jpg` — Fig 1a. Map showing the location of the Klipdrift archaeological sites in South Africa (west half). Zahra Haghighi, Takumi Tsutaya, Elizabeth C. Velliky, Simon Armitage, Christopher Miller, Meaghan Mackie, Francesco d'Errico, Gaudry Troche, Jesper Olsen, Karen van Niekerk, Christopher Henshilwood & Enrico Cappellini (Proc R Soc B 2026); photo Magnus M. Haaland & Ole F. Unhammer — **CC BY 4.0** — https://doi.org/10.1098/rspb.2025.3300
+  Same image as the video build (`images/multi/haghighi_fig1a_map.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-did-microraptor-fly (2026-11-26)
+- `microraptor-reconstruction-durbed.jpg` — Microraptor by Durbed. Durbed — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Microraptor_by_durbed.jpg
+  Same image as the video build (`images/multi/mr_durbed.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-holotype-shanghai.jpg` — Microraptor gui holotype, Shanghai Natural History Museum. 纳瓦拉的亨利 (Commons user) — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Microraptor_gui_holotype,_Shanghai_Natural_History_Museum.jpg
+  Same image as the video build (`images/multi/mr_holotype_shanghai.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-holotype-halo.jpg` — The holotype of Microraptor gui, IVPP V 13352 under normal light (Hone et al. 2010, PLoS ONE 5:e9223, Fig 1). David W. E. Hone, Helmut Tischlinger, Xing Xu, Fucheng Zhang — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Microraptor_gui_holotype.png
+  Same image as the video build (`images/multi/hone2010_fig1_holotype.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-hindlimb-uv.jpg` — Close up of lower hindlimb of the holotype under UV light (Hone et al. 2010, Fig 3). David W. E. Hone, Helmut Tischlinger, Xing Xu, Fucheng Zhang — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Microraptor_gui_holotype_under_UV_light_(hindlimbs).png
+  Same image as the video build (`images/multi/hone2010_fig3_uv_hindlimb.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-sprawled-model.jpg` — Microraptor gui physical models (Fig 1). Dennis Evangelista, Griselda Cardona, Eric Guenther-Gleason et al. (Evangelista et al. 2014, PLoS ONE 9:e85203) — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Microraptor_models.png
+  Same image as the video build (`images/multi/evangelista2014_B_sprawled.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-gui-skeletal.jpg` — Microraptor skeletons. Jaime A. Headden (User:Qilong) — **CC BY 3.0** — https://commons.wikimedia.org/wiki/File:Microraptor_Skeletons_by_Qilong.jpg
+  Same image as the video build (`images/multi/qilong_mgui_skeletal.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `wright-flyer-1903.jpg` — First flight of the Wright Flyer, 1903. John T. Daniels — **Public domain** — https://commons.wikimedia.org/wiki/File:Wrightflyer.jpg
+  Same image as the video build (`images/multi/wright_flyer_1903.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-models-wind-tunnel.jpg` — Microraptor gui physical models (Fig 1). Dennis Evangelista, Griselda Cardona, Eric Guenther-Gleason et al. (Evangelista et al. 2014, PLoS ONE 9:e85203) — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File:Microraptor_models.png
+  Same image as the video build (`images/multi/evangelista2014_models_BJ.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `microraptor-leg-wing-diagram.jpg` — Leg feathering of Microraptor (reconstruction). Matthieu Chotard, Xiaoli Wang, Xiaoting Zheng et al. (Chotard et al. 2025, BMC Ecol Evo 25:37) — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Microraptor_hind_limb_feathering_reconstruction.png
+  Same image as the video build (`images/multi/chotard2025_legwing.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## why-most-animals-never-became-fossils (2026-11-28)
+- `tide-pool-ochre-sea-stars-tofino.jpg` — Ochre sea stars (Pisaster ochraceus) and giant sea anenomes (Anthopleura xanthogrammica) Tofino.jpg. Charles J. Sharp — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Ochre_sea_stars_(Pisaster_ochraceus)_and_giant_sea_anenomes_(Anthopleura_xanthogrammica)_Tofino.jpg
+  Same image as the video build (`images/multi/ochre_seastars_tofino.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `mussels-gooseneck-barnacles-yaquina.jpg` — Mytilus sp. (mussels) & Pollicipes polymerus (gooseneck barnacles) (Yaquina Head, Oregon, USA).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Mytilus_sp._(mussels)_%26_Pollicipes_polymerus_(gooseneck_barnacles)_(Yaquina_Head,_Oregon,_USA).jpg
+  Same image as the video build (`images/multi/mussels_barnacles_yaquina.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `ragworm-alitta-succinea.jpg` — Alitta succinea (epitoke).jpg. Hans Hillewaert — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Alitta_succinea_(epitoke).jpg
+  Same image as the video build (`images/multi/alitta_succinea_worm.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `walcott-quarry-burgess-shale.jpg` — WalcottQuarry080509.jpg. Mark A. Wilson (Wilson44691) (Department of Geology, The College of Wooster).
+
+[1] — **Public domain** — https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg
+  Same image as the video build (`images/multi/walcott_quarry_2008.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `opabinia-usnm-57683.jpg` — USNM PAL 57683 Opabinia regalis Image 3.jpg. Han Zeng — **CC0** — https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg
+  Same image as the video build (`images/multi/opabinia_usnm57683.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `burgess-shale-diorama.jpg` — Diorama of the Burgess Shale Biota (Middle Cambrian) - Canadaspis, sponges, algae, Marrella.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Diorama_of_the_Burgess_Shale_Biota_(Middle_Cambrian)_-_Canadaspis,_sponges,_algae,_Marrella.jpg
+  Same image as the video build (`images/multi/burgess_diorama.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `deep-sea-vesicomyid-clams.jpg` — Amas de bivalves vésicomyidés (Ifremer 00575-68699).jpg. Ifremer (ROV Victor 6000), Ifremer image bank 00575-68699 — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Amas_de_bivalves_v%C3%A9sicomyid%C3%A9s_(Ifremer_00575-68699).jpg
+  Same image as the video build (`images/multi/deepsea_vesicomyid_clams.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `devonian-brachiopod-shell-bed.jpg` — Leptaena fossil brachiopods in fossiliferous limestone (Middle Devonian; Olentangy River bank near Lazarus Run, Delaware County, Ohio, USA) 6 (30425330594).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Leptaena_fossil_brachiopods_in_fossiliferous_limestone_(Middle_Devonian;_Olentangy_River_bank_near_Lazarus_Run,_Delaware_County,_Ohio,_USA)_6_(30425330594).jpg
+  Same image as the video build (`images/multi/leptaena_shell_bed.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-much-neanderthal-dna-do-you-carry (2026-11-30)
+- `neanderthal-reconstruction-nhm-london.jpg` — Neanderthal man reconstruction, Natural History Museum, London.jpg. Werner Ustorf — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Neanderthal_man_reconstruction,_Natural_History_Museum,_London.jpg
+  Same image as the video build (`images/multi/neand_nhm_london.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `vindija-cave-croatia.jpg` — Vindija Cave 1.jpg. Thilo Parg — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Vindija_Cave_1.jpg
+  Same image as the video build (`images/multi/vindija_cave.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `modern-human-and-neanderthal-skulls.jpg` — Sapiens neanderthal comparison en blackbackground.png. hairymuseummatt (photo); DrMikeBaxter (derivative) — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Sapiens_neanderthal_comparison_en_blackbackground.png
+  Same image as the video build (`images/multi/skulls_sapiens_neanderthal.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `helicobacter-pylori-electron-micrograph.jpg` — EMpylori.jpg. Yutaka Tsutsumi, M.D. (Fujita Health University) — **Copyrighted free use** — https://commons.wikimedia.org/wiki/File:EMpylori.jpg
+  Same image as the video build (`images/multi/h_pylori_tsutsumi.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `pollen-grains-sem.jpg` — Misc pollen colorized.jpg. Dartmouth Electron Microscope Facility, Dartmouth College — **Public domain** — https://commons.wikimedia.org/wiki/File:Misc_pollen_colorized.jpg
+  Same image as the video build (`images/multi/pollen_dartmouth.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `sars-cov-2-particles-niaid.jpg` — Novel Coronavirus SARS-CoV-2 (49597020648).jpg. NIAID — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2_(49597020648).jpg
+  Same image as the video build (`images/multi/sars_cov2_niaid.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `protective-neanderthal-variant-map-zeberg-paabo-2021.jpg` — Zeberg & Pääbo 2021, PNAS 118:e2026309118, Fig. 3. Hugo Zeberg & Svante Pääbo — **CC BY 4.0** — https://doi.org/10.1073/pnas.2026309118
+  Same image as the video build (`images/multi/pnas2021_fig3_map.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `denisova-4-molar-replica.jpg` — Denisova Molar.jpg. Thilo Parg — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Denisova_Molar.jpg
+  Same image as the video build (`images/multi/denisova_molar_replica.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-old-is-monte-verde (2026-12-09)
+- `monte-verde-chinchihuapi-creek.jpg` — Monte Verde 10.JPG. Rodolfo Ditzel Lacoa — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Monte_Verde_10.JPG
+  Same image as the video build (`images/multi/creek_hook_src.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `clovis-spearpoints-cleveland.jpg` — Clovis spearpoints - Cleveland Museum of Natural History.jpg. Tim Evanson — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Clovis_spearpoints_-_Cleveland_Museum_of_Natural_History.jpg
+  Same image as the video build (`images/multi/clovis_points.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `monte-verde-burned-feature-dillehay-2015.jpg` — New Archaeological Evidence for an Early Human Presence at Monte Verde, Chile (PLOS ONE 10(11): e0141923, 2015). Dillehay TD, Ocampo C, Saavedra J, Sawakuchi AO, Vega RM, Pino M, et al. — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0141923
+  Same image as the video build (`images/multi/fig3.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `cochayuyo-seaweed-pichilemu.jpg` — Chile - Pichilemu 15 - cochayuyo seaweed (6821868164).jpg. McKay Savage from London, UK — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Chile_-_Pichilemu_15_-_cochayuyo_seaweed_(6821868164).jpg
+  Same image as the video build (`images/multi/seaweed.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `michinmahuida-volcano.jpg` — Michinmahuida.JPG. Hour.poing — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Michinmahuida.JPG
+  Same image as the video build (`images/multi/volcano.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `monte-verde-sections-dillehay-2015.jpg` — New Archaeological Evidence for an Early Human Presence at Monte Verde, Chile (PLOS ONE 10(11): e0141923, 2015). Dillehay TD, Ocampo C, Saavedra J, Sawakuchi AO, Vega RM, Pino M, et al. — **CC BY 4.0** — https://doi.org/10.1371/journal.pone.0141923
+  Same image as the video build (`images/multi/fig5.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `coopers-ferry-excavation-idaho.jpg` — My Public Lands Summer Road Trip- Cooper's Ferry Archaeological Site (18768479981).jpg. Bureau of Land Management — **Public domain** — https://commons.wikimedia.org/wiki/File:My_Public_Lands_Summer_Road_Trip-_Cooper%27s_Ferry_Archaeological_Site_(18768479981).jpg
+  Same image as the video build (`images/multi/cf_tools.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## how-did-dinosaurs-take-over-the-world (2026-12-11)
+- `coelophysis-skeleton-mount.jpg` — Coelophysis skeleton.jpg. bryan... from Taipei, Taiwan — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Coelophysis_skeleton.jpg
+  Same image as the video build (`images/multi/coelo_skel.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `effigia-okeeffeae-skeleton.jpg` — Effigia okeeffeae replica (Mass Extinctions-BIG FIVE).jpg. Ta-tea-two-te-to — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Effigia_okeeffeae_replica_(Mass_Extinctions-BIG_FIVE).jpg
+  Same image as the video build (`images/multi/effigia.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `smilosuchus-phytosaur-skeleton.jpg` — Smilosuchus skeleton.jpg. Eden, Janine and Jim — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Smilosuchus_skeleton.jpg
+  Same image as the video build (`images/multi/smilo.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `camp-magmatism-pangaea-map.jpg` — CAMP Magmatism in the context of Pangea.jpg. Williamborg — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:CAMP_Magmatism_in_the_context_of_Pangea.jpg
+  Same image as the video build (`images/multi/camp_pangea.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `hudson-river-palisades.jpg` — Hudson River Palisades from Alpine Boat Basin in fall 1.jpg. Beyond My Ken — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Hudson_River_Palisades_from_Alpine_Boat_Basin_in_fall_1.jpg
+  Same image as the video build (`images/multi/palisades.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `desmatosuchus-reconstruction.jpg` — Desmatosuchus spurensis.jpg. Petrified Forest from Petrified Forest, USA — **Public domain** — https://commons.wikimedia.org/wiki/File:Desmatosuchus_spurensis.jpg
+  Same image as the video build (`images/multi/desmato.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `protosuchus-richardsoni-cast.jpg` — Protosuchus richardsoni AMNH 3024 cast.jpg. Smokeybjb — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Protosuchus_richardsoni_AMNH_3024_cast.jpg
+  Same image as the video build (`images/multi/protosuchus.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `kulindadromeus-skeleton.jpg` — Kulindadromeus skeleton.jpg. ★Kumiko★ — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Kulindadromeus_skeleton.jpg
+  Same image as the video build (`images/multi/kulinda.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `giraffatitan-berlin.jpg` — Giraffatitan skeleton in Museum für Naturkunde Berlin 0826.jpg. Dosseman — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0826.jpg
+  Same image as the video build (`images/multi/giraffa.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## iguanodons-horn-was-its-thumb (2026-12-13)
+- `crystal-palace-iguanodon-statue.jpg` — Crystal Palace Iguanodon 2024-06-08.jpg. Tom Page — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Crystal_Palace_Iguanodon_2024-06-08.jpg
+  Same image as the video build (`images/multi/cptom.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `mantell-iguanodon-teeth-plate.jpg` — Mantell's Iguanodon teeth.jpg. Gideon Mantell — **Public domain** — https://commons.wikimedia.org/wiki/File:Mantell%27s_Iguanodon_teeth.jpg
+  Same image as the video build (`images/multi/teeth_plate.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `mantell-iguanodon-sketch.jpg` — Mantell's Iguanodon restoration.jpg. Gideon Mantell — **Public domain** — https://commons.wikimedia.org/wiki/File:Mantell%27s_Iguanodon_restoration.jpg
+  Same image as the video build (`images/multi/msketch.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `bernissart-iguanodon-lavalette-drawing.jpg` — Iguanodon bernissartensis “lettre A”.jpg. Gustave Lavalette — **Public domain** — https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_%E2%80%9Clettre_A%E2%80%9D.jpg
+  Same image as the video build (`images/multi/lavA.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `iguanodon-mounting-brussels-1882.jpg` — Bernissart Iguanodon mounted skeleton.jpg. Aimé Rutot (museum curator in 1882, geologist) — **Public domain** — https://commons.wikimedia.org/wiki/File:Bernissart_Iguanodon_mounted_skeleton.jpg
+  Same image as the video build (`images/multi/mount1882.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `iguanodon-skeleton-brussels.jpg` — Iguanodon de Bernissart IRSNB 01.JPG. Ben2 — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Iguanodon_de_Bernissart_IRSNB_01.JPG
+  Same image as the video build (`images/multi/irsnb_src.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `iguanodon-thumb-spike-cast.jpg` — Iguanodon spike thumb.JPG. Ghedoghedo — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Iguanodon_spike_thumb.JPG
+  Same image as the video build (`images/multi/spike_g.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `iguanodon-bernissartensis-restoration.jpg` — Iguanodon bernissartensis (Davide Bonadonna).png. Davide Bonadonna — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_(Davide_Bonadonna).png
+  Same image as the video build (`images/multi/bonadonna.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `iguanodon-bernissartensis-skull.jpg` — Iguanodon bernissartensis skull.JPG. LadyofHats — **Public domain** — https://commons.wikimedia.org/wiki/File:Iguanodon_bernissartensis_skull.JPG
+  Same image as the video build (`images/multi/skull.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## did-earth-freeze-to-the-equator (2026-12-15)
+- `snowball-earth-artist-impression.jpg` — Snowball Huronian.jpg. Oleg Kuznetsov (3depix) — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Snowball_Huronian.jpg
+  Same image as the video build (`images/multi/render.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `elatina-glacial-boulder.jpg` — Tillite (Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Ranges, South Australia) 8.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Tillite_(Elatina_Formation,_Neoproterozoic;_Enorama_Creek_section,_Flinders_Ranges,_South_Australia)_8.jpg
+  Same image as the video build (`images/multi/till8.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `glacial-dropstone-california.jpg` — 20120316.p1080058.jpg. Robert Solorzano — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:20120316.p1080058.jpg
+  Same image as the video build (`images/multi/drop.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `elatina-formation-diamictite.jpg` — Elatina Fm diamictite.JPG. Bahudhara — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Elatina_Fm_diamictite.JPG
+  Same image as the video build (`images/multi/diam.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `cryogenian-world-map-690-ma.jpg` — Mollweide Paleographic Map of Earth, 690 Ma (Cryogenian Period).png. C. R. Scotese et al. (PALEOMAP) — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_690_Ma_(Cryogenian_Period).png
+  Same image as the video build (`images/multi/map690.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `nuccaleena-cap-carbonate-over-elatina.jpg` — Cryogenian-Ediacaran boundary (Nuccaleena Formation over Elatina Formation, Neoproterozoic; Enorama Creek section, Flinders Ranges, South Australia) 30.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Cryogenian-Ediacaran_boundary_(Nuccaleena_Formation_over_Elatina_Formation,_Neoproterozoic;_Enorama_Creek_section,_Flinders_Ranges,_South_Australia)_30.jpg
+  Same image as the video build (`images/multi/bound30.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `nuccaleena-cap-carbonate.jpg` — Cap carbonate (Nuccaleena Formation, Neoproterozoic; Enorama Creek section, Flinders Ranges, South Australia) 4.jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Cap_carbonate_(Nuccaleena_Formation,_Neoproterozoic;_Enorama_Creek_section,_Flinders_Ranges,_South_Australia)_4.jpg
+  Same image as the video build (`images/multi/cap4.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `redoubt-volcano-eruption.jpg` — MtRedoubtedit1.jpg. R. Clucas — **Public domain** — https://commons.wikimedia.org/wiki/File:MtRedoubtedit1.jpg
+  Same image as the video build (`images/multi/volc.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## was-giganotosaurus-bigger-than-t-rex (2026-12-22)
+- `giganotosaurus-skull-cast.jpg` — Giganotosaurus skull in semi-profile.jpg. Ángel M. Felicísimo — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Giganotosaurus_skull_in_semi-profile.jpg
+  Same image as the video build (`images/multi/felic.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `el-chocon-dam-construction-1969.jpg` — Construyendo El Chocón.jpg. photographer not recorded (1969) — **Public domain** — https://commons.wikimedia.org/wiki/File:Construyendo_El_Choc%C3%B3n.jpg
+  Same image as the video build (`images/multi/dam_build.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `giganotosaurus-museo-bachmann-buggy.jpg` — 202 Arg ElChocon Museo Giganotosauro.JPG. Simona.cerrato — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:202_Arg_ElChocon_Museo_Giganotosauro.JPG
+  Same image as the video build (`images/multi/holo202.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `el-diablo-canyon-el-chocon.jpg` — 300 Arg ElChocon canalone ElDiablo.JPG. Simona.cerrato — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:300_Arg_ElChocon_canalone_ElDiablo.JPG
+  Same image as the video build (`images/multi/canyon300.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `giganotosaurus-original-skull-bones.jpg` — Giganotosarus carolinii restos originales del cráneo.JPG. Neloadino — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Giganotosarus_carolinii_restos_originales_del_cr%C3%A1neo.JPG
+  Same image as the video build (`images/multi/skull_orig.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `giganotosaurus-cast-fernbank.jpg` — Giganotosaurus skeleton mount at Fernbank.jpg. Jonathan Chen — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Giganotosaurus_skeleton_mount_at_Fernbank.jpg
+  Same image as the video build (`images/multi/fern_pano.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `tyrannosaurus-sue-field-museum.jpg` — Tyrannosaurus rex Sue at FMNH.jpg. Jonathan Chen — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_Sue_at_FMNH.jpg
+  Same image as the video build (`images/multi/sue.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `tyrannosaurus-scotty-rsm.jpg` — Scotty Tyrannosaurus.jpg. ★Kumiko★ — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Scotty_Tyrannosaurus.jpg
+  Same image as the video build (`images/multi/scotty_k.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## what-killed-the-biggest-reefs-in-earths-history (2026-12-23)
+- `windjana-gorge-devonian-reef.jpg` — Windjana Gorge - an ancient reef in the Kimberley Western Australia.jpg. Naturlinareginea — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Windjana_Gorge_-_an_ancient_reef_in_the_Kimberley_Western_Australia.jpg
+  Same image as the video build (`images/multi/wind_reef_c.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `windjana-gorge-napier-range-reef-wall.jpg` — Napier Range Windjana Gorge NP.jpg. TerryT2 — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Napier_Range_Windjana_Gorge_NP.jpg
+  Same image as the video build (`images/multi/napier_c.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `stromatoporoid-columbus-limestone.jpg` — Stromatoporoid fossil (Columbus Limestone, Middle Devonian; Ohio, USA) 1 (27138607267).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Stromatoporoid_fossil_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(27138607267).jpg
+  Same image as the video build (`images/multi/strom1.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `stromatolite-dome-yao-2016.jpg` — Global microbial carbonate proliferation after the end-Devonian mass extinction. Yao L, Aretz M, Chen J, Webb GE & Wang X 2016 — **CC BY 4.0** — https://doi.org/10.1038/srep39694
+  Same image as the video build (`images/multi/yao_dome.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `chattanooga-shale-late-devonian.jpg` — Chattanooga Shale (Upper Devonian; Burkesville West Rt. 90 roadcut, Kentucky, USA) 17 (40541683280).jpg. James St. John — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Chattanooga_Shale_(Upper_Devonian;_Burkesville_West_Rt._90_roadcut,_Kentucky,_USA)_17_(40541683280).jpg
+  Same image as the video build (`images/multi/shale_ky.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `archaeopteris-hibernica-fossil.jpg` — Archaeopteris hibernica 380 maf Irlanda.jpg. Ghedo — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Archaeopteris_hibernica_380_maf_Irlanda.jpg
+  Same image as the video build (`images/multi/arch_irl_c.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `devonian-tree-base-roots-qin-2024.jpg` — In situ forest with lycopsid trees bearing lobed rhizomorphs from the Upper Devonian of Lincheng, China. Qin M, Wang D, Liu L, Liu L & Zhou Y 2024 — **CC BY 4.0** — https://doi.org/10.1093/pnasnexus/pgae241
+  Same image as the video build (`images/multi/qin_plan.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `late-devonian-world-map-dodd-2026.jpg` — Recurring marine phosphorus spikes during major palaeozoic mass extinctions and climate change, Fig. 1. Dodd MS, Li C, Zhang Z et al. 2026 — **CC BY 4.0** — https://doi.org/10.1038/s41467-026-70701-y
+  Same image as the video build (`images/multi/dodd_map.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## the-fossil-finds-that-defined-2026 (2026-12-26)
+- `tylosaurus-rex-skeleton-philadelphia.jpg` — Tylosaurus rex ANSP.jpg. Jonathan Chen — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Tylosaurus_rex_ANSP.jpg
+  Same image as the video build (`images/multi/tylo_ansp.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `velociraptor-galtuul-skull-napoli-2026.jpg` — Cryptic species in the dinosaur fossil record, Fig. 2 (upper part). Napoli JG et al. 2026 — **CC BY 4.0** — https://doi.org/10.1073/pnas.2614968123
+  Same image as the video build (`images/multi/velo_skull.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `hesperornis-regalis-skeleton-morden.jpg` — Hesperornis regalis (1).jpg. Loozrboy from Toronto, Canada — **CC BY-SA 2.0** — https://commons.wikimedia.org/wiki/File:Hesperornis_regalis_(1).jpg
+  Same image as the video build (`images/multi/hesp_blog.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `haikouichthys-fossil-beijing.jpg` — Haikouichthys-IVPP.jpg. Morosaurus millenii — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Haikouichthys-IVPP.jpg
+  Same image as the video build (`images/multi/haiko_blog.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `ledi-geraru-elephant-teeth-braun-2026.jpg` — Lower left dentition of Elephas shungurensis, Ali Toyta 2. Braun DR et al. 2026 — **CC BY 4.0** — https://doi.org/10.1038/s41586-026-11386-7
+  Same image as the video build (`images/multi/eleph_jaw.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `ledi-geraru-cut-marked-rib-braun-2026.jpg` — The oldest known elephant butchery event, Fig. 4b. Braun DR et al. 2026 — **CC BY 4.0** — https://doi.org/10.1038/s41586-026-11386-7
+  Same image as the video build (`images/multi/eleph_cuts.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+- `spinosaurus-mirabilis-reconstruction-ashbridge.jpg` — Spinosaurus mirabilis.png. Connor Ashbridge — **CC BY 4.0** — https://commons.wikimedia.org/wiki/File:Spinosaurus_mirabilis.png
+  Same image as the video build (`images/multi/spino_blog.jpg`), downscaled to 2000 px; derived files noted in credits.json.
+
+## cuvier-named-a-giant-sloth-he-never-saw (2026-11-08)
+- `megatherium-mount-madrid.jpg` — The Megatherium mount in Madrid. ProyectowikiMNCN — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AEsqueleto_completo_de_Megatherium_Americanum_montado_en_1788_por_Juan_Bautista_Bru.jpg
+  Same image as the video build (`images/multi/bru_plate_01.jpg`).
+- `bru-engraving-megatherium-skeleton.jpg` — Bru’s drawing of the mounted skeleton, engraved by Manuel Navarro. Juan Bautista Bru (dibujo) - Manuel Navarro (grabado) - Biblioteca Nacional de España — **Public domain** — https://commons.wikimedia.org/wiki/File:Descripcion_del_esqueleto_de_un_quadr%C3%BApedo_muy_corpulento_y_raro_que_se_conserva_en_el_Real_Gabinete_de_Historia_natural_de_Madrid.jpg
+  Same image as the video build (`images/multi/bru_engraving_01.jpg`).
+- `georges-cuvier-portrait-engraving.jpg` — Georges Cuvier. Painted by W.H. Pickersgill, 1831. Engraved by George T. Doo, 1840. — **Public domain** — https://commons.wikimedia.org/wiki/File%3AGeorges_Cuvier.jpg
+  Same image as the video build (`images/multi/cuvier_portrait_03.jpg`).
+- `navarro-engraving-megatherium.jpg` — The engraving by Manuel Navarro. Manuel Navarro — **Public domain** — https://commons.wikimedia.org/wiki/File:Navarro-esqueleto_petrificado-GR-1366.jpg
+  Same image as the video build (`images/multi/bru_engraving_02.jpg`).
+- `megatherium-skull.jpg` — A Megatherium skull. Ghedo — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AMegatherium_americanum_skull_34.jpg
+  Same image as the video build (`images/multi/megatherium_detail_01.jpg`).
+- `mammoth-skeleton-mount.jpg` — A mounted mammoth skeleton. Zissoudisctrucker — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3AFMNH_Woolly_Mammoth.jpg
+  Same image as the video build (`images/multi/mammoth_01.jpg`).
+- `charles-darwin-seated-engraving.jpg` — Charles Darwin. Darwin, Charles, 1809-1882; Darwin, Francis, Sir, 1848-1925 — **No restrictions** — https://commons.wikimedia.org/wiki/File%3AThe_life_and_letters_of_Charles_Darwin_-_including_an_autobiographical_chapter_%281896%29_%2814596631659%29.jpg
+  Same image as the video build (`images/multi/darwin_portrait_02.jpg`).
+- `owen-memoir-on-the-megatherium-title-page.jpg` — The title page of Owen’s memoir. Owen, Richard — **Public domain** — https://commons.wikimedia.org/wiki/File%3AMemoir_on_the_megatherium%2C_or_giant_ground-sloth_of_America_BHL31747781.jpg
+  Same image as the video build (`images/multi/owen_plate_03.jpg`).
+
+## does-homo-habilis-belong-in-our-genus (2026-11-07)
+- `homo-habilis-skull-cast-lyon.jpg` — A cast of a Homo habilis skull in the Lyon museum collection. Rama — **CC BY-SA 3.0 fr** — https://commons.wikimedia.org/wiki/File:Homo_habilis-MGL_95213-P4150642-black.jpg
+  Same image as the video build (`images/multi/hook_mgl.jpg`).
+- `olduvai-gorge-tanzania.jpg` — Olduvai Gorge, Tanzania. Noel Feans — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg
+  Same image as the video build (`images/multi/gorge_wide.jpg`).
+- `oh7-homo-habilis-type-replica.jpg` — A replica of the OH 7 type fossil. Nachosan — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:OH_7_replica_03.JPG
+  Same image as the video build (`images/multi/oh7_03.jpg`).
+- `oldowan-chopper-olduvai.jpg` — A representative Olduvai chopper. Archaeomoonwalker — **CC BY 3.0** — https://commons.wikimedia.org/wiki/File:Olduvai_Chopper.JPG
+  Same image as the video build (`images/multi/chopper_01.jpg`).
+- `homo-erectus-skull-cast.jpg` — A Homo erectus skull cast, Wrexham Museum. Rept0n1x — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Homo_erectus_skull_(cast),_Wrexham_Museum_(1).JPG
+  Same image as the video build (`images/multi/erectus_wrx.jpg`).
+- `oh7-mandible-replica.jpg` — A replica of the OH 7 mandible. Nachosan — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:OH_7_replica_01.JPG
+  Same image as the video build (`images/multi/oh7_01.jpg`).
+- `lucy-australopithecus-afarensis-mount.jpg` — The Lucy skeleton mount, Frankfurt. Gerbil — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Lucy_(Frankfurt_am_Main).jpg
+  Same image as the video build (`images/multi/lucy_ff.jpg`).
+- `homo-rudolfensis-and-habilis-casts.jpg` — Casts of KNM-ER 1470 (Homo rudolfensis, left) and KNM-ER 1813 (Homo habilis, right). Gunnar Creutz — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Homo_rudolfensis_(KNM-ER_1470_cast)_and_Homo_habilis_(KNM-ER_1813_cast)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8595.jpg
+  Same image as the video build (`images/multi/pair_1470_1813.jpg`).

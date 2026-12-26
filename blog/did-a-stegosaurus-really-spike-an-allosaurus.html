@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<script>
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
+</script>
+
+<script>try{localStorage.setItem('pdx_lang','en');}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/app-icons/apple-touch-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did a Stegosaurus Really Spike an Allosaurus? &mdash; PaleoDex</title>
+<meta name="description" content="One Allosaurus tail bone from Utah has a hole that matches a Stegosaurus spike very well, rimmed with bone that rebuilt in life. Direct evidence like it is rare.">
+<meta name="keywords" content="stegosaurus vs allosaurus, thagomizer, stegosaurus tail spike, allosaurus vertebra, UMNH 10781, cleveland-lloyd quarry">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07120c">
+<meta property="og:title" content="Did a Stegosaurus Really Spike an Allosaurus? — PaleoDex">
+<meta property="og:description" content="One Allosaurus tail bone from Utah has a hole that matches a Stegosaurus spike very well, rimmed with bone that rebuilt in life. Direct evidence like it is rare.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus">
+<meta property="og:image" content="https://paleodex.co/assets/blog/spike-allosaurus-denver-mount.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus">
+<link rel="alternate" hreflang="en" href="https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus">
+<link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/did-a-stegosaurus-really-spike-an-allosaurus">
+<link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--bg:#07120c;--surface:#0c1a12;--panel:#0a1610;--border:rgba(70,224,138,.16);--green:#46e08a;--greenglow:rgba(70,224,138,.4);--amber:#e8a33d;--text:#d8e8de;--muted:#9fb6aa;--muted2:#7d978a;--ongreen:#06140c}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.65}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.pdx-scanlines{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background-image:repeating-linear-gradient(0deg,rgba(70,224,138,.035) 0 1px,transparent 1px 3px)}
+.pdx-haze{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 70% at 80% -10%,rgba(70,224,138,.09),transparent 60%)}
+.wrap{position:relative;z-index:1}
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(7,18,12,.72);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1040px;margin:0 auto;padding:15px clamp(20px,5vw,40px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo-icon{width:24px;height:24px;border-radius:7px;display:block;box-shadow:0 0 14px var(--greenglow)}
+.logo-text{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.logo-text span{color:var(--green)}
+.nav-back{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2)}
+.nav-back:hover{color:var(--green);text-decoration:none}
+.langsw{display:flex;gap:7px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em}
+.langsw a{color:var(--muted2)}.langsw .on{color:var(--green);font-weight:700}
+.doc{max-width:1040px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,5vw,40px) 90px}
+.crumb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--muted2);margin-bottom:22px}
+.crumb a{color:var(--muted2)}.crumb a:hover{color:var(--green)}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.18em;color:var(--green)}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(34px,5.5vw,60px);line-height:1.0;letter-spacing:-.02em;margin:12px 0 6px}
+.sci{font-family:'Space Grotesk',sans-serif;font-style:italic;font-weight:500;font-size:clamp(17px,2vw,21px);color:var(--muted)}
+.lead{font-size:17px;color:var(--muted);margin:20px 0 0;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 0}
+.tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:7px 12px;border-radius:100px}
+.tag b{color:var(--green);font-weight:700}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em;margin:48px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+p{margin:12px 0}.doc p,.doc li,.doc td,.doc th{font-size:15.5px}
+ul{margin:12px 0 12px 22px}li{margin:7px 0}
+strong{color:var(--text);font-weight:600}.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 24px}
+.panel h3{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--green);margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.ftable td{padding:9px 0;border-bottom:1px solid rgba(70,224,138,.08);vertical-align:top}
+.ftable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%;white-space:nowrap}
+.ftable td:last-child{color:var(--text)}
+.ftable tr:last-child td{border-bottom:none}
+.ctable td{padding:8px 0;border-bottom:1px solid rgba(70,224,138,.08)}
+.ctable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%}
+.ctable td:last-child{color:var(--green);font-weight:600}
+.ctable tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--green);transform:translateY(-3px);text-decoration:none}
+.card .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:var(--green)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;margin:9px 0 2px;color:var(--text)}
+.card .s{font-family:'Space Grotesk',sans-serif;font-style:italic;color:var(--muted);font-size:14px}
+.card p{color:var(--muted);font-size:14px;margin-top:10px}
+.cta{background:var(--panel);border:1px solid rgba(70,224,138,.22);border-radius:20px;padding:clamp(26px,4vw,44px);text-align:center;margin-top:48px}
+.cta a{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.05em;color:var(--ongreen);background:var(--green);padding:14px 26px;border-radius:11px;margin-top:16px;box-shadow:0 0 24px rgba(70,224,138,.4)}
+.cta a:hover{text-decoration:none}
+.src{font-size:13px;color:var(--muted2);margin-top:8px}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:12px;padding:16px 20px;margin:22px 0;font-size:14.5px;color:var(--muted)}
+.note strong{color:var(--green)}
+footer{border-top:1px solid var(--border);background:var(--surface)}
+.foot-inner{max-width:1040px;margin:0 auto;padding:30px clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--muted2)}
+.foot-inner a{color:var(--muted2)}.foot-inner a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Did a Stegosaurus Really Spike an Allosaurus?",
+   "description": "One Allosaurus tail bone from Utah has a hole that matches a Stegosaurus spike very well, rimmed with bone that rebuilt in life. Direct evidence like it is rare.",
+   "image": "https://paleodex.co/assets/blog/spike-allosaurus-denver-mount.jpg",
+   "datePublished": "2026-10-21",
+   "dateModified": "2026-10-21",
+   "inLanguage": "en-US",
+   "author": {
+    "@type": "Organization",
+    "name": "PaleoDex"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "PaleoDex",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://paleodex.co/assets/favicons/favicon-64.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus"
+   },
+   "articleSection": "Deep Dives"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paleodex.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://paleodex.co/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Did a Stegosaurus Really Spike an Allosaurus?",
+     "item": "https://paleodex.co/blog/did-a-stegosaurus-really-spike-an-allosaurus"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<div class="pdx-scanlines"></div><div class="pdx-haze"></div>
+<div class="wrap">
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="/"><img class="logo-icon" src="/assets/favicons/favicon-64.png" width="64" height="64" alt="PaleoDex"><span class="logo-text">Paleo<span>Dex</span></span></a>
+<a class="nav-back" href="/blog/">← BLOG</a>
+<div class="langsw"><span class="on">EN</span><span style="color:var(--muted2)">·</span><a href="/es/blog/did-a-stegosaurus-really-spike-an-allosaurus">ES</a></div>
+</div></nav>
+<main class="doc">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Deep Dives</div>
+  <div class="eyebrow">// DEEP DIVES</div>
+  <h1>Did a Stegosaurus Really Spike an Allosaurus?</h1>
+  <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2);margin-top:12px">PALEODEX &middot; 21 October 2026 &middot; 5 min read</p>
+  <p class="lead" style="font-style:italic">Museums love to pose these two against each other. For once the match-up is real: the animals shared a world, and one Allosaurus tail bone carries a hole that matches a Stegosaurus spike very well. It is also one of very few pieces of evidence like it.</p>
+  <figure style="margin:26px 0 4px"><img src="/assets/blog/spike-allosaurus-denver-mount.jpg" width="1964" height="2400" alt="Two mounted skeletons in a museum: an Allosaurus on the left lunges with open jaws towards a Stegosaurus on the right, whose tall back plates rise above them." loading="eager" fetchpriority="high" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">The Allosaurus-versus-Stegosaurus mount at the Denver Museum of Nature &amp; Science, a museum reconstruction of the match-up. Photograph by mrwynd, CC BY 2.0.</figcaption></figure>
+
+<h2>They really did share a world</h2>
+<p>Both animals are found in the <strong>Late Jurassic Morrison Formation</strong> of the American West,
+so this is one of the few famous dinosaur match-ups that could actually have happened. At the
+<strong>Cleveland-Lloyd Dinosaur Quarry</strong> in Utah, at least 70 individuals from at least nine genera
+have been excavated, and more than 60% of them are <em>Allosaurus</em>. You can browse both animals in the
+<a href="/features/fossil-dex/">Fossil-Dex</a>.</p>
+
+<h2>One tail bone with a hole in it</h2>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/spike-allosaurus-vertebra.jpg" width="2320" height="2120" alt="A black-and-white scientific figure showing five views of one fossil vertebra. Curved black arrows point to a hole through the bony process that sticks out from its side. A scale bar sits at the bottom." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">UMNH 10781, an Allosaurus tail vertebra from Cleveland-Lloyd, in five views. The arrows mark the hole. Figure by Kenneth Carpenter, CC BY-SA 4.0 (cropped from the full figure).</figcaption></figure>
+<p>An <em>Allosaurus</em> tail vertebra from that same quarry, catalogued as <strong>UMNH 10781</strong>,
+has a hole through its transverse process &mdash; the bony wing that sticks out from the side of the bone.
+In 2005, Kenneth Carpenter and colleagues compared it with <em>Stegosaurus</em> tail spikes and reported
+that the hole <strong>matches the cross-section of a spike very well</strong>. Later papers describe it as a
+possible puncture, most likely made by a <em>Stegosaurus</em> tail spike, and as compatible with the
+shape of a spike.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/spike-allosaurus-spike-fit.jpg" width="1877" height="2400" alt="A long brown Stegosaurus tail spike photographed on white, passing diagonally through the side process of a fossil vertebra." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">A Stegosaurus spike seated through the punctured vertebra, the comparison itself. Photograph by Kenneth Carpenter, CC BY-SA 4.0.</figcaption></figure>
+
+<h2>It happened in life</h2>
+<p>The bone around the hole shows <strong>remodelling</strong>: it had begun to rebuild. Bone does that only
+in a living animal, so this was not damage done after death. Carpenter also reads the remodelled bone
+along the underside of the process as a sign of infection; that reading comes from his own caption to
+the specimen photograph.</p>
+<div class="note"><strong>Where the edges are.</strong> The full 2005 chapter was not available to us; we read its key passages as search excerpts, and the other papers cited below in full. One bone is one bone: it shows a wound that fits a spike very well, not how often such fights happened or how they ended.</div>
+
+<h2>Why one bone matters</h2>
+<p>The idea that <em>Stegosaurus</em> swung its tail as a weapon goes back to the first finds. But some
+researchers in the early 1900s &mdash; Gilmore in 1914, Janensch in 1925 &mdash; doubted the tail was flexible
+enough to strike. A 2024 study of stegosaur tails still calls direct evidence of tail-blow damage
+<strong>"necessarily scant"</strong>, and points to this vertebra as one of the cases. So were the spikes
+weapons? The case leans on a few bones like this one: one bone, one hole, one very good match.</p>
+
+<h2>Sources</h2>
+<ul>
+<li>Carpenter, K., Sanders, F., McWhinney, L. A. &amp; Wood, L. 2005. Evidence for predator&ndash;prey relationships: examples for <em>Allosaurus</em> and <em>Stegosaurus</em>. In: Carpenter, K. (ed.), <em>The Carnivorous Dinosaurs</em>, pp. 325&ndash;350. Indiana University Press.</li>
+<li>Foth, C., Evers, S. W., Pabst, B., Mateus, O., Flisch, A., Patthey, M. &amp; Rauhut, O. W. M. 2015. New insights into the lifestyle of <em>Allosaurus</em> (Dinosauria: Theropoda) based on another specimen with multiple pathologies. <em>PeerJ</em> 3:e940. <a href="https://doi.org/10.7717/peerj.940" rel="nofollow noopener" target="_blank">doi:10.7717/peerj.940</a></li>
+<li>Lategano, F., Conti, S. &amp; Lozar, F. 2024. <em>Miragaia</em> tail biomechanics and defences. <em>Rivista Italiana di Paleontologia e Stratigrafia</em> 130(2):475&ndash;486. <a href="https://doi.org/10.54103/2039-4942/21688" rel="nofollow noopener" target="_blank">doi:10.54103/2039-4942/21688</a></li>
+<li>Peterson, J. E., Warnock, J. P., Eberhart, S. L., Clawson, S. R. &amp; Noto, C. R. 2017. New data towards the development of a comprehensive taphonomic framework for the Late Jurassic Cleveland-Lloyd Dinosaur Quarry. <em>PeerJ</em> 5:e3368. <a href="https://doi.org/10.7717/peerj.3368" rel="nofollow noopener" target="_blank">doi:10.7717/peerj.3368</a></li>
+<li>Saitta, E. T. 2015. Evidence for sexual dimorphism in the plated dinosaur <em>Stegosaurus mjosi</em> from the Morrison Formation (Upper Jurassic) of western USA. <em>PLoS ONE</em> 10(4):e0123503. <a href="https://doi.org/10.1371/journal.pone.0123503" rel="nofollow noopener" target="_blank">doi:10.1371/journal.pone.0123503</a></li>
+</ul>
+</main>
+<footer><div class="foot-inner"><span>© 2026 PALEODEX · DIG RESPONSIBLY</span><span style="display:flex;gap:16px;flex-wrap:wrap;"><a href="/privacy">Privacy</a> <a href="/terms">Terms</a> <a href="/cookies">Cookies</a> <a href="#" onclick="pdxManageCookies();return false;">Cookie settings</a></span></div></footer>
+</div>
+
+<!-- ==== Cookie consent (bilingual) ==== -->
+<div id="pdx-cookie" role="dialog" aria-live="polite" hidden style="position:fixed; left:16px; right:16px; bottom:16px; z-index:9999; max-width:560px; margin:0 auto; background:#0a1610; border:1px solid rgba(70,224,138,.35); border-radius:14px; box-shadow:0 20px 60px rgba(0,0,0,.55); padding:18px 20px; font-family:'Hanken Grotesk',system-ui,sans-serif; color:#d8e8de;">
+  <p data-cc="msg" style="margin:0 0 14px; font-size:14px; line-height:1.55; color:#9fb6aa;"></p>
+  <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+    <button data-cc="accept" onclick="pdxCookie('granted')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#06140c; background:#46e08a; border:none; padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <button data-cc="reject" onclick="pdxCookie('denied')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#d8e8de; background:transparent; border:1px solid rgba(70,224,138,.3); padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <a data-cc="link" href="/cookies" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.04em; color:#46e08a; margin-left:auto;"></a>
+  </div>
+</div>
+<script>
+(function(){
+  var PORTAL="50834246";
+  function lang(){ try{ return localStorage.getItem('pdx_lang') || ((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'); }catch(e){ return 'en'; } }
+  function loadHS(){ if(document.getElementById('hs-script-loader'))return; var s=document.createElement('script'); s.id='hs-script-loader'; s.async=true; s.defer=true; s.src='//js.hs-scripts.com/'+PORTAL+'.js'; document.head.appendChild(s); }
+  var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
+          es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
+  function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
+  window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a) {
+  a.addEventListener('click', function() {
+    gtag('event', 'store_click', {
+      store: 'google_play',
+      page_path: location.pathname,
+      page_language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>

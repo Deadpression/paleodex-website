@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
+</script>
+
+<script>try{localStorage.setItem('pdx_lang','es');}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/app-icons/apple-touch-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Fue el Homo heidelbergensis una especie real? &mdash; PaleoDex</title>
+<meta name="description" content="El Homo heidelbergensis suele presentarse como el antepasado común de los neandertales y de nosotros. Pero se nombró a partir de una mandíbula, y en 2022 un equipo propuso eliminar el nombre.">
+<meta name="keywords" content="Homo heidelbergensis, mandíbula de Mauer, Homo bodoensis, Sima de los Huesos, evolución humana, neandertales, Pleistoceno medio, Roksandic, Stringer, paleoantropología">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07120c">
+<meta property="og:title" content="¿Fue el Homo heidelbergensis una especie real? — PaleoDex">
+<meta property="og:description" content="El Homo heidelbergensis suele presentarse como el antepasado común de los neandertales y de nosotros. Pero se nombró a partir de una mandíbula, y en 2022 un equipo propuso eliminar el nombre.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://paleodex.co/es/blog/is-homo-heidelbergensis-a-real-species">
+<meta property="og:image" content="https://paleodex.co/assets/blog/homo-heidelbergensis-mauer-jaw-cast.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://paleodex.co/es/blog/is-homo-heidelbergensis-a-real-species">
+<link rel="alternate" hreflang="en" href="https://paleodex.co/blog/is-homo-heidelbergensis-a-real-species">
+<link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/is-homo-heidelbergensis-a-real-species">
+<link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/is-homo-heidelbergensis-a-real-species">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--bg:#07120c;--surface:#0c1a12;--panel:#0a1610;--border:rgba(70,224,138,.16);--green:#46e08a;--greenglow:rgba(70,224,138,.4);--amber:#e8a33d;--text:#d8e8de;--muted:#9fb6aa;--muted2:#7d978a;--ongreen:#06140c}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.65}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.pdx-scanlines{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background-image:repeating-linear-gradient(0deg,rgba(70,224,138,.035) 0 1px,transparent 1px 3px)}
+.pdx-haze{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 70% at 80% -10%,rgba(70,224,138,.09),transparent 60%)}
+.wrap{position:relative;z-index:1}
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(7,18,12,.72);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1040px;margin:0 auto;padding:15px clamp(20px,5vw,40px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo-icon{width:24px;height:24px;border-radius:7px;display:block;box-shadow:0 0 14px var(--greenglow)}
+.logo-text{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.logo-text span{color:var(--green)}
+.nav-back{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2)}
+.nav-back:hover{color:var(--green);text-decoration:none}
+.langsw{display:flex;gap:7px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em}
+.langsw a{color:var(--muted2)}.langsw .on{color:var(--green);font-weight:700}
+.doc{max-width:1040px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,5vw,40px) 90px}
+.crumb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--muted2);margin-bottom:22px}
+.crumb a{color:var(--muted2)}.crumb a:hover{color:var(--green)}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.18em;color:var(--green)}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(34px,5.5vw,60px);line-height:1.0;letter-spacing:-.02em;margin:12px 0 6px}
+.sci{font-family:'Space Grotesk',sans-serif;font-style:italic;font-weight:500;font-size:clamp(17px,2vw,21px);color:var(--muted)}
+.lead{font-size:17px;color:var(--muted);margin:20px 0 0;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 0}
+.tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:7px 12px;border-radius:100px}
+.tag b{color:var(--green);font-weight:700}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em;margin:48px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+p{margin:12px 0}.doc p,.doc li,.doc td,.doc th{font-size:15.5px}
+ul{margin:12px 0 12px 22px}li{margin:7px 0}
+strong{color:var(--text);font-weight:600}.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 24px}
+.panel h3{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--green);margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.ftable td{padding:9px 0;border-bottom:1px solid rgba(70,224,138,.08);vertical-align:top}
+.ftable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%;white-space:nowrap}
+.ftable td:last-child{color:var(--text)}
+.ftable tr:last-child td{border-bottom:none}
+.ctable td{padding:8px 0;border-bottom:1px solid rgba(70,224,138,.08)}
+.ctable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%}
+.ctable td:last-child{color:var(--green);font-weight:600}
+.ctable tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--green);transform:translateY(-3px);text-decoration:none}
+.card .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:var(--green)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;margin:9px 0 2px;color:var(--text)}
+.card .s{font-family:'Space Grotesk',sans-serif;font-style:italic;color:var(--muted);font-size:14px}
+.card p{color:var(--muted);font-size:14px;margin-top:10px}
+.cta{background:var(--panel);border:1px solid rgba(70,224,138,.22);border-radius:20px;padding:clamp(26px,4vw,44px);text-align:center;margin-top:48px}
+.cta a{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.05em;color:var(--ongreen);background:var(--green);padding:14px 26px;border-radius:11px;margin-top:16px;box-shadow:0 0 24px rgba(70,224,138,.4)}
+.cta a:hover{text-decoration:none}
+.src{font-size:13px;color:var(--muted2);margin-top:8px}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:12px;padding:16px 20px;margin:22px 0;font-size:14.5px;color:var(--muted)}
+.note strong{color:var(--green)}
+footer{border-top:1px solid var(--border);background:var(--surface)}
+.foot-inner{max-width:1040px;margin:0 auto;padding:30px clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--muted2)}
+.foot-inner a{color:var(--muted2)}.foot-inner a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "¿Fue el Homo heidelbergensis una especie real?",
+   "description": "El Homo heidelbergensis suele presentarse como el antepasado común de los neandertales y de nosotros. Pero se nombró a partir de una mandíbula, y en 2022 un equipo propuso eliminar el nombre.",
+   "image": "https://paleodex.co/assets/blog/homo-heidelbergensis-mauer-jaw-cast.jpg",
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-11-20",
+   "inLanguage": "es",
+   "author": {
+    "@type": "Organization",
+    "name": "PaleoDex"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "PaleoDex",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://paleodex.co/assets/favicons/favicon-64.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://paleodex.co/es/blog/is-homo-heidelbergensis-a-real-species"
+   },
+   "articleSection": "Deep Dives"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://paleodex.co/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://paleodex.co/es/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "¿Fue el Homo heidelbergensis una especie real?",
+     "item": "https://paleodex.co/es/blog/is-homo-heidelbergensis-a-real-species"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<div class="pdx-scanlines"></div><div class="pdx-haze"></div>
+<div class="wrap">
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="/"><img class="logo-icon" src="/assets/favicons/favicon-64.png" width="64" height="64" alt="PaleoDex"><span class="logo-text">Paleo<span>Dex</span></span></a>
+<a class="nav-back" href="/es/blog/">← BLOG</a>
+<div class="langsw"><span class="on">ES</span><span style="color:var(--muted2)">·</span><a href="/blog/is-homo-heidelbergensis-a-real-species">EN</a></div>
+</div></nav>
+<main class="doc">
+  <div class="crumb"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Diario de campo</div>
+  <div class="eyebrow">// DIARIO DE CAMPO</div>
+  <h1>¿Fue el Homo heidelbergensis una especie real?</h1>
+  <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2);margin-top:12px">PALEODEX &middot; 20 de noviembre de 2026 &middot; 4 min de lectura</p>
+  <p class="lead" style="font-style:italic">Es uno de los nombres más conocidos de la evolución humana. También es uno de los más discutidos.</p>
+
+  <figure style="margin:26px 0 4px"><img src="/assets/blog/homo-heidelbergensis-mauer-jaw-cast.jpg" width="2000" height="1342" alt="Una réplica de la mandíbula de Mauer de perfil: una mandíbula inferior robusta, con dientes gastados y sin mentón." loading="eager" fetchpriority="high" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Réplica de Mauer 1, la mandíbula que da nombre a la especie. Foto de Gunnar Creutz, CC BY-SA 4.0.</figcaption></figure>
+<h2>El antepasado de los libros</h2>
+<p>El Homo heidelbergensis aparece en casi todos los árboles familiares divulgativos de nuestra especie, normalmente en el punto donde se separan neandertales y humanos modernos. El sitio de Orígenes Humanos del Smithsonian todavía lo describe como el antepasado común más probable de ambos. Pero la especie siempre se apoyó en una base estrecha, y en los últimos años esa base se ha puesto en duda abiertamente.</p>
+<h2>Una sola mandíbula</h2>
+<p>En 1908, el científico alemán Otto Schoetensack describió una mandíbula inferior hallada en arenas de río en Mauer, a unos diez kilómetros de Heidelberg, y le dio un nombre de especie nuevo. Una datación radiométrica publicada en 2010 situó el yacimiento en unos 609.000 años, con un margen de 40.000.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/heidelberg-jaw-after-schoetensack-1908.jpg" width="1280" height="1027" alt="Una página de libro antiguo con un dibujo de la mandíbula de Heidelberg, con la leyenda de tipo de Homo heidelbergensis según Schoetensack." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">La mandíbula de Heidelberg, «tipo de Homo heidelbergensis», en un dibujo de un libro antiguo según Schoetensack. Imagen: Wellcome Collection (figure after Schoetensack 1908), CC BY 4.0.</figcaption></figure>
+<p>Esa mandíbula es el ejemplar tipo de la especie: el fósil al que el nombre está formalmente ligado. El problema es que una mandíbula no trae la caja craneal, y los rasgos que se usan para distinguir especies humanas están sobre todo en el cráneo.</p>
+<h2>Completar el resto</h2>
+<p>Por eso se le agruparon otros fósiles. Cráneos como Arago, en Francia, y Petralona, en Grecia, y en África el cráneo de Kabwe, en Zambia, y el de Bodo, en Etiopía, pasaron a archivarse bajo el mismo nombre por sus parecidos. La especie llegó a abarcar un rango enorme de tiempo y de geografía.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/petralona-skull.jpg" width="1280" height="1170" alt="El cráneo de Petralona sobre un soporte en una vitrina, claro y con arcos superciliares marcados." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">El cráneo de Petralona, de Grecia. Foto de Knop92, Public domain.</figcaption></figure>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/kabwe-1-broken-hill-skull.jpg" width="1920" height="1440" alt="El cráneo Kabwe 1 en una vitrina, de perfil, con un arco superciliar muy saliente." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Kabwe 1 (el cráneo de Broken Hill), de Zambia. Foto de Jonathan Cardy, CC BY-SA 3.0.</figcaption></figure>
+<h2>El giro del ADN</h2>
+<p>Luego llegó el ADN antiguo. La Sima de los Huesos, un pozo profundo en la sierra de Atapuerca, en el norte de España, guarda restos de 28 individuos de hace unos 430.000 años, archivados durante mucho tiempo como Homo heidelbergensis. En 2016, un equipo recuperó ADN nuclear de dos de ellos, y mostró que estaban emparentados con los neandertales y no con los denisovanos.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/sima-de-los-huesos-crania.jpg" width="989" height="2000" alt="Una lámina con diecisiete cráneos numerados de la Sima de los Huesos sobre fondo negro." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Los cráneos de la Sima de los Huesos. Imagen: UtaUtaNapishtim, CC BY-SA 4.0.</figcaption></figure>
+<h2>Una propuesta para eliminar el nombre</h2>
+<p>En 2022, Mirjana Roksandi&cacute; y su equipo propusieron abandonar del todo el Homo heidelbergensis. En su esquema, los fósiles europeos con rasgos neandertales pasan a los neandertales, y los africanos a una especie nueva, Homo bodoensis, por el cráneo de Bodo. Su propio árbol de Homo, publicado con el artículo, no incluye el Homo heidelbergensis.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/bodo-cranium-cast.jpg" width="1280" height="1376" alt="Una réplica del cráneo de Bodo, de Etiopía: una cara ancha y robusta con un arco superciliar grueso." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Réplica de Bodo 1, el tipo del Homo bodoensis propuesto. Foto de Jonathan Chen, CC BY-SA 4.0.</figcaption></figure>
+<h2>La respuesta</h2>
+<p>No todos estuvieron de acuerdo. Eric Delson y Chris Stringer respondieron que la propuesta no cumple ninguno de los requisitos del Código Internacional de Nomenclatura Zoológica, el reglamento para nombrar animales, y rechazaron el Homo bodoensis. Otros investigadores cuestionaron el nombre nuevo por otros motivos, y el debate seguía abierto en 2025.</p>
+<h2>Entonces, ¿es real?</h2>
+<p>Nadie duda de los fósiles. La mandíbula de Mauer, los cráneos de la Sima de los Huesos y los de Arago, Petralona, Kabwe y Bodo son reales. Lo que se discute es cómo agruparlos y nombrarlos, y el nombre en el centro de todo sigue dependiendo de una sola mandíbula.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/mauer-jaw-and-label.jpg" width="1920" height="1576" alt="Una réplica de la mandíbula de Mauer en una repisa de vidrio sobre una etiqueta de museo que dice Homo heidelbergensis." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">La réplica de la mandíbula de Mauer y su etiqueta. Foto de Netha Hussain, CC BY-SA 4.0.</figcaption></figure>
+<h2>Fuentes</h2>
+<ul>
+<li>Roksandi&cacute;, M., Radovi&cacute;, P., Wu, X.-J. &amp; Bae, C. J. 2022. Resolving the &ldquo;muddle in the middle&rdquo;: The case for <em>Homo bodoensis</em> sp. nov. <em>Evolutionary Anthropology</em> 31(1): 20&ndash;29. <a href="https://doi.org/10.1002/evan.21929">doi.org/10.1002/evan.21929</a></li>
+<li>Delson, E. &amp; Stringer, C. 2022. The naming of <em>Homo bodoensis</em> by Roksandic and colleagues does not resolve issues surrounding Middle Pleistocene human evolution. <em>Evolutionary Anthropology</em> 31(5): 233&ndash;236. <a href="https://doi.org/10.1002/evan.21950">doi.org/10.1002/evan.21950</a></li>
+<li>Wagner, G. A. et al. 2010. Radiometric dating of the type-site for <em>Homo heidelbergensis</em> at Mauer, Germany. <em>PNAS</em> 107(46): 19726&ndash;19730. <a href="https://doi.org/10.1073/pnas.1012722107">doi.org/10.1073/pnas.1012722107</a></li>
+<li>Meyer, M. et al. 2016. Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins. <em>Nature</em> 531: 504&ndash;507. <a href="https://doi.org/10.1038/nature17405">doi.org/10.1038/nature17405</a></li>
+<li>Smithsonian National Museum of Natural History, Human Origins Program. <em>Homo heidelbergensis</em>. <a href="https://humanorigins.si.edu/evidence/human-fossils/species/homo-heidelbergensis">humanorigins.si.edu</a></li>
+</ul>
+</main>
+<footer><div class="foot-inner"><span>© 2026 PALEODEX · EXCAVA RESPONSABLEMENTE</span><span style="display:flex;gap:16px;flex-wrap:wrap;"><a href="/privacy">Privacidad</a> <a href="/terms">Términos</a> <a href="/cookies">Cookies</a> <a href="#" onclick="pdxManageCookies();return false;">Preferencias de cookies</a></span></div></footer>
+</div>
+
+<!-- ==== Cookie consent (bilingual) ==== -->
+<div id="pdx-cookie" role="dialog" aria-live="polite" hidden style="position:fixed; left:16px; right:16px; bottom:16px; z-index:9999; max-width:560px; margin:0 auto; background:#0a1610; border:1px solid rgba(70,224,138,.35); border-radius:14px; box-shadow:0 20px 60px rgba(0,0,0,.55); padding:18px 20px; font-family:'Hanken Grotesk',system-ui,sans-serif; color:#d8e8de;">
+  <p data-cc="msg" style="margin:0 0 14px; font-size:14px; line-height:1.55; color:#9fb6aa;"></p>
+  <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+    <button data-cc="accept" onclick="pdxCookie('granted')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#06140c; background:#46e08a; border:none; padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <button data-cc="reject" onclick="pdxCookie('denied')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#d8e8de; background:transparent; border:1px solid rgba(70,224,138,.3); padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <a data-cc="link" href="/cookies" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.04em; color:#46e08a; margin-left:auto;"></a>
+  </div>
+</div>
+<script>
+(function(){
+  var PORTAL="50834246";
+  function lang(){ try{ return localStorage.getItem('pdx_lang') || ((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'); }catch(e){ return 'en'; } }
+  function loadHS(){ if(document.getElementById('hs-script-loader'))return; var s=document.createElement('script'); s.id='hs-script-loader'; s.async=true; s.defer=true; s.src='//js.hs-scripts.com/'+PORTAL+'.js'; document.head.appendChild(s); }
+  var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
+          es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
+  function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
+  window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a) {
+  a.addEventListener('click', function() {
+    gtag('event', 'store_click', {
+      store: 'google_play',
+      page_path: location.pathname,
+      page_language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>

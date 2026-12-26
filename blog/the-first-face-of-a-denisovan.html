@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<script>
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
+</script>
+
+<script>try{localStorage.setItem('pdx_lang','en');}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/app-icons/apple-touch-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The First Face of a Denisovan? &mdash; PaleoDex</title>
+<meta name="description" content="In 2025 one team tied the Harbin skull, named Homo longi in 2021, to the Denisovans by two molecular tests. If they are right this is the first Denisovan face. The name is still argued.">
+<meta name="keywords" content="denisovan face, harbin cranium, dragon man, homo longi, homo juluensis, denisovan skull 2025">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07120c">
+<meta property="og:title" content="The First Face of a Denisovan? — PaleoDex">
+<meta property="og:description" content="In 2025 one team tied the Harbin skull, named Homo longi in 2021, to the Denisovans by two molecular tests. If they are right this is the first Denisovan face. The name is still argued.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://paleodex.co/blog/the-first-face-of-a-denisovan">
+<meta property="og:image" content="https://paleodex.co/assets/blog/denisovan-face-harbin-frontal.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://paleodex.co/blog/the-first-face-of-a-denisovan">
+<link rel="alternate" hreflang="en" href="https://paleodex.co/blog/the-first-face-of-a-denisovan">
+<link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/the-first-face-of-a-denisovan">
+<link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/the-first-face-of-a-denisovan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--bg:#07120c;--surface:#0c1a12;--panel:#0a1610;--border:rgba(70,224,138,.16);--green:#46e08a;--greenglow:rgba(70,224,138,.4);--amber:#e8a33d;--text:#d8e8de;--muted:#9fb6aa;--muted2:#7d978a;--ongreen:#06140c}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.65}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.pdx-scanlines{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background-image:repeating-linear-gradient(0deg,rgba(70,224,138,.035) 0 1px,transparent 1px 3px)}
+.pdx-haze{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 70% at 80% -10%,rgba(70,224,138,.09),transparent 60%)}
+.wrap{position:relative;z-index:1}
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(7,18,12,.72);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1040px;margin:0 auto;padding:15px clamp(20px,5vw,40px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo-icon{width:24px;height:24px;border-radius:7px;display:block;box-shadow:0 0 14px var(--greenglow)}
+.logo-text{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.logo-text span{color:var(--green)}
+.nav-back{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2)}
+.nav-back:hover{color:var(--green);text-decoration:none}
+.langsw{display:flex;gap:7px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em}
+.langsw a{color:var(--muted2)}.langsw .on{color:var(--green);font-weight:700}
+.doc{max-width:1040px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,5vw,40px) 90px}
+.crumb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--muted2);margin-bottom:22px}
+.crumb a{color:var(--muted2)}.crumb a:hover{color:var(--green)}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.18em;color:var(--green)}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(34px,5.5vw,60px);line-height:1.0;letter-spacing:-.02em;margin:12px 0 6px}
+.sci{font-family:'Space Grotesk',sans-serif;font-style:italic;font-weight:500;font-size:clamp(17px,2vw,21px);color:var(--muted)}
+.lead{font-size:17px;color:var(--muted);margin:20px 0 0;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 0}
+.tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:7px 12px;border-radius:100px}
+.tag b{color:var(--green);font-weight:700}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em;margin:48px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+p{margin:12px 0}.doc p,.doc li,.doc td,.doc th{font-size:15.5px}
+ul{margin:12px 0 12px 22px}li{margin:7px 0}
+strong{color:var(--text);font-weight:600}.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 24px}
+.panel h3{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--green);margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.ftable td{padding:9px 0;border-bottom:1px solid rgba(70,224,138,.08);vertical-align:top}
+.ftable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%;white-space:nowrap}
+.ftable td:last-child{color:var(--text)}
+.ftable tr:last-child td{border-bottom:none}
+.ctable td{padding:8px 0;border-bottom:1px solid rgba(70,224,138,.08)}
+.ctable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%}
+.ctable td:last-child{color:var(--green);font-weight:600}
+.ctable tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--green);transform:translateY(-3px);text-decoration:none}
+.card .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:var(--green)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;margin:9px 0 2px;color:var(--text)}
+.card .s{font-family:'Space Grotesk',sans-serif;font-style:italic;color:var(--muted);font-size:14px}
+.card p{color:var(--muted);font-size:14px;margin-top:10px}
+.cta{background:var(--panel);border:1px solid rgba(70,224,138,.22);border-radius:20px;padding:clamp(26px,4vw,44px);text-align:center;margin-top:48px}
+.cta a{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.05em;color:var(--ongreen);background:var(--green);padding:14px 26px;border-radius:11px;margin-top:16px;box-shadow:0 0 24px rgba(70,224,138,.4)}
+.cta a:hover{text-decoration:none}
+.src{font-size:13px;color:var(--muted2);margin-top:8px}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:12px;padding:16px 20px;margin:22px 0;font-size:14.5px;color:var(--muted)}
+.note strong{color:var(--green)}
+footer{border-top:1px solid var(--border);background:var(--surface)}
+.foot-inner{max-width:1040px;margin:0 auto;padding:30px clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--muted2)}
+.foot-inner a{color:var(--muted2)}.foot-inner a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "The First Face of a Denisovan?",
+   "description": "In 2025 one team tied the Harbin skull, named Homo longi in 2021, to the Denisovans by two molecular tests. If they are right this is the first Denisovan face. The name is still argued.",
+   "image": "https://paleodex.co/assets/blog/denisovan-face-harbin-frontal.jpg",
+   "datePublished": "2026-10-25",
+   "dateModified": "2026-10-25",
+   "inLanguage": "en-US",
+   "author": {
+    "@type": "Organization",
+    "name": "PaleoDex"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "PaleoDex",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://paleodex.co/assets/favicons/favicon-64.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://paleodex.co/blog/the-first-face-of-a-denisovan"
+   },
+   "articleSection": "Deep Dives"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://paleodex.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://paleodex.co/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "The First Face of a Denisovan?",
+     "item": "https://paleodex.co/blog/the-first-face-of-a-denisovan"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<div class="pdx-scanlines"></div><div class="pdx-haze"></div>
+<div class="wrap">
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="/"><img class="logo-icon" src="/assets/favicons/favicon-64.png" width="64" height="64" alt="PaleoDex"><span class="logo-text">Paleo<span>Dex</span></span></a>
+<a class="nav-back" href="/blog/">← BLOG</a>
+<div class="langsw"><span class="on">EN</span><span style="color:var(--muted2)">·</span><a href="/es/blog/the-first-face-of-a-denisovan">ES</a></div>
+</div></nav>
+<main class="doc">
+  <div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Deep Dives</div>
+  <div class="eyebrow">// DEEP DIVES</div>
+  <h1>The First Face of a Denisovan?</h1>
+  <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2);margin-top:12px">PALEODEX &middot; 25 October 2026 &middot; 5 min read</p>
+  <p class="lead" style="font-style:italic">For fifteen years the Denisovans were a genome without a face: a finger bone, a few teeth, later two jaws, never a skull. In 2025 one team linked a nearly complete cranium from Harbin, in north-eastern China, to them two ways. Whether the name on that skull should now cover the whole group is still argued.</p>
+  <figure style="margin:26px 0 4px"><img src="/assets/blog/denisovan-face-harbin-frontal.jpg" width="860" height="973" alt="The Harbin cranium photographed from the front on white: a wide, low face under a heavy brow ridge, large square eye sockets and the upper teeth." loading="eager" fetchpriority="high" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">The Harbin cranium, photographed from the front. Fu, Cao, Dai, Bennett, Feng, Yang, Ping, Pääbo &amp; Ji 2025, <em>Cell</em> 188:3919, Fig. 1A, CC BY 4.0.</figcaption></figure>
+
+<h2>Known from scraps</h2>
+<p>The Denisovans were named in 2010 from genetic data alone. A complete <strong>mitochondrial genome</strong> was
+read from a bone excavated in 2008 in Denisova Cave, in the Altai Mountains of southern Siberia, and later
+that year a nuclear genome from the same <strong>finger bone</strong> gave the population its name. A tooth
+from the cave carried a matching mitochondrial genome. Years later, ancient protein analysis identified two
+jaws as Denisovan: the <strong>Xiahe mandible</strong> from Baishiya Karst Cave on the Tibetan Plateau, at least
+160,000 years old, and in 2025 the <strong>Penghu 1 mandible</strong> from Taiwan. Until 2025, in the words of the
+team that changed that, Denisovans had yet to be directly associated with a hominin cranium. You can browse
+real human-lineage fossils like these in the <a href="/features/fossil-dex/">Fossil-Dex</a>.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/denisovan-face-xiahe-mandible.jpg" width="2000" height="1086" alt="The Xiahe mandible seen from the side on black: a thick, pale fossil lower jaw with two large molars still in place." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">The Xiahe mandible, identified as Denisovan by its proteins in 2019, with two molars still in place. Photograph by Dongju Zhang, CC BY-SA 4.0.</figcaption></figure>
+
+<h2>The skull from Harbin</h2>
+<p>China had a nearly complete cranium from the city of <strong>Harbin</strong>, in Heilongjiang province.
+Uranium-series dating directly on the bone gives a minimum age of <strong>146,000 years</strong>. In 2021 it was
+described as one of the best-preserved Middle Pleistocene human fossils and named a new species,
+<em>Homo longi</em>: a long and low cranial vault, a wide and low face, large and almost square orbits, a
+gently curved but massively developed brow ridge, and very large molars.</p>
+
+<h2>Two tests, one team</h2>
+<p>In June 2025 a team led by Qiaomei Fu and Qiang Ji published two studies on the cranium. From the bone
+they retrieved <strong>95 endogenous proteins</strong>; the individual carries <strong>three Denisovan-derived
+amino-acid variants</strong> and clusters with the Denisova 3 individual. No DNA could be recovered from a
+tooth or from the petrous bone, but <strong>mitochondrial DNA isolated from dental calculus</strong>, the hardened
+plaque on the teeth, falls within Denisovan mitochondrial variation and relates to an early Denisovan
+lineage known from Denisova Cave. The authors conclude that the Harbin individual belongs to a Denisovan
+population.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/denisovan-face-forensic-approximation.jpg" width="1600" height="1600" alt="An artist's forensic facial approximation built on the Harbin cranium, shown from the front: a bearded man with a broad face and heavy brow. This is an approximation, not a photograph of a fossil." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Not a photograph: an artist's forensic facial approximation built on the Harbin cranium. Cicero Moraes, CC BY 4.0.</figcaption></figure>
+
+<h2>The naming fight</h2>
+<p>If Harbin is Denisovan, the species name it received in 2021 could, by priority, cover the whole group,
+and a 2025 study of the Yunxian crania describes an Asian <em>Homo longi</em> clade that includes the
+Denisovans. But in 2024 Christopher Bae and Xiujie Wu had already assigned the Denisova, Xiahe and Penghu
+fossils to a different species, <em>Homo juluensis</em>, keeping <em>Homo longi</em> for Harbin, Dali and
+Jinniushan. A 2026 review treats both proposals as live. So the face may be here, and the name is not.</p>
+<div class="note"><strong>Where the edges are.</strong> Both molecular lines come from one research team, and other researchers have urged caution about possible modern contamination of the plaque sample. We read the abstracts of the two 2025 papers and the 2021 descriptions, the full text of Bae and Wu 2024, and the 2026 review's abstract; the reactions are reported in contemporary press, not in peer-reviewed replies. The video and this post say &ldquo;may be&rdquo; for that reason.</div>
+
+<h2>Sources</h2>
+<ul>
+<li>Fu, Q., Bai, F., Rao, H., Chen, S., Ji, Y., Liu, A., Bennett, E. A., Liu, F. &amp; Ji, Q. 2025. The proteome of the late Middle Pleistocene Harbin individual. <em>Science</em> 389:704&ndash;707. <a href="https://doi.org/10.1126/science.adu9677" rel="nofollow noopener" target="_blank">doi:10.1126/science.adu9677</a></li>
+<li>Fu, Q., Cao, P., Dai, Q., Bennett, E. A., Feng, X., Yang, M. A., Ping, W., P&auml;&auml;bo, S. &amp; Ji, Q. 2025. Denisovan mitochondrial DNA from dental calculus of the &gt;146,000-year-old Harbin cranium. <em>Cell</em> 188:3919&ndash;3926. <a href="https://doi.org/10.1016/j.cell.2025.05.040" rel="nofollow noopener" target="_blank">doi:10.1016/j.cell.2025.05.040</a></li>
+<li>Ni, X. et al. 2021. Massive cranium from Harbin in northeastern China establishes a new Middle Pleistocene human lineage. <em>The Innovation</em> 2:100130. <a href="https://doi.org/10.1016/j.xinn.2021.100130" rel="nofollow noopener" target="_blank">doi:10.1016/j.xinn.2021.100130</a></li>
+<li>Ji, Q., Wu, W., Ji, Y., Li, Q. &amp; Ni, X. 2021. Late Middle Pleistocene Harbin cranium represents a new <em>Homo</em> species. <em>The Innovation</em> 2:100132. <a href="https://doi.org/10.1016/j.xinn.2021.100132" rel="nofollow noopener" target="_blank">doi:10.1016/j.xinn.2021.100132</a></li>
+<li>Shao, Q. et al. 2021. Geochemical provenancing and direct dating of the Harbin archaic human cranium. <em>The Innovation</em> 2:100131. <a href="https://doi.org/10.1016/j.xinn.2021.100131" rel="nofollow noopener" target="_blank">doi:10.1016/j.xinn.2021.100131</a></li>
+<li>Krause, J. et al. 2010. The complete mitochondrial DNA genome of an unknown hominin from southern Siberia. <em>Nature</em> 464:894&ndash;897. <a href="https://doi.org/10.1038/nature08976" rel="nofollow noopener" target="_blank">doi:10.1038/nature08976</a></li>
+<li>Reich, D. et al. 2010. Genetic history of an archaic hominin group from Denisova Cave in Siberia. <em>Nature</em> 468:1053&ndash;1060. <a href="https://doi.org/10.1038/nature09710" rel="nofollow noopener" target="_blank">doi:10.1038/nature09710</a></li>
+<li>Chen, F. et al. 2019. A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau. <em>Nature</em> 569:409&ndash;412. <a href="https://doi.org/10.1038/s41586-019-1139-x" rel="nofollow noopener" target="_blank">doi:10.1038/s41586-019-1139-x</a></li>
+<li>Tsutaya, T. et al. 2025. A male Denisovan mandible from Pleistocene Taiwan. <em>Science</em> 388:176&ndash;180. <a href="https://doi.org/10.1126/science.ads3888" rel="nofollow noopener" target="_blank">doi:10.1126/science.ads3888</a></li>
+<li>Bae, C. J. &amp; Wu, X. 2024. Making sense of eastern Asian Late Quaternary hominin variability. <em>Nature Communications</em> 15:9479. <a href="https://doi.org/10.1038/s41467-024-53918-7" rel="nofollow noopener" target="_blank">doi:10.1038/s41467-024-53918-7</a></li>
+<li>Feng, X. et al. 2025. The phylogenetic position of the Yunxian cranium elucidates the origin of <em>Homo longi</em> and the Denisovans. <em>Science</em> 389:1320&ndash;1324. <a href="https://doi.org/10.1126/science.ado9202" rel="nofollow noopener" target="_blank">doi:10.1126/science.ado9202</a></li>
+<li>Yang, S. X., Martin&oacute;n-Torres, M. &amp; Petraglia, M. 2026. Palaeoanthropological evidence from China is changing the picture of hominin evolutionary history. <em>Nature Ecology &amp; Evolution</em> 10:634&ndash;640. <a href="https://doi.org/10.1038/s41559-026-02983-w" rel="nofollow noopener" target="_blank">doi:10.1038/s41559-026-02983-w</a></li>
+<li>Bower, B. 18 June 2025. &lsquo;Dragon Man&rsquo; skull may be the first from an enigmatic human cousin. <em>Science News</em>.</li>
+</ul>
+</main>
+<footer><div class="foot-inner"><span>© 2026 PALEODEX · DIG RESPONSIBLY</span><span style="display:flex;gap:16px;flex-wrap:wrap;"><a href="/privacy">Privacy</a> <a href="/terms">Terms</a> <a href="/cookies">Cookies</a> <a href="#" onclick="pdxManageCookies();return false;">Cookie settings</a></span></div></footer>
+</div>
+
+<!-- ==== Cookie consent (bilingual) ==== -->
+<div id="pdx-cookie" role="dialog" aria-live="polite" hidden style="position:fixed; left:16px; right:16px; bottom:16px; z-index:9999; max-width:560px; margin:0 auto; background:#0a1610; border:1px solid rgba(70,224,138,.35); border-radius:14px; box-shadow:0 20px 60px rgba(0,0,0,.55); padding:18px 20px; font-family:'Hanken Grotesk',system-ui,sans-serif; color:#d8e8de;">
+  <p data-cc="msg" style="margin:0 0 14px; font-size:14px; line-height:1.55; color:#9fb6aa;"></p>
+  <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+    <button data-cc="accept" onclick="pdxCookie('granted')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#06140c; background:#46e08a; border:none; padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <button data-cc="reject" onclick="pdxCookie('denied')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#d8e8de; background:transparent; border:1px solid rgba(70,224,138,.3); padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <a data-cc="link" href="/cookies" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.04em; color:#46e08a; margin-left:auto;"></a>
+  </div>
+</div>
+<script>
+(function(){
+  var PORTAL="50834246";
+  function lang(){ try{ return localStorage.getItem('pdx_lang') || ((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'); }catch(e){ return 'en'; } }
+  function loadHS(){ if(document.getElementById('hs-script-loader'))return; var s=document.createElement('script'); s.id='hs-script-loader'; s.async=true; s.defer=true; s.src='//js.hs-scripts.com/'+PORTAL+'.js'; document.head.appendChild(s); }
+  var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
+          es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
+  function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
+  window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a) {
+  a.addEventListener('click', function() {
+    gtag('event', 'store_click', {
+      store: 'google_play',
+      page_path: location.pathname,
+      page_language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>

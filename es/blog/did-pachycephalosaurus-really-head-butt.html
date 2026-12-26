@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>
+/* Google Analytics starts only after the visitor accepts analytics cookies, and never on localhost. */
+(function(){
+  var ID='G-YXSKCZMYS8', on=false, loaded=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){ if(on) dataLayer.push(arguments); };
+  window.pdxAnalytics=function(ok){
+    on=ok&&!/^(localhost|127\.)/.test(location.hostname);
+    window['ga-disable-'+ID]=!on;
+    if(on&&!loaded){
+      loaded=true; gtag('js',new Date()); gtag('config',ID);
+      var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+ID; document.head.appendChild(s);
+    }
+    if(!ok) document.cookie.split('; ').forEach(function(c){
+      var n=c.split('=')[0], d=location.hostname.split('.');
+      if(!/^(_ga|__hs|hubspotutk)/.test(n)) return;
+      document.cookie=n+'=;path=/;max-age=0';
+      for(;d.length;d.shift()) document.cookie=n+'=;path=/;max-age=0;domain='+d.join('.');
+    });
+    if(!ok&&loaded) location.reload(); /* changed to Reject: reload without the trackers */
+  };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  pdxAnalytics(c==='granted');
+})();
+</script>
+
+<script>try{localStorage.setItem('pdx_lang','es');}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/app-icons/apple-touch-icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿El Pachycephalosaurus de verdad se daba cabezazos? &mdash; PaleoDex</title>
+<meta name="description" content="El Pachycephalosaurus tenía una cúpula de hueso macizo y durante décadas se lo imaginó embistiendo a sus rivales. Esto muestran el interior de la cúpula, los modelos por computadora y un estudio de sus lesiones.">
+<meta name="keywords" content="Pachycephalosaurus, cabezazos, cúpula de paquicefalosaurio, combate de dinosaurios, lesiones óseas, Stegoceras, borrego cimarrón, paleontología">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07120c">
+<meta property="og:title" content="¿El Pachycephalosaurus de verdad se daba cabezazos? — PaleoDex">
+<meta property="og:description" content="El Pachycephalosaurus tenía una cúpula de hueso macizo y durante décadas se lo imaginó embistiendo a sus rivales. Esto muestran el interior de la cúpula, los modelos por computadora y un estudio de sus lesiones.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://paleodex.co/es/blog/did-pachycephalosaurus-really-head-butt">
+<meta property="og:image" content="https://paleodex.co/assets/blog/pachycephalosaurus-head-with-lesion-steiskal.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://paleodex.co/es/blog/did-pachycephalosaurus-really-head-butt">
+<link rel="alternate" hreflang="en" href="https://paleodex.co/blog/did-pachycephalosaurus-really-head-butt">
+<link rel="alternate" hreflang="es" href="https://paleodex.co/es/blog/did-pachycephalosaurus-really-head-butt">
+<link rel="alternate" hreflang="x-default" href="https://paleodex.co/blog/did-pachycephalosaurus-really-head-butt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--bg:#07120c;--surface:#0c1a12;--panel:#0a1610;--border:rgba(70,224,138,.16);--green:#46e08a;--greenglow:rgba(70,224,138,.4);--amber:#e8a33d;--text:#d8e8de;--muted:#9fb6aa;--muted2:#7d978a;--ongreen:#06140c}
+body{font-family:'Hanken Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;line-height:1.65}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.pdx-scanlines{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;background-image:repeating-linear-gradient(0deg,rgba(70,224,138,.035) 0 1px,transparent 1px 3px)}
+.pdx-haze{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 70% at 80% -10%,rgba(70,224,138,.09),transparent 60%)}
+.wrap{position:relative;z-index:1}
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(12px);background:rgba(7,18,12,.72);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:1040px;margin:0 auto;padding:15px clamp(20px,5vw,40px);display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo-icon{width:24px;height:24px;border-radius:7px;display:block;box-shadow:0 0 14px var(--greenglow)}
+.logo-text{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+.logo-text span{color:var(--green)}
+.nav-back{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2)}
+.nav-back:hover{color:var(--green);text-decoration:none}
+.langsw{display:flex;gap:7px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em}
+.langsw a{color:var(--muted2)}.langsw .on{color:var(--green);font-weight:700}
+.doc{max-width:1040px;margin:0 auto;padding:clamp(28px,5vw,56px) clamp(20px,5vw,40px) 90px}
+.crumb{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--muted2);margin-bottom:22px}
+.crumb a{color:var(--muted2)}.crumb a:hover{color:var(--green)}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.18em;color:var(--green)}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(34px,5.5vw,60px);line-height:1.0;letter-spacing:-.02em;margin:12px 0 6px}
+.sci{font-family:'Space Grotesk',sans-serif;font-style:italic;font-weight:500;font-size:clamp(17px,2vw,21px);color:var(--muted)}
+.lead{font-size:17px;color:var(--muted);margin:20px 0 0;max-width:66ch}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 0}
+.tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--text);border:1px solid var(--border);background:var(--surface);padding:7px 12px;border-radius:100px}
+.tag b{color:var(--green);font-weight:700}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);letter-spacing:-.01em;margin:48px 0 12px;padding-top:14px;border-top:1px solid var(--border)}
+p{margin:12px 0}.doc p,.doc li,.doc td,.doc th{font-size:15.5px}
+ul{margin:12px 0 12px 22px}li{margin:7px 0}
+strong{color:var(--text);font-weight:600}.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 24px}
+.panel h3{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--green);margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+.ftable td{padding:9px 0;border-bottom:1px solid rgba(70,224,138,.08);vertical-align:top}
+.ftable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%;white-space:nowrap}
+.ftable td:last-child{color:var(--text)}
+.ftable tr:last-child td{border-bottom:none}
+.ctable td{padding:8px 0;border-bottom:1px solid rgba(70,224,138,.08)}
+.ctable td:first-child{color:var(--muted2);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;width:42%}
+.ctable td:last-child{color:var(--green);font-weight:600}
+.ctable tr:last-child td{border-bottom:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--green);transform:translateY(-3px);text-decoration:none}
+.card .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:var(--green)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:23px;margin:9px 0 2px;color:var(--text)}
+.card .s{font-family:'Space Grotesk',sans-serif;font-style:italic;color:var(--muted);font-size:14px}
+.card p{color:var(--muted);font-size:14px;margin-top:10px}
+.cta{background:var(--panel);border:1px solid rgba(70,224,138,.22);border-radius:20px;padding:clamp(26px,4vw,44px);text-align:center;margin-top:48px}
+.cta a{display:inline-block;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.05em;color:var(--ongreen);background:var(--green);padding:14px 26px;border-radius:11px;margin-top:16px;box-shadow:0 0 24px rgba(70,224,138,.4)}
+.cta a:hover{text-decoration:none}
+.src{font-size:13px;color:var(--muted2);margin-top:8px}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:12px;padding:16px 20px;margin:22px 0;font-size:14.5px;color:var(--muted)}
+.note strong{color:var(--green)}
+footer{border-top:1px solid var(--border);background:var(--surface)}
+.foot-inner{max-width:1040px;margin:0 auto;padding:30px clamp(20px,5vw,40px);display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--muted2)}
+.foot-inner a{color:var(--muted2)}.foot-inner a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "¿El Pachycephalosaurus de verdad se daba cabezazos?",
+   "description": "El Pachycephalosaurus tenía una cúpula de hueso macizo y durante décadas se lo imaginó embistiendo a sus rivales. Esto muestran el interior de la cúpula, los modelos por computadora y un estudio de sus lesiones.",
+   "image": "https://paleodex.co/assets/blog/pachycephalosaurus-head-with-lesion-steiskal.jpg",
+   "datePublished": "2026-11-17",
+   "dateModified": "2026-11-17",
+   "inLanguage": "es",
+   "author": {
+    "@type": "Organization",
+    "name": "PaleoDex"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "PaleoDex",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://paleodex.co/assets/favicons/favicon-64.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://paleodex.co/es/blog/did-pachycephalosaurus-really-head-butt"
+   },
+   "articleSection": "Deep Dives"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://paleodex.co/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://paleodex.co/es/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "¿El Pachycephalosaurus de verdad se daba cabezazos?",
+     "item": "https://paleodex.co/es/blog/did-pachycephalosaurus-really-head-butt"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<div class="pdx-scanlines"></div><div class="pdx-haze"></div>
+<div class="wrap">
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="/"><img class="logo-icon" src="/assets/favicons/favicon-64.png" width="64" height="64" alt="PaleoDex"><span class="logo-text">Paleo<span>Dex</span></span></a>
+<a class="nav-back" href="/es/blog/">← BLOG</a>
+<div class="langsw"><span class="on">ES</span><span style="color:var(--muted2)">·</span><a href="/blog/did-pachycephalosaurus-really-head-butt">EN</a></div>
+</div></nav>
+<main class="doc">
+  <div class="crumb"><a href="/es/">Inicio</a> / <a href="/es/blog/">Blog</a> / Diario de campo</div>
+  <div class="eyebrow">// DIARIO DE CAMPO</div>
+  <h1>¿El Pachycephalosaurus de verdad se daba cabezazos?</h1>
+  <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--muted2);margin-top:12px">PALEODEX &middot; 17 de noviembre de 2026 &middot; 4 min de lectura</p>
+  <p class="lead" style="font-style:italic">El Pachycephalosaurus es el dinosaurio de la cúpula de hueso. La pregunta es qué hacía con ella.</p>
+
+  <figure style="margin:26px 0 4px"><img src="/assets/blog/pachycephalosaurus-amnh-1696-skull.jpg" width="2000" height="1502" alt="El cráneo de Pachycephalosaurus AMNH 1696 en exhibición, con una cúpula alta y lisa sobre la órbita." loading="eager" fetchpriority="high" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Cráneo de <em>Pachycephalosaurus</em> AMNH 1696. Fotografía de Skye McDavid, CC BY-SA 4.0.</figcaption></figure>
+<h2>Un cráneo hecho casco</h2>
+<p>El Pachycephalosaurus y sus parientes, los paquicefalosaurios, tenían el techo del cráneo engrosado en una cúpula de hueso bastante macizo. Al menos desde los años setenta esa cúpula se interpreta como un arma, usada en choques de frente como los de los borregos cimarrones. Es la imagen que casi todos tienen de este animal.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/pachycephalosaurus-life-restoration-wierum.jpg" width="2000" height="1200" alt="Una reconstrucción en gris de un Pachycephalosaurus de perfil, con la cabeza abombada y una cola larga y rígida." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Reconstrucción de <em>Pachycephalosaurus</em>. Ilustración de Fred Wierum, CC BY 4.0.</figcaption></figure>
+<h2>Los argumentos en contra</h2>
+<p>Las dudas vinieron del interior de la cúpula. En un estudio histológico, Mark Goodwin y Jack Horner cortaron cúpulas y vieron que la capa esponjosa que supuestamente absorbía los impactos era solo una zona de la cúpula. Esa zona se adelgazaba a medida que el animal crecía y casi desaparecía en un Pachycephalosaurus grande, bajo una gruesa capa de hueso compacto. Según ellos, la cúpula adulta no estaba hecha para choques de frente.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/stegoceras-dome-ct-section.jpg" width="867" height="911" alt="Un corte por tomografía de la cúpula de un Stegoceras, con una capa exterior roja densa sobre un núcleo azul esponjoso." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Dentro de una cúpula: un corte por tomografía de <em>Stegoceras</em>, un pariente cercano, coloreado según la densidad del hueso. Figura de Snively &amp; Theodor, CC BY (PLoS ONE).</figcaption></figure>
+<h2>Resistente, en teoría</h2>
+<p>Después, la pregunta fue más concreta: ¿podía una cúpula sobrevivir a un choque? Modelos de elementos finitos de cráneos de paquicefalosaurios, incluido un Pachycephalosaurus grande, mostraron que aguantaba impactos de frente considerables sin romperse, sobre todo a baja velocidad. Un estudio posterior basado en tomografías de Stegoceras llegó a algo parecido. Pero los autores aclararon que eso mide lo que el cráneo podía hacer, no lo que el animal hacía.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/stegoceras-dome-stress-model.jpg" width="1971" height="1248" alt="Un modelo por computadora de una cúpula bajo la carga de un golpe, casi todo en azul de baja tensión." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Modelo de elementos finitos de una cúpula de <em>Stegoceras</em> bajo un golpe; el azul indica baja tensión. Figura de Snively &amp; Theodor, CC BY (PLoS ONE).</figcaption></figure>
+<h2>En busca de cicatrices</h2>
+<p>Si las cúpulas se usaban para golpear, algunas deberían estar heridas. En 2013, Joseph Peterson, Collin Dischler y Nicholas Longrich revisaron 109 cúpulas de más de 14 especies, con y sin heridas. Veinticuatro, el 22% o una de cada cinco, tenían hoyos y hundimientos en el hueso compatibles con una infección tras una herida, concentrados cerca de la parte superior de la cúpula. Dos de las nueve cúpulas de Pachycephalosaurus estaban entre ellas.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/pachycephalosaur-domes-with-lesions.jpg" width="2000" height="1604" alt="Seis cúpulas fósiles de paquicefalosaurios, paneles A a F, con flechas blancas sobre hoyos en el hueso." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Cúpulas heridas de varias especies; las flechas marcan las lesiones. Figura de Peterson, Dischler &amp; Longrich, CC BY (PLoS ONE).</figcaption></figure>
+<p>Dos detalles hicieron el patrón más difícil de descartar. Los ejemplares de cabeza plana, interpretados como jóvenes o hembras, no tenían ninguna lesión. Y al revisar cráneos de animales que hoy chocan sus cabezas, los borregos cimarrones y los carneros de Dall mostraban lesiones parecidas en la misma parte de la cabeza.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/bighorn-sheep-skull-lesions.jpg" width="1631" height="2000" alt="Un cráneo blanco de borrego cimarrón visto desde arriba, con un recuadro ampliado de hoyos oscuros en la frente." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Lesiones en la frente de un cráneo de borrego cimarrón. Figura de Peterson, Dischler &amp; Longrich, CC BY (PLoS ONE).</figcaption></figure>
+<h2>Lo que sigue abierto</h2>
+<p>Cómo peleaban todavía se discute. Una cúpula redonda pudo chocar contra otra de frente, golpear el costado del rival o servir para empujar, y el patrón de lesiones cambia entre especies más y menos abombadas. Lo que el estudio sí estableció es una alta frecuencia de heridas justo en la parte del cráneo de la que trata la idea de los cabezazos, algo difícil de explicar si la cúpula no se usaba para pelear.</p>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/pachycephalosaurus-dome-lesion-side.jpg" width="2000" height="932" alt="El costado de una cúpula fósil de Pachycephalosaurus con una zona oscura y hundida de hueso dañado bajo una flecha." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Una lesión en el costado de una cúpula de <em>Pachycephalosaurus</em>. Figura de Peterson &amp; Vittore, CC BY (PLoS ONE).</figcaption></figure>
+<figure style="margin:26px 0 4px"><img src="/assets/blog/pachycephalosaurus-head-with-lesion-steiskal.jpg" width="1808" height="1228" alt="Una cabeza pintada de Pachycephalosaurus, de escamas naranjas y verdes, con una cúpula clara que lleva una herida roja." loading="lazy" style="width:100%;max-height:520px;object-fit:contain;background:#0a1610;border-radius:16px;border:1px solid var(--border)"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted2);margin-top:8px">Reconstrucción de <em>Pachycephalosaurus</em> con una herida en la cúpula, de Ryan Steiskal. Figura vía Ryan Steiskal / Peterson, Dischler &amp; Longrich, CC BY (PLoS ONE).</figcaption></figure>
+<h2>Fuentes</h2>
+<ul>
+<li>Peterson, J. E., Dischler, C. &amp; Longrich, N. R. 2013. Distributions of cranial pathologies provide evidence for head-butting in dome-headed dinosaurs (Pachycephalosauridae). <em>PLoS ONE</em> 8(7): e68620. <a href="https://doi.org/10.1371/journal.pone.0068620">doi.org/10.1371/journal.pone.0068620</a></li>
+<li>Snively, E. &amp; Cox, A. 2008. Structural mechanics of pachycephalosaur crania permitted head-butting behavior. <em>Palaeontologia Electronica</em> 11(1): 3A. <a href="https://palaeo-electronica.org/2008_1/140/index.html">palaeo-electronica.org</a></li>
+<li>Goodwin, M. B. &amp; Horner, J. R. 2004. Cranial histology of pachycephalosaurs (Ornithischia: Marginocephalia) reveals transitory structures inconsistent with head-butting behavior. <em>Paleobiology</em> 30: 253&ndash;267. (Cited here as described by Snively &amp; Cox 2008.)</li>
+<li>Snively, E. &amp; Theodor, J. M. 2011. Common functional correlates of head-strike behavior in the pachycephalosaur <em>Stegoceras validum</em> and combative artiodactyls. <em>PLoS ONE</em> 6(6): e21422. <a href="https://doi.org/10.1371/journal.pone.0021422">doi.org/10.1371/journal.pone.0021422</a></li>
+<li>Peterson, J. E. &amp; Vittore, C. P. 2012. Cranial pathologies in a specimen of <em>Pachycephalosaurus</em>. <em>PLoS ONE</em> 7(4): e36227. <a href="https://doi.org/10.1371/journal.pone.0036227">doi.org/10.1371/journal.pone.0036227</a></li>
+</ul>
+</main>
+<footer><div class="foot-inner"><span>© 2026 PALEODEX · EXCAVA RESPONSABLEMENTE</span><span style="display:flex;gap:16px;flex-wrap:wrap;"><a href="/privacy">Privacidad</a> <a href="/terms">Términos</a> <a href="/cookies">Cookies</a> <a href="#" onclick="pdxManageCookies();return false;">Preferencias de cookies</a></span></div></footer>
+</div>
+
+<!-- ==== Cookie consent (bilingual) ==== -->
+<div id="pdx-cookie" role="dialog" aria-live="polite" hidden style="position:fixed; left:16px; right:16px; bottom:16px; z-index:9999; max-width:560px; margin:0 auto; background:#0a1610; border:1px solid rgba(70,224,138,.35); border-radius:14px; box-shadow:0 20px 60px rgba(0,0,0,.55); padding:18px 20px; font-family:'Hanken Grotesk',system-ui,sans-serif; color:#d8e8de;">
+  <p data-cc="msg" style="margin:0 0 14px; font-size:14px; line-height:1.55; color:#9fb6aa;"></p>
+  <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+    <button data-cc="accept" onclick="pdxCookie('granted')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#06140c; background:#46e08a; border:none; padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <button data-cc="reject" onclick="pdxCookie('denied')" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:12px; letter-spacing:.04em; color:#d8e8de; background:transparent; border:1px solid rgba(70,224,138,.3); padding:11px 18px; border-radius:9px; cursor:pointer;"></button>
+    <a data-cc="link" href="/cookies" style="font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.04em; color:#46e08a; margin-left:auto;"></a>
+  </div>
+</div>
+<script>
+(function(){
+  var PORTAL="50834246";
+  function lang(){ try{ return localStorage.getItem('pdx_lang') || ((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en'); }catch(e){ return 'en'; } }
+  function loadHS(){ if(document.getElementById('hs-script-loader'))return; var s=document.createElement('script'); s.id='hs-script-loader'; s.async=true; s.defer=true; s.src='//js.hs-scripts.com/'+PORTAL+'.js'; document.head.appendChild(s); }
+  var T={ en:{ msg:'We use cookies to run this site and, with your consent, to measure interest and improve PaleoDex. You can change your choice anytime.', accept:'ACCEPT', reject:'REJECT', link:'Cookie policy →' },
+          es:{ msg:'Usamos cookies para operar este sitio y, con tu consentimiento, medir el interés y mejorar PaleoDex. Puedes cambiar tu elección cuando quieras.', accept:'ACEPTAR', reject:'RECHAZAR', link:'Política de cookies →' } };
+  function render(){ var t=T[lang()]||T.en; var el=document.getElementById('pdx-cookie'); if(!el)return; el.querySelector('[data-cc=msg]').textContent=t.msg; el.querySelector('[data-cc=accept]').textContent=t.accept; el.querySelector('[data-cc=reject]').textContent=t.reject; el.querySelector('[data-cc=link]').textContent=t.link; }
+  window.pdxCookie=function(choice){ try{ localStorage.setItem('pdx_cookie_consent',choice); }catch(e){} var el=document.getElementById('pdx-cookie'); if(el) el.hidden=true; pdxAnalytics(choice==='granted'); if(choice==='granted') loadHS(); };
+  window.pdxManageCookies=function(){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; };
+  var c=null; try{ c=localStorage.getItem('pdx_cookie_consent'); }catch(e){}
+  if(c==='granted'){ loadHS(); } else if(c!=='denied'){ render(); var el=document.getElementById('pdx-cookie'); if(el) el.hidden=false; }
+})();
+</script>
+
+<script>
+document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a) {
+  a.addEventListener('click', function() {
+    gtag('event', 'store_click', {
+      store: 'google_play',
+      page_path: location.pathname,
+      page_language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>
