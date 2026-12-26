@@ -126,6 +126,18 @@ h1:focus,h2:focus{outline:none}
 .time-ends{position:relative;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:5px}
 .time-ends b{position:absolute;color:var(--green);font-weight:600;transform:translateX(-50%)}
 .time-ends .gone{visibility:hidden}
+/* The genus is a subject of its own: a rule and a heading keep it apart from the facts about the piece. */
+.genus{margin-top:56px;padding-top:38px;border-top:1px solid var(--border)}
+.genus h2{margin:0 0 10px}
+.genus p{margin:0;max-width:70ch;line-height:1.65}
+.genus-note{color:var(--amber)}
+.genus .genus-source{margin-top:4px;font-size:14.5px;color:var(--muted)}
+.genus-source a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(70,224,138,.45)}
+.genus .genus-lead{margin-top:22px;font-size:17px}
+.genus-parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:30px 48px;margin-top:32px}
+.genus-parts h3{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;line-height:1.35;margin:0 0 6px;scroll-margin-top:84px}
+.genus-parts p{font-size:16px}
+.genus .linkish{min-height:44px;font-size:15px}
 .also{margin-top:60px}
 .also h2{margin:0 0 18px}
 .posts{list-style:none;margin:0}
@@ -158,6 +170,7 @@ h1:focus,h2:focus{outline:none}
   .mgrid,.also .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
   .mcard-name{font-size:16.5px}
   .also{margin-top:46px}
+  .genus{margin-top:40px;padding-top:28px}
 }
 @media(max-width:350px){.logo-text{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img{transform:none}}

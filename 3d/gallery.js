@@ -28,6 +28,7 @@ const W = {
     size: 'Size of this piece', specimen: 'Specimen', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
     source: 'Source', museumRecord: 'Museum record', viewSource: 'View source', newTab: 'opens in a new tab',
     older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex',
+    about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: 'A sentence left out is marked […].', inEnglish: null, unfold: 'Read more', fold: 'Show less',
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
     kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', other: '3D model' },
@@ -51,6 +52,7 @@ const W = {
     size: 'Tamaño de esta pieza', specimen: 'Ejemplar', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
     source: 'Fuente', museumRecord: 'Registro del museo', viewSource: 'Ver fuente', newTab: 'se abre en otra pestaña',
     older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex',
+    about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: 'Donde falta una frase aparece […].', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
     kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', other: 'Modelo 3D' },
@@ -309,7 +311,7 @@ function modelPage(m) {
   const share = el('button', { type: 'button', class: 'btn btn-quiet', onclick: async () => {
     try { await navigator.clipboard.writeText(location.origin + modelUrl(m)); share.textContent = W.shared; say(W.shared); setTimeout(() => { share.textContent = W.share; }, 2500); } catch { prompt(W.share, location.origin + modelUrl(m)); }
   } }, W.share);
-  const stage = el('div', { class: 'stage' });
+  const stage = el('div', { class: 'stage' }), about = el('section', { class: 'genus', hidden: true });
   modelBox.replaceChildren(
     el('p', { class: 'crumb' }, el('a', { href: LANG === 'es' ? '/es/' : '/' }, 'PaleoDex'), ' → ', el('a', { href: indexUrl, 'data-back': '' }, W.allModels), ` → ${m.genus}`),
     el('div', { class: 'one' },
@@ -326,9 +328,43 @@ function modelPage(m) {
           m.creditRequired && row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
           row(W.source, m.source && out(m.source, /^https:\/\/n2t\.net\//.test(m.source) ? W.museumRecord : W.viewSource))),
         share)),
+    about,
     posts.length ? el('section', { class: 'also' }, el('h2', {}, W.read), el('ul', { class: 'posts' }, posts.map(p => el('li', {}, el('a', { href: BLOG + p[0] }, p[LANG === 'es' ? 2 : 1]))))) : '',
     alike.length ? el('section', { class: 'also' }, el('h2', {}, family.length ? W.more(m.genus) : W.alike), el('div', { class: 'mgrid' }, alike.map(card))) : '');
   viewer = openViewer(stage, m, name);
+  aboutGenus(about, m.genus);
+}
+
+// ── About the genus: the app's quotations from Wikipedia, word for word ──────────────────────────
+// One small file per language, asked for when the first model is opened. The model never waits for it: no text, no block.
+let texts = null;
+async function aboutGenus(box, genus) {
+  try {
+    texts ??= fetch(`/3d/genus-${LANG}.json`, { cache: 'no-cache', signal: AbortSignal.timeout(20000) }).then(r => (r.ok ? r.json() : Promise.reject(r.status)));
+    const file = await texts, t = file.schema === 1 && Object.hasOwn(file.genera, genus) ? file.genera[genus] : null;
+    if (!t || !box.isConnected) return;
+    const lang = t.lang === LANG ? null : t.lang;   // English text on the Spanish page says so, to readers and to screen readers
+    const [before, between, after] = W.excerpt, cut = JSON.stringify(t).includes('[…]');
+    const version = t.version && W.version(new Date(t.version).toLocaleDateString(LANG, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }));
+    const parts = t.sections.map(s => {
+      if (!s.more) return el('div', {}, el('h3', { lang }, s.heading), el('p', { lang }, s.short));
+      const rest = el('span', { hidden: true }, ` ${s.more}`), head = el('h3', { lang }, s.heading);
+      const button = el('button', { type: 'button', class: 'linkish', 'aria-expanded': 'false', 'aria-label': `${W.unfold}: ${s.heading}`, onclick: () => {
+        const open = rest.hidden, word = open ? W.fold : W.unfold;
+        rest.hidden = !open;
+        button.textContent = word; button.setAttribute('aria-label', `${word}: ${s.heading}`); button.setAttribute('aria-expanded', String(open));
+        if (!open && head.getBoundingClientRect().top < 80) head.scrollIntoView({ block: 'start', behavior: 'instant' });   // a long text just closed above the reader
+      } }, W.unfold);
+      return el('div', {}, head, el('p', { lang }, s.short, rest), button);
+    });
+    box.replaceChildren(
+      el('h2', {}, W.about(genus)),
+      el('p', { class: 'genus-note' }, [W.aboutNote, t.under && W.under(genus, t.under), lang && W.inEnglish].filter(Boolean).join(' ')),
+      el('p', { class: 'genus-source' }, before, out(t.url, LANG === 'es' ? `«${t.title}»` : `“${t.title}”`), version, between, out(file.licence + (LANG === 'es' ? 'deed.es' : ''), 'CC BY-SA 4.0'), after, !version && ` ${W.changed}`, cut && ` ${W.cut}`),
+      t.lead ? el('p', { class: 'genus-lead', lang }, t.lead) : '',
+      parts.length ? el('div', { class: 'genus-parts' }, parts) : '');
+    box.hidden = false;
+  } catch { texts = null; }   // the next model asks again
 }
 
 function timeline(p) {
