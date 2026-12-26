@@ -75,13 +75,16 @@ h1:focus,h2:focus{outline:none}
 .btn-quiet:hover{background:rgba(70,224,138,.1)}
 .linkish{font:inherit;color:var(--green);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
-/* One model: the viewer leads, the facts sit beside it (below it on a phone). */
-.one{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"view head" "view facts";grid-template-rows:auto 1fr;gap:0 44px}
-.one-head{grid-area:head}.one-view{grid-area:view;min-width:0}.one-facts{grid-area:facts}
+/* One model: the viewer leads, the facts sit beside it (below it on a phone).
+   The viewer is at least --base high and grows with the facts, up to what the first screen holds under the 137 px above it (--most).
+   Facts that need more than that: the script moves the credit, or credit, licence and source, to .one-below. */
+.one{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"view head" "view facts" "below below";grid-template-rows:auto 1fr auto;gap:0 44px;--base:max(380px,min(72vh,640px));--most:max(var(--base),calc(100vh - 147px))}
+.one-head{grid-area:head}.one-facts{grid-area:facts}.one-below{grid-area:below}
+.one-view{grid-area:view;min-width:0;display:flex;flex-direction:column}
 .one-head h1{font-size:clamp(32px,3.6vw,46px);overflow-wrap:anywhere}
 .one-piece{font-size:18px;margin:8px 0 0}
 .one-kind{color:var(--amber);margin:4px 0 0;line-height:1.45}
-.stage{position:relative;height:min(72vh,680px);min-height:380px;border-radius:14px;overflow:hidden;background:var(--scene)}
+.stage{position:relative;flex:1 1 var(--base);min-height:var(--base);max-height:var(--most);border-radius:14px;overflow:hidden;background:var(--scene)}
 .scene{position:absolute;inset:0}
 .stage::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--border);pointer-events:none}
 .stage model-viewer{width:100%;height:100%;background:transparent;--poster-color:transparent;--progress-bar-color:transparent;cursor:grab}
@@ -105,19 +108,28 @@ h1:focus,h2:focus{outline:none}
 .tool{pointer-events:auto;width:44px;height:44px;display:grid;place-items:center;color:var(--text);background:rgba(11,17,24,.78);border:1px solid rgba(216,232,222,.2);border-radius:10px;cursor:pointer}
 .tool:hover{color:var(--green);border-color:var(--green)}
 .tool svg,.step svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.stage.is-full{position:fixed;inset:0;height:auto;z-index:60;border-radius:0}
+.stage.is-full{position:fixed;inset:0;height:auto;max-height:none;z-index:60;border-radius:0}
 .g3d-full,.g3d-full body{overflow:hidden}
 .g3d-full .nav{visibility:hidden}
-.steps{display:flex;justify-content:space-between;gap:16px;margin-top:10px}
+.under{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;margin-top:10px}
+.steps{display:contents}
+.share{grid-area:1/2}
 .step{display:flex;align-items:center;gap:10px;min-height:48px;color:var(--text);font-weight:600;line-height:1.25;min-width:0;overflow-wrap:anywhere}
 .step small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
-.step-next{text-align:right}
+.step-prev{justify-self:start}
+.step-next{justify-self:end;text-align:right;grid-column:3}
 .step:hover{color:var(--green);text-decoration:none}
 
-.one-facts dl{margin:22px 0 24px;border-top:1px solid var(--border)}
-.one-facts dt{font-size:13.5px;color:var(--muted);padding-top:12px;line-height:1.4}
-.one-facts dd{padding:1px 0 12px;border-bottom:1px solid var(--border);line-height:1.5;font-size:15.5px;overflow-wrap:break-word}
-.one-facts dd a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(70,224,138,.45)}
+.facts div{padding:12px 0;border-bottom:1px solid var(--border)}
+.facts dt{font-size:13.5px;color:var(--muted);line-height:1.4}
+.facts dd{margin-top:1px;line-height:1.5;font-size:15.5px;overflow-wrap:break-word}
+.one-facts{display:flex;flex-direction:column;margin-top:22px;border-top:1px solid var(--border)}
+/* The rows share what is left of the height, so both sides end on the same line. */
+.one-facts div{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center}
+.one-below{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 44px;margin-top:20px;border-top:1px solid var(--border)}
+.one-below:empty{display:none}
+.one-below div,.one:has(.one-below>div) .one-facts div:last-child{border:0}
+.facts dd a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(70,224,138,.45)}
 .time{display:block;margin-top:9px}
 .time-bar{display:flex;gap:3px}
 .time-bar i{flex:1;height:8px;background:#1d3a2a;border-radius:2px}
@@ -140,16 +152,56 @@ h1:focus,h2:focus{outline:none}
 .genus .linkish{min-height:44px;font-size:15px}
 .also{margin-top:60px}
 .also h2{margin:0 0 18px}
-.posts{list-style:none;margin:0}
-.posts li{margin:0 0 8px;font-size:17px}
+/* A post on this site: its picture, title and first words. One post lies on its side and fills the row, two stand next to each other. */
+.reads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.reads-one{grid-template-columns:minmax(0,1fr)}
+.read{position:relative;display:flex;flex-direction:column;border-radius:14px;background:var(--surface)}
+.read::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--border);pointer-events:none;transition:box-shadow .16s}
+.read:hover::after{box-shadow:inset 0 0 0 2px var(--green)}
+.read-pic{aspect-ratio:3/2;overflow:hidden;border-radius:14px 14px 0 0;background:var(--panel)}
+.read-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.read:hover .read-pic img{transform:scale(1.03)}
+.read-text{flex:1;display:flex;flex-direction:column;padding:24px 28px 20px}
+.read h3{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:24px;line-height:1.22;letter-spacing:-.01em;margin:0 0 10px;text-wrap:balance}
+.read h3 a{color:var(--text)}
+.read h3 a::before{content:"";position:absolute;inset:0;border-radius:14px}
+.read h3 a:focus-visible{outline:none}
+.read h3 a:focus-visible::before{outline:2px solid var(--green);outline-offset:3px}
+.read h3 a:hover{text-decoration:none}
+.read:hover h3 a{color:var(--green)}
+.read p{margin:0;line-height:1.6;color:var(--text);max-width:62ch}
+.read-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 20px;margin-top:auto;padding-top:18px}
+.read .read-go{display:flex;align-items:center;gap:4px;font-weight:600;color:var(--green)}
+.read-go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.read:hover .read-go svg{transform:translateX(4px)}
+.read .read-credit{font-size:13px;color:var(--muted)}
+.read-credit a{position:relative;color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(159,182,170,.45)}
+.read-credit a:hover{color:var(--green)}
+/* On its side only where the words are no taller than the picture: a taller card would crop the animal's head off. */
+@media(min-width:901px){
+  .reads-one .read{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}
+  .reads-one .read-pic{aspect-ratio:auto;border-radius:14px 0 0 14px}
+  .reads-one .read-pic img{aspect-ratio:3/2}
+  .reads-one .read-text{padding:20px 26px 18px;justify-content:center}
+  .reads-one h3{font-size:22px}
+  .reads-one .read-foot{margin-top:0;padding-top:16px}
+}
+@media(min-width:1100px){
+  .reads-one .read{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}
+  .reads-one .read-text{padding:32px 38px 26px}
+  .reads-one h3{font-size:clamp(26px,2.4vw,32px);margin-bottom:14px}
+  .reads-one p{font-size:17px}
+  .reads-one .read-foot{padding-top:24px}
+}
 .also .mgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .cta-band{margin-top:80px}
 
+@media(min-width:901px) and (max-height:800px){.one-facts{margin-top:16px}.facts div{padding:11px 0}}
 @media(max-width:900px){
   .one{display:flex;flex-direction:column}
-  .one-head{order:0;margin-bottom:16px}.one-view{order:1}.one-facts{order:2}
-  .stage{height:min(62vh,560px);min-height:320px}
-  .one-facts dl{margin-top:16px}
+  .one-view,.under{display:contents}
+  .one-head{order:0;margin-bottom:16px}.stage{order:1}.steps{order:2;display:flex;justify-content:space-between;gap:16px;margin-top:10px}.one-facts{order:3;margin-top:16px}.share{order:4;align-self:start;margin-top:24px}
+  .stage{flex:none;height:min(62vh,560px);min-height:320px;max-height:none}
 }
 @media(max-width:760px){
   .nav-link{display:none}   /* the same links are in the footer */
@@ -171,6 +223,9 @@ h1:focus,h2:focus{outline:none}
   .mcard-name{font-size:16.5px}
   .also{margin-top:46px}
   .genus{margin-top:40px;padding-top:28px}
+  .reads{grid-template-columns:minmax(0,1fr);gap:18px}
+  .read-text{padding:18px 18px 16px}
+  .read h3{font-size:21px}
 }
 @media(max-width:350px){.logo-text{display:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img,.read:hover .read-pic img,.read:hover .read-go svg{transform:none}}

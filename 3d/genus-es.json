@@ -225,7 +225,13 @@
 "title": "Bursa (gastropod)",
 "url": "https://en.wikipedia.org/wiki/Bursa_(gastropod)",
 "lead": "Bursa is a genus of large sea snails, marine gastropod molluscs in the family Bursidae, the frog snails or frog shells.",
-"sections": []
+"sections": [
+{
+"heading": "Description",
+"short": "The ovate or oblong shell is compressed, and shows two rows of continuous varices, one on each side. The aperture is oval.",
+"more": "The columella is arcuated, and ridged or crenulated. The siphonal canal is short and recurved. The outer lip is crenated. The species of Bursa are mostly tropical, the majority being from the Eastern seas. They are found, when variegated and with nodose armature, in rocky places and on coral reefs. The winged species, with a smoother surface, are from deep water. They move about with considerable animation, and crawl rapidly."
+}
+]
 },
 "Calamites": {
 "lang": "es",
@@ -414,6 +420,13 @@
 "more": "Sin embargo, su constitución ósea y la distribución de sus dientes muestran que era un cánido. A pesar de que con toda seguridad se alimentaba de carne, cabe la posibilidad de que fuera omnívoro (a diferencia de Borophaginae que eran carnívoros estrictos)."
 }
 ]
+},
+"Hoplites": {
+"lang": "en",
+"title": "Hoplites (ammonite)",
+"url": "https://en.wikipedia.org/wiki/Hoplites_(ammonite)",
+"lead": "Hoplites is a genus of ammonite that lived from the Early Albian to the beginning of the Middle Albian. Its fossils have been found in Europe, Transcaspia and Mexico. Shell has compressed, rectangular till depressed and trapezoidal whorl section. There are strong umbilical bullae from which, prominent ribs are branching and these are interrupted on venter. Ends of ribs on the venter are prominent and can be both alternate or opposite.",
+"sections": []
 },
 "Hoploparia": {
 "lang": "en",

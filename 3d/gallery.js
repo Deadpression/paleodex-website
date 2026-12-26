@@ -27,7 +27,7 @@ const W = {
     share: 'Copy link', shared: 'Link copied', prev: 'Previous', next: 'Next',
     size: 'Size of this piece', specimen: 'Specimen', titled: 'Museum title', ageRow: 'Age on record', place: 'Place on record', credit: 'Credit', licence: 'Licence', changes: 'Changes made',
     source: 'Source', museumRecord: 'Museum record', viewSource: 'View source', newTab: 'opens in a new tab',
-    older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex',
+    older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, alike: 'More like this', read: 'Read more on PaleoDex', open: 'Read the article', photo: 'Photo: ', cropped: ', cropped',
     about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: '[…] marks a passage left out.', inEnglish: null, unfold: 'Read more', fold: 'Show less',
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
@@ -51,7 +51,7 @@ const W = {
     share: 'Copiar enlace', shared: 'Enlace copiado', prev: 'Anterior', next: 'Siguiente',
     size: 'Tamaño de esta pieza', specimen: 'Ejemplar', titled: 'Título en el museo', ageRow: 'Edad registrada', place: 'Lugar registrado', credit: 'Crédito', licence: 'Licencia', changes: 'Cambios realizados',
     source: 'Fuente', museumRecord: 'Registro del museo', viewSource: 'Ver fuente', newTab: 'se abre en otra pestaña',
-    older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex',
+    older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, alike: 'Más piezas como esta', read: 'Sigue leyendo en PaleoDex', open: 'Leer el artículo', photo: 'Foto: ', cropped: ', recortada',
     about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: '[…] indica un pasaje omitido.', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
@@ -63,17 +63,58 @@ const W = {
   },
 }[LANG];
 
-// Posts on this site about a genus in the gallery: address and the post's own title in each language.
+// Posts on this site about a genus in the gallery. Title and text are the post's own title and meta description, word for word.
+// The pictures are 3d/read/<name>-640.webp and -1200.webp, cut to 3:2 from the first picture of the post. photo: author, licence and
+// file on Wikimedia Commons, where the licence asks for a credit. The other three are free of that: public domain, or CC0 (tric).
 const POSTS = {
-  arch: ['archaeopteryx-fossil-that-arrived-on-cue', 'Archaeopteryx: The Fossil That Arrived Right on Cue for Darwin', 'Archaeopteryx: el fósil que llegó justo a tiempo para Darwin'],
-  steg: ['stegosaurus-had-no-second-brain', 'Did Stegosaurus Have a Second Brain?', '¿Tenía el estegosaurio un segundo cerebro?'],
-  tric: ['triceratops-fought-triceratops', 'Triceratops Horns Weren’t Just For T. rex', 'Los Cuernos Del Triceratops No Eran Solo Para El T. rex'],
-  wars: ['the-bone-wars', 'The Bone Wars', 'Las Guerras de los Huesos'],
-  lyuba: ['what-killed-lyuba-the-baby-mammoth', 'What Killed Lyuba, the Baby Mammoth?', '¿Qué mató a Lyuba, la cría de mamut?'],
-  last: ['when-did-the-last-mammoth-die', 'When Did the Last Mammoth Actually Die?', '¿Cuándo murió realmente el último mamut?'],
-  wolf: ['what-colossal-actually-brought-back', 'They Brought Back the Dire Wolf. Did They?', 'Revivieron Al Lobo Terrible. ¿O No?'],
+  arch: { at: 'archaeopteryx-fossil-that-arrived-on-cue',
+    en: ['Archaeopteryx: The Fossil That Arrived Right on Cue for Darwin',
+    'A feathered animal with teeth and a bony tail, found two years after On the Origin of Species. The critic who called it a bird, and 2025 proof it could fly.'],
+    es: ['Archaeopteryx: el fósil que llegó justo a tiempo para Darwin',
+    'Un animal con plumas, dientes y cola ósea, hallado tras El origen de las especies. El esqueleto de 700 libras, y la prueba de 2025 de que podía volar.'],
+    photo: ['Richard Mortel', 'by/2.0', 'Archaeopteryx,_Berlin_Natural_History_Museum_(40183890151).jpg'] },
+  steg: { at: 'stegosaurus-had-no-second-brain',
+    en: ['Did Stegosaurus Have a Second Brain?',
+    'Stegosaurus really has a huge chamber in its hips. What O. C. Marsh wrote about it in 1881, how it became a second brain, and what living birds suggest filled it.'],
+    es: ['¿Tenía el estegosaurio un segundo cerebro?',
+    'El estegosaurio tiene de verdad una enorme cámara en la cadera. Lo que O. C. Marsh escribió sobre ella en 1881, cómo se convirtió en un segundo cerebro y qué sugieren las aves sobre lo que la llenaba.'] },
+  spike: { at: 'did-a-stegosaurus-really-spike-an-allosaurus',
+    en: ['Did a Stegosaurus Really Spike an Allosaurus?',
+    'One Allosaurus tail bone from Utah has a hole that matches a Stegosaurus spike very well, rimmed with bone that rebuilt in life. Direct evidence like it is rare.'],
+    es: ['¿Un estegosaurio apuñaló de verdad a un alosaurio?',
+    'Una vértebra de la cola de un alosaurio de Utah tiene un agujero que coincide muy bien con una púa de estegosaurio, con hueso que se regeneró en vida. Las pruebas así escasean.'],
+    photo: ['mrwynd', 'by/2.0', 'Allosaurus_attacks_Stegosaurus.jpg'] },
+  tric: { at: 'triceratops-fought-triceratops',
+    en: ['Triceratops Horns Weren’t Just For T. rex',
+    'A 2009 statistical study of hundreds of Triceratops and Centrosaurus skulls found one bone scarred roughly ten times as often in Triceratops — and the reasoning that rules out predators as the cause.'],
+    es: ['Los Cuernos Del Triceratops No Eran Solo Para El T. rex',
+    'Un estudio estadístico de 2009 sobre cientos de cráneos de Triceratops y Centrosaurus encontró un hueso dañado casi diez veces más seguido en Triceratops — y el razonamiento que descarta a los depredadores como causa.'] },
+  wars: { at: 'the-bone-wars',
+    en: ['The Bone Wars',
+    'Two 19th-century scientists hated each other so much they spent 20 years sabotaging digs — bribery, spies, dynamite — and named most dinosaurs you know.'],
+    es: ['Las Guerras de los Huesos',
+    'Dos científicos del siglo XIX se odiaban tanto que pasaron 20 años saboteando excavaciones, y nombraron casi todos los dinosaurios que conoces.'] },
+  lyuba: { at: 'what-killed-lyuba-the-baby-mammoth',
+    en: ['What Killed Lyuba, the Baby Mammoth?',
+    'A month-old mammoth calf found in Siberia in 2007 was healthy when she died, and her airway was packed with lake-bottom mud. Why her body lasted 40,000 years is a proposal, not a finding.'],
+    es: ['¿Qué mató a Lyuba, la cría de mamut?',
+    'Una cría de mamut de un mes hallada en Siberia en 2007 estaba sana cuando murió, y tenía la vía aérea llena de barro de fondo de lago. Por qué su cuerpo duró 40.000 años es una propuesta, no un hallazgo.'],
+    photo: ['Ruth Hartnup', 'by/2.0', 'Lyuba_the_mummified_baby_mammoth.jpg'] },
+  last: { at: 'when-did-the-last-mammoth-die',
+    en: ['When Did the Last Mammoth Actually Die?',
+    'Woolly mammoths were still alive in 2000 BC on a single Arctic island. In 2024, 21 genomes tested the obvious explanation for why they finally vanished — and ruled it out.'],
+    es: ['¿Cuándo murió realmente el último mamut?',
+    'Todavía había mamuts vivos en el año 2000 a.C., en una sola isla del Ártico. En 2024, 21 genomas pusieron a prueba la explicación obvia de por qué desaparecieron — y la descartaron.'],
+    photo: ['Flying Puffin', 'by-sa/2.0', 'Woolly_mammoth.jpg'] },
+  wolf: { at: 'what-colossal-actually-brought-back',
+    en: ['They Brought Back the Dire Wolf. Did They?',
+    'Colossal edited 14 genes in grey wolf cells, 20 changes in total, and called the result a dire wolf. No dire wolf DNA went in, and the animal is not even in the genus Canis.'],
+    es: ['Revivieron Al Lobo Terrible. ¿O No?',
+    'Colossal editó 14 genes en células de lobo gris, 20 cambios en total, y llamó lobo terrible al resultado. No entró ADN de lobo terrible, y el animal ni siquiera pertenece al género Canis.'],
+    photo: ['Mariomassone & Momotarou2012', 'by-sa/3.0', 'Canis_lupus_%26_Aenocyon_dirus.jpg'] },
 };
-const READ = { Archaeopteryx: ['arch'], Stegosaurus: ['steg', 'wars'], Triceratops: ['tric', 'wars'], Allosaurus: ['wars'], Mammuthus: ['lyuba', 'last'], Canis: ['wolf'] };
+// The closest post first, two at most.
+const READ = { Archaeopteryx: ['arch'], Stegosaurus: ['steg', 'spike'], Triceratops: ['tric', 'wars'], Allosaurus: ['spike'], Mammuthus: ['lyuba', 'last'], Canis: ['wolf'] };
 
 // A genus that is less certain than the rest, by specimen. It says so only while the catalog gives the piece this genus.
 const DOUBT = {
@@ -311,40 +352,72 @@ function findModel(id) {
 }
 
 function modelPage(m) {
-  const row = (label, ...value) => value[0] && [el('dt', {}, label), el('dd', {}, ...value)];
+  const row = (label, ...value) => value[0] && el('div', {}, el('dt', {}, label), el('dd', {}, ...value));
   const name = m.piece + (m.detail ? ` · ${m.detail}` : '');
   const order = shown.includes(m) ? shown : [...models].sort(SORTS[filters.sort]);
   const at = order.indexOf(m);
   const step = (o, dir) => o ? el('a', { class: `step step-${dir}`, href: modelUrl(o), rel: dir }, dir === 'prev' && icon('prev'), el('span', {}, el('small', {}, W[dir]), o.genus), dir === 'next' && icon('next')) : el('span');
   const family = models.filter(o => o.genus === m.genus && o !== m).sort(byPiece);
   const alike = family.length ? family : models.filter(o => o.code === m.code && o !== m).sort(byPiece).slice(0, 6);
-  const posts = (READ[m.genus] ?? []).map(k => POSTS[k]);
-  const share = el('button', { type: 'button', class: 'btn btn-quiet', onclick: async () => {
+  const posts = READ[m.genus] ?? [];
+  const share = el('button', { type: 'button', class: 'btn btn-quiet share', onclick: async () => {
     try { await navigator.clipboard.writeText(location.origin + modelUrl(m)); share.textContent = W.shared; say(W.shared); setTimeout(() => { share.textContent = W.share; }, 2500); } catch { prompt(W.share, location.origin + modelUrl(m)); }
   } }, W.share);
+  place = row(W.place, m.place);
+  origin = [
+    row(W.credit, m.credit),
+    row(W.licence, m.licence && (m.licenceUrl ? out(m.licenceUrl, m.licence) : m.licence)),
+    m.creditRequired && row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
+    row(W.source, m.source && out(m.source, /^https:\/\/n2t\.net\//.test(m.source) ? W.museumRecord : W.viewSource)),
+  ].filter(Boolean);
   const stage = el('div', { class: 'stage' }), about = el('section', { class: 'genus', hidden: true });
   modelBox.replaceChildren(
     el('p', { class: 'crumb' }, el('a', { href: LANG === 'es' ? '/es/' : '/' }, 'PaleoDex'), ' → ', el('a', { href: indexUrl, 'data-back': '' }, W.allModels), ` → ${m.genus}`),
     el('div', { class: 'one' },
       el('header', { class: 'one-head' }, el('h1', { tabindex: '-1' }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, W.kind[m.kind]), m.doubt && el('p', { class: 'one-kind' }, m.doubt)),
-      el('div', { class: 'one-view' }, stage, el('nav', { class: 'steps' }, step(order[at - 1], 'prev'), step(order[at + 1], 'next'))),
-      el('div', { class: 'one-facts' },
-        el('dl', {},
-          row(W.size, m.metres && metres(m.metres)),
-          row(W.specimen, m.specimen),
-          row(W.titled, m.titled),
-          row(W.ageRow, m.age?.long, m.age?.period && timeline(m.age.period)),
-          row(W.place, m.place),
-          row(W.credit, m.credit),
-          row(W.licence, m.licence && (m.licenceUrl ? out(m.licenceUrl, m.licence) : m.licence)),
-          m.creditRequired && row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
-          row(W.source, m.source && out(m.source, /^https:\/\/n2t\.net\//.test(m.source) ? W.museumRecord : W.viewSource))),
-        share)),
+      el('div', { class: 'one-view' }, stage, el('div', { class: 'under' }, el('nav', { class: 'steps' }, step(order[at - 1], 'prev'), step(order[at + 1], 'next')), share)),
+      el('dl', { class: 'facts one-facts' },
+        row(W.size, m.metres && metres(m.metres)),
+        row(W.specimen, m.specimen),
+        row(W.titled, m.titled),
+        row(W.ageRow, m.age?.long, m.age?.period && timeline(m.age.period)),
+        place),
+      el('dl', { class: 'facts one-below' })),
     about,
-    posts.length ? el('section', { class: 'also' }, el('h2', {}, W.read), el('ul', { class: 'posts' }, posts.map(p => el('li', {}, el('a', { href: BLOG + p[0] }, p[LANG === 'es' ? 2 : 1]))))) : '',
+    posts.length ? el('section', { class: 'also' }, el('h2', {}, W.read), el('div', { class: posts.length > 1 ? 'reads' : 'reads reads-one' }, posts.map(teaser))) : '',
     alike.length ? el('section', { class: 'also' }, el('h2', {}, family.length ? W.more(m.genus) : W.alike), el('div', { class: 'mgrid' }, alike.map(card))) : '');
+  fit();
   viewer = openViewer(stage, m, name);
   aboutGenus(about, m.genus);
+}
+
+// The facts stand beside the viewer, and the viewer grows with them as far as the first screen allows. When they are taller than that,
+// the credit moves to a row of its own below. If that is not enough licence and source follow, then the place. So no hole opens under the viewer.
+let place = null, origin = [];
+function fit() {
+  const one = modelBox.querySelector('.one');
+  if (!one || one.querySelector('.is-full')) return;
+  const facts = one.querySelector('.one-facts'), below = one.querySelector('.one-below'), under = one.querySelector('.under');
+  const tooTall = () => facts.getBoundingClientRect().bottom - under.getBoundingClientRect().bottom > 32;
+  facts.append(...[place, ...origin].filter(Boolean));
+  if (!matchMedia('(min-width:901px)').matches || !tooTall()) return;
+  below.append(origin[0]);
+  if (tooTall()) below.append(...origin);
+  if (tooTall() && place) below.prepend(place);
+}
+addEventListener('resize', fit);
+document.fonts.ready.then(fit);
+
+// The whole card opens the post: the link in its title is stretched over it. The picture is decoration, the title says what it is about.
+function teaser(key) {
+  const p = POSTS[key], [title, text] = p[LANG], [by, licence, file] = p.photo ?? [], at = w => `/3d/read/${key}-${w}.webp`;
+  return el('article', { class: 'read' },
+    el('div', { class: 'read-pic' }, el('img', { src: at(640), srcset: `${at(640)} 640w, ${at(1200)} 1200w`, sizes: '(max-width:900px) 90vw, 570px', width: 1200, height: 800, alt: '', loading: 'lazy', decoding: 'async' })),
+    el('div', { class: 'read-text' },
+      el('h3', {}, el('a', { href: BLOG + p.at }, title)),
+      el('p', {}, text),
+      el('div', { class: 'read-foot' }, el('p', { class: 'read-go', 'aria-hidden': 'true' }, W.open, icon('next')),
+        by && el('p', { class: 'read-credit' }, W.photo, out(`https://commons.wikimedia.org/wiki/File:${file}`, by), ', ', out(`https://creativecommons.org/licenses/${licence}/`, `CC ${licence.toUpperCase().replace('/', ' ')}`), W.cropped))));
 }
 
 // ── About the genus: the app's quotations from Wikipedia, word for word ──────────────────────────
@@ -415,6 +488,7 @@ function openViewer(stage, m, name) {
     fullBtn.replaceChildren(icon(on ? 'off' : 'full'));
     fullBtn.setAttribute('aria-label', on ? W.fullOff : W.full); fullBtn.title = on ? W.fullOff : W.full;
     if (mv) mv.touchAction = on ? 'none' : 'pan-y';   // in the page, an up-down swipe must still scroll the page
+    if (!on) fit();   // the window may have changed size meanwhile
   }
   const onKey = e => { if (e.key === 'Escape') setFull(false); };
   document.addEventListener('keydown', onKey);
