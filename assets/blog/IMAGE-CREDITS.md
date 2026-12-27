@@ -483,14 +483,14 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 
 ## trilobites-fezouata-storm-layers.jpg
 - **Post:** `/blog/why-were-these-trilobites-lined-up` and `/es/blog/why-were-these-trilobites-lined-up`
-- **Subject:** panel c of figure 3 of Vannier et al. 2019 &mdash; a polished section through one of the cluster-bearing slabs, part and counterpart, showing unbroken horizontal laminae. Cropped from the full figure to the single panel; not otherwise edited.
+- **Subject:** panel c of figure 3 of Vannier et al. 2019 &mdash; a polished section through one of the cluster-bearing slabs, part and counterpart, showing horizontal layers disturbed by shallow bioturbation. Cropped from the full figure to the single panel; not otherwise edited.
 - **Author:** J. Vannier, M. Vidal, R. Marchant, K. El Hariri, K. Kouraiss, B. Pittet, A. El Albani, A. Mazurier &amp; E. Martin
 - **Licence:** CC BY 4.0
 - **Source:** *Scientific Reports* 9:14941, DOI 10.1038/s41598-019-51012-3 (figures taken at full resolution from the publisher)
 
 ## chicxulub-gravity-map-boreholes.jpg
 - **Post:** `/blog/how-do-you-find-a-buried-crater` and `/es/blog/how-do-you-find-a-buried-crater`
-- **Subject:** the gravity field over the north-western Yucatán with the PEMEX exploration boreholes marked (C1, S1, Y6 among them) and a black circle drawn at roughly 180 km. Used whole; not cropped or otherwise edited.
+- **Subject:** the gravity field over the north-western Yucatán with boreholes marked, among them the PEMEX wells C1, S1 and Y6, and a black circle drawn at roughly 180 km. Used whole; not cropped or otherwise edited.
 - **Author:** David A. Kring
 - **Licence:** &copy; Lunar and Planetary Institute &mdash; all rights reserved, used credited. ⚠️ NOT a free licence. The LPI page states it was produced "for academic use in a classroom" and that any other use "requires permission of David A. Kring and the LPI". It ships under the operator's standing fair-use position (PIPELINE rule 4) and was flagged at the review gate.
 - **Source:** Lunar and Planetary Institute, *Chicxulub Impact Event: Discovering the Impact Site* — https://www.lpi.usra.edu/science/kring/Chicxulub/discovery/
@@ -511,13 +511,13 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 
 ## terror-bird-skull-kelenken.jpg
 - **Post:** `/blog/how-terror-birds-lost-the-hinge` and `/es/blog/how-terror-birds-lost-the-hinge`
-- **Subject:** the skull and first cervical vertebrae of the terror bird *Kelenken guillermoi*, in left lateral view against a plain grey ground. Downscaled to 1800 px wide for the web; not cropped or otherwise edited.
+- **Subject:** a museum reconstruction (replica) of the skull and neck of the terror bird *Kelenken guillermoi*, in side view against a plain grey ground. Downscaled to 1800 px wide for the web; not cropped or otherwise edited.
 - **Author:** Rjcastillo
 - **Licence:** CC BY-SA 4.0
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Esqueleto_Kelenken_guillermoi.jpg
 
 ## terror-bird-phorusrhacos-holotype-1891.jpg
-- **Subject:** Moreno & Mercerat's 1891 lithographic plate of the *Phorusrhacos longissimus* holotype mandible — the first time the specimen Florentino Ameghino described in 1887 was figured. Downscaled to 1800 px tall for the web.
+- **Subject:** Moreno & Mercerat's 1891 plate (Plancha IX) that first showed the *Phorusrhacos longissimus* holotype, the specimen Florentino Ameghino described in 1887: the two long pieces marked 2 and 2a. The other bones on the plate are other specimens. Downscaled to 1800 px tall for the web.
 - **Author:** Francisco Moreno, Alcides Mercerat
 - **Licence:** Public domain
 - **Source:** Wikimedia Commons
@@ -541,7 +541,7 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 - **Source:** *Journal of Paleontology* 93(6):1221–1233 — https://doi.org/10.1017/jpa.2019.53
 
 ## lyuba-mammoth-calf-hero.jpg
-- **Subject:** the woolly mammoth calf known as Lyuba, the most complete mammoth specimen known, in side view in her display case at the Royal BC Museum, Victoria. The real specimen, on loan from the Shemanovskiy Museum, Salekhard — not a cast. Used whole.
+- **Subject:** the woolly mammoth calf known as Lyuba, one of the two most complete mammoth specimens known as of 2014, in side view in her display case at the Royal BC Museum, Victoria. The real specimen, on loan from the Shemanovskiy Museum, Salekhard — not a cast. Used whole.
 - **Author:** Ruth Hartnup
 - **Licence:** CC BY 2.0
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Lyuba_the_mummified_baby_mammoth.jpg
@@ -890,7 +890,7 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
 ## why-are-so-many-giant-dinosaurs-from-patagonia (2026-11-24)
 - `patagotitan-life-size-replica-trelew.jpg` — File:A life sized replica of the Patagotitan mayorum stands near Trelew, Argentina (2024).jpg. Stch2022 — **CC0** — https://commons.wikimedia.org/wiki/File%3AA_life_sized_replica_of_the_Patagotitan_mayorum_stands_near_Trelew%2C_Argentina_%282024%29.jpg
   Same image as the video build (`images/multi/patagotitan_replica_trelew.jpg`), downscaled to 2000 px; derived files noted in credits.json.
-- `argentinosaurus-mount-carmen-funes.jpg` — File:Argentinosaurus skeleton, PLoS ONE.png. William Irvin Sellers, Lee Margetts, Rodolfo Aníbal Coria, Phillip Lars Manning — **CC BY 2.5** — https://commons.wikimedia.org/wiki/File%3AArgentinosaurus_skeleton%2C_PLoS_ONE.png
+- `argentinosaurus-mount-carmen-funes.jpg` — File:Argentinosaurus skeleton, PLoS ONE.png. William I. Sellers, Lee Margetts, Rodolfo A. Coria & Phillip L. Manning (PLoS ONE 2013) — **CC BY 4.0** (licence of the paper, https://doi.org/10.1371/journal.pone.0078733; the Commons template says 2.5) — https://commons.wikimedia.org/wiki/File%3AArgentinosaurus_skeleton%2C_PLoS_ONE.png
   Same image as the video build (`images/multi/argmount_01.jpg`), downscaled to 2000 px; derived files noted in credits.json.
 - `neuquen-province-locator-map.jpg` — File:Neuquen in Argentina (+Falkland hatched)-2.svg. NordNordWest, GrandEscogriffe — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File%3ANeuquen_in_Argentina_%28%2BFalkland_hatched%29-2.svg
   Same image as the video build (`images/multi/neuquen_loc.jpg`), downscaled to 2000 px; derived files noted in credits.json.
@@ -952,9 +952,7 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
   Same image as the video build (`images/multi/mussels_barnacles_yaquina.jpg`), downscaled to 2000 px; derived files noted in credits.json.
 - `ragworm-alitta-succinea.jpg` — Alitta succinea (epitoke).jpg. Hans Hillewaert — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Alitta_succinea_(epitoke).jpg
   Same image as the video build (`images/multi/alitta_succinea_worm.jpg`), downscaled to 2000 px; derived files noted in credits.json.
-- `walcott-quarry-burgess-shale.jpg` — WalcottQuarry080509.jpg. Mark A. Wilson (Wilson44691) (Department of Geology, The College of Wooster).
-
-[1] — **Public domain** — https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg
+- `walcott-quarry-burgess-shale.jpg` — WalcottQuarry080509.jpg. Mark A. Wilson (Department of Geology, The College of Wooster) — **Public domain** — https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg
   Same image as the video build (`images/multi/walcott_quarry_2008.jpg`), downscaled to 2000 px; derived files noted in credits.json.
 - `opabinia-usnm-57683.jpg` — USNM PAL 57683 Opabinia regalis Image 3.jpg. Han Zeng — **CC0** — https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg
   Same image as the video build (`images/multi/opabinia_usnm57683.jpg`), downscaled to 2000 px; derived files noted in credits.json.
@@ -1128,7 +1126,7 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
   Same image as the video build (`images/multi/owen_plate_03.jpg`).
 
 ## does-homo-habilis-belong-in-our-genus (2026-11-07)
-- `homo-habilis-skull-cast-lyon.jpg` — A cast of a Homo habilis skull in the Lyon museum collection. Rama — **CC BY-SA 3.0 fr** — https://commons.wikimedia.org/wiki/File:Homo_habilis-MGL_95213-P4150642-black.jpg
+- `homo-habilis-skull-cast-lyon.jpg` — A cast of a Homo habilis skull, Cantonal Museum of Geology, Lausanne (MGL 95213). Rama — **CC BY-SA 3.0 fr** — https://commons.wikimedia.org/wiki/File:Homo_habilis-MGL_95213-P4150642-black.jpg
   Same image as the video build (`images/multi/hook_mgl.jpg`).
 - `olduvai-gorge-tanzania.jpg` — Olduvai Gorge, Tanzania. Noel Feans — **CC BY 2.0** — https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg
   Same image as the video build (`images/multi/gorge_wide.jpg`).
@@ -1136,11 +1134,11 @@ Three are **casts**, not original fossils; the originals are in Chinese collecti
   Same image as the video build (`images/multi/oh7_03.jpg`).
 - `oldowan-chopper-olduvai.jpg` — A representative Olduvai chopper. Archaeomoonwalker — **CC BY 3.0** — https://commons.wikimedia.org/wiki/File:Olduvai_Chopper.JPG
   Same image as the video build (`images/multi/chopper_01.jpg`).
-- `homo-erectus-skull-cast.jpg` — A Homo erectus skull cast, Wrexham Museum. Rept0n1x — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Homo_erectus_skull_(cast),_Wrexham_Museum_(1).JPG
+- `homo-erectus-skull-cast.jpg` — A skull cast labelled Homo erectus at Wrexham Museum; Wikimedia Commons files it as KNM-ER 1813 (Homo habilis). Rept0n1x — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Homo_erectus_skull_(cast),_Wrexham_Museum_(1).JPG
   Same image as the video build (`images/multi/erectus_wrx.jpg`).
 - `oh7-mandible-replica.jpg` — A replica of the OH 7 mandible. Nachosan — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:OH_7_replica_01.JPG
   Same image as the video build (`images/multi/oh7_01.jpg`).
-- `lucy-australopithecus-afarensis-mount.jpg` — The Lucy skeleton mount, Frankfurt. Gerbil — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Lucy_(Frankfurt_am_Main).jpg
+- `lucy-australopithecus-afarensis-mount.jpg` — A replica mount of the Lucy skeleton, Senckenberg Museum, Frankfurt. Gerbil — **CC BY-SA 3.0** — https://commons.wikimedia.org/wiki/File:Lucy_(Frankfurt_am_Main).jpg
   Same image as the video build (`images/multi/lucy_ff.jpg`).
 - `homo-rudolfensis-and-habilis-casts.jpg` — Casts of KNM-ER 1470 (Homo rudolfensis, left) and KNM-ER 1813 (Homo habilis, right). Gunnar Creutz — **CC BY-SA 4.0** — https://commons.wikimedia.org/wiki/File:Homo_rudolfensis_(KNM-ER_1470_cast)_and_Homo_habilis_(KNM-ER_1813_cast)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8595.jpg
   Same image as the video build (`images/multi/pair_1470_1813.jpg`).

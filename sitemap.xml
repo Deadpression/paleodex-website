@@ -505,6 +505,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/features/fossilrun/"/>
   </url>
   <url>
+    <loc>https://paleodex.co/3d/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/3d/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/3d/"/>
+  </url>
+  <url>
+    <loc>https://paleodex.co/es/3d/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/3d/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/3d/"/>
+  </url>
+  <url>
     <loc>https://paleodex.co/features/fossil-dex/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://paleodex.co/features/fossil-dex/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://paleodex.co/es/features/fossil-dex/"/>
