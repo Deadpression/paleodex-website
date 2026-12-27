@@ -374,6 +374,23 @@ img { display: block; max-width: 100%; }
 .data-table td:first-child { color: var(--green); font-weight: 600; white-space: nowrap; }
 .data-table tr:last-child td { border-bottom: none; }
 
+@media (max-width: 999px) { .home-tag-r { right: -9% !important; } }   /* else the edge of the screen cuts it */
+/* Phones: the sections with a phone picture beside the text go into one column, text first. Their own styles are inline, hence !important. */
+@media (max-width: 600px) {
+  .home-two { grid-template-columns: minmax(0,1fr) !important; gap: 30px !important; }
+  .home-pic { order: 1; }
+  .home-pic img { width: 224px !important; }
+  .home-pic > div { transform: none !important; }
+  .home-tag-l { left: -9% !important; }
+  .home-facts { flex-wrap: wrap; gap: 8px 18px !important; }
+  .home-pill { font-size: 10.5px !important; letter-spacing: .02em !important; }
+  /* The table of sources: each source above what it provides, instead of a second column out of sight. */
+  .data-table, .data-table tbody, .data-table tr, .data-table td { display: block; }
+  .data-table thead { display: none; }
+  .data-table td { padding: 0 16px 13px; }
+  .data-table td:first-child { padding: 13px 16px 3px; border-bottom: none; white-space: normal; }
+}
+
 /* Waitlist form */
 .pdx-input {
   font-family: 'JetBrains Mono', monospace; font-size: 14px;
@@ -423,9 +440,9 @@ img { display: block; max-width: 100%; }
   </header>
 
   <!-- HERO -->
-  <section id="top" style="max-width:1240px; margin:0 auto; padding:clamp(54px,7vw,104px) clamp(20px,5vw,56px) clamp(40px,5vw,72px); display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(32px,5vw,72px); align-items:center;">
+  <section id="top" class="home-two" style="max-width:1240px; margin:0 auto; padding:clamp(54px,7vw,104px) clamp(20px,5vw,56px) clamp(40px,5vw,72px); display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(32px,5vw,72px); align-items:center;">
     <div>
-      <div style="display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.16em; color:var(--green); border:1px solid var(--border); padding:7px 13px; border-radius:100px; background:var(--surface);">
+      <div class="home-pill" style="display:inline-flex; align-items:center; gap:9px; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.16em; color:var(--green); border:1px solid var(--border); padding:7px 13px; border-radius:100px; background:var(--surface);">
         <span style="width:7px; height:7px; border-radius:50%; background:var(--green); animation:pdxblink 1.6s infinite;"></span>
         INSTRUMENTO DE CAMPO · DISPONIBLE EN ANDROID
       </div>
@@ -439,21 +456,21 @@ img { display: block; max-width: 100%; }
         <a href="https://play.google.com/store/apps/details?id=com.deadpression.paleodex&referrer=utm_source%3Dpaleodex.co%26utm_medium%3Dweb%26utm_campaign%3Dorganic%26utm_content%3Dhome" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:13px; letter-spacing:.05em; color:var(--ongreen); background:var(--green); padding:15px 26px; border-radius:11px; box-shadow:0 0 28px rgba(70,224,138,.45);">CONSÍGUELA EN GOOGLE PLAY</a>
         <a href="#how" style="font-family:'JetBrains Mono',monospace; font-weight:700; font-size:13px; letter-spacing:.05em; color:var(--text); padding:15px 24px; border-radius:11px; border:1px solid var(--border);">MIRA CÓMO FUNCIONA →</a>
       </div>
-      <div style="display:flex; align-items:center; gap:18px; margin:26px 0 0; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.08em; color:var(--muted2);">
+      <div class="home-facts" style="display:flex; align-items:center; gap:18px; margin:26px 0 0; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.08em; color:var(--muted2);">
         <span>DISPONIBLE EN ANDROID · PRÓXIMAMENTE EN iOS</span>
         <span style="color:var(--amber);">◈ 74.000+ GÉNEROS REALES</span>
       </div>
     </div>
-    <div style="position:relative; display:flex; justify-content:center;">
+    <div class="home-pic" style="position:relative; display:flex; justify-content:center;">
       <div style="position:absolute; width:120%; height:120%; left:-10%; top:-10%; background:radial-gradient(circle at 50% 40%, rgba(70,224,138,.28), transparent 62%); filter:blur(8px);"></div>
       <div style="position:relative; animation:pdxfloat 7s ease-in-out infinite;">
         <div style="padding:9px; background:#04100a; border:1px solid rgba(70,224,138,.3); border-radius:34px; box-shadow:0 30px 80px rgba(0,0,0,.55), 0 0 50px rgba(70,224,138,.22);">
           <img src="/assets/screenshots/web/radar.jpg" width="640" height="1386" loading="eager" fetchpriority="high" alt="App PaleoDex — pantalla de radar de fósiles" style="width:268px; height:auto; border-radius:26px;">
         </div>
-        <div style="position:absolute; top:18%; right:-28%; padding:7px 13px; background:#0c1a12; border:1px solid var(--border); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:var(--green); white-space:nowrap; box-shadow:0 8px 28px rgba(0,0,0,.4);">
+        <div class="home-tag-r" style="position:absolute; top:18%; right:-28%; padding:7px 13px; background:#0c1a12; border:1px solid var(--border); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:var(--green); white-space:nowrap; box-shadow:0 8px 28px rgba(0,0,0,.4);">
           ◎ CERCA · 2,4 KM NO
         </div>
-        <div style="position:absolute; bottom:22%; left:-30%; padding:7px 13px; background:#0c1a12; border:1px solid var(--border); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:var(--amber); white-space:nowrap; box-shadow:0 8px 28px rgba(0,0,0,.4);">
+        <div class="home-tag-l" style="position:absolute; bottom:22%; left:-30%; padding:7px 13px; background:#0c1a12; border:1px solid var(--border); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:var(--amber); white-space:nowrap; box-shadow:0 8px 28px rgba(0,0,0,.4);">
           ⬡ HALLAZGO MÍTICO
         </div>
       </div>
@@ -1042,7 +1059,7 @@ img { display: block; max-width: 100%; }
 
   <!-- CONTINENTAL DRIFT -->
   <section id="deeptime" style="max-width:1240px; margin:0 auto; padding:clamp(56px,8vw,112px) clamp(20px,5vw,56px);">
-    <div style="background:var(--panel); border:1px solid rgba(70,224,138,.18); border-radius:24px; padding:clamp(28px,4vw,56px); display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,4vw,56px); align-items:center; overflow:hidden;">
+    <div class="home-two" style="background:var(--panel); border:1px solid rgba(70,224,138,.18); border-radius:24px; padding:clamp(28px,4vw,56px); display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,4vw,56px); align-items:center; overflow:hidden;">
       <div>
         <div class="pdx-eyebrow">// DERIVA CONTINENTAL</div>
         <h2 style="font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:clamp(28px,3.6vw,46px); line-height:1.04; letter-spacing:-.02em; margin:14px 0 0;">Todo se conecta.</h2>
@@ -1054,7 +1071,7 @@ img { display: block; max-width: 100%; }
           <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:var(--green); font-family:'JetBrains Mono',monospace; flex-shrink:0;">→</span><span style="font-size:15.5px; line-height:1.5;"><a href="/es/features/continental-drift/" style="color:var(--green); font-weight:600;">Explora los 12 períodos →</a></span></li>
         </ul>
       </div>
-      <div style="display:flex; gap:18px; justify-content:center; align-items:flex-start;">
+      <div class="home-pic" style="display:flex; gap:18px; justify-content:center; align-items:flex-start;">
         <div style="padding:7px; background:#04100a; border:1px solid rgba(70,224,138,.3); border-radius:24px; box-shadow:0 24px 60px rgba(0,0,0,.5); transform:translateY(-14px);">
           <img src="/assets/screenshots/web/continental-drift.jpg" width="640" height="1386" loading="lazy" alt="Mapa de deriva continental" style="width:188px; height:auto; border-radius:18px;">
         </div>
@@ -1063,8 +1080,8 @@ img { display: block; max-width: 100%; }
   </section>
 
   <!-- HOW IT WORKS -->
-  <section id="how" style="max-width:1240px; margin:0 auto; padding:clamp(40px,6vw,80px) clamp(20px,5vw,56px) clamp(56px,8vw,112px); display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(32px,5vw,72px); align-items:center;">
-    <div style="position:relative; display:flex; justify-content:center;">
+  <section id="how" class="home-two" style="max-width:1240px; margin:0 auto; padding:clamp(40px,6vw,80px) clamp(20px,5vw,56px) clamp(56px,8vw,112px); display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(32px,5vw,72px); align-items:center;">
+    <div class="home-pic" style="position:relative; display:flex; justify-content:center;">
       <div style="position:absolute; width:110%; height:110%; left:-5%; top:-5%; background:radial-gradient(circle at 50% 50%, rgba(232,163,61,.18), transparent 62%);"></div>
       <div style="position:relative; padding:9px; background:#0c0a05; border:1px solid rgba(70,224,138,.26); border-radius:34px; box-shadow:0 30px 80px rgba(0,0,0,.55);">
         <img src="/assets/screenshots/web/fossil-run.jpg" width="640" height="1386" loading="lazy" alt="Pantalla de excavación FossilRun" style="width:268px; height:auto; border-radius:26px;">
