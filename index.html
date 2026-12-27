@@ -217,7 +217,7 @@ img { display: block; max-width: 100%; }
   position: fixed; inset: 0; pointer-events: none; z-index: 0;
   background: radial-gradient(120% 80% at 80% -10%, rgba(70,224,138,.10), transparent 60%);
 }
-.pdx-wrap { position: relative; z-index: 1; }
+.pdx-wrap { position: relative; z-index: 1; overflow-x: clip; }   /* the labels round the hero phone reach past a small screen */
 
 /* Nav */
 .pdx-nav {
@@ -243,7 +243,7 @@ img { display: block; max-width: 100%; }
 .pdx-navlink {
   font-family: 'JetBrains Mono', monospace;
   font-size: 12px; letter-spacing: .08em; color: var(--muted2);
-  transition: color .2s;
+  transition: color .2s; white-space: nowrap;
 }
 .pdx-navlink:hover { color: var(--green); }
 .pdx-nav-cta {
@@ -252,12 +252,18 @@ img { display: block; max-width: 100%; }
   color: var(--ongreen); background: var(--green);
   padding: 11px 18px; border-radius: 9px;
   box-shadow: 0 0 22px rgba(70,224,138,.4);
-  transition: box-shadow .2s;
+  transition: box-shadow .2s; white-space: nowrap;
 }
 .pdx-nav-cta:hover { box-shadow: 0 0 32px rgba(70,224,138,.6); }
+/* Room for the menu on one line: closer together first, then without the links to parts of this page, then without links. */
+@media (max-width: 1239px) { .pdx-nav-inner { gap: 13px; } .pdx-navlink { letter-spacing: .04em; } .pdx-nav-cta { padding: 11px 14px; } }
+@media (max-width: 999px) { .pdx-navlink[href^="#"] { display: none; } .pdx-nav-inner { gap: 20px; } }
 @media (max-width: 768px) {
   .pdx-navlink { display: none; }
+  .pdx-nav-inner { gap: 12px; }
+  .pdx-nav-cta { padding: 9px 12px; }
 }
+@media (max-width: 350px) { .pdx-logo-text { display: none; } }
 
 /* Animations */
 @keyframes pdxblink {
@@ -297,6 +303,33 @@ img { display: block; max-width: 100%; }
   font-weight: 700; font-size: clamp(30px,4.2vw,52px);
   line-height: 1.02; letter-spacing: -.02em;
 }
+
+/* The way into the 3D gallery: one card, the whole of it opens /3d/ */
+.g3d-entry { max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px,5vw,56px); }
+.g3d-card {
+  position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(20px,4vw,56px); align-items: center;
+  background: var(--panel); border: 1px solid rgba(70,224,138,.18); border-radius: 24px;
+  padding: clamp(24px,2.2vw,30px) clamp(24px,4vw,56px); overflow: hidden; transition: border-color .2s;
+}
+.g3d-card:hover { border-color: rgba(70,224,138,.45); }
+.g3d-card h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px,3.4vw,44px); line-height: 1.04; letter-spacing: -.02em; margin: 14px 0 0; text-wrap: balance; }
+.g3d-card p { font-size: 16.5px; line-height: 1.6; color: var(--muted); margin: 14px 0 0; max-width: 32em; }
+.g3d-go { display: inline-block; margin-top: 24px; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px; letter-spacing: .05em; padding: 15px 24px; border-radius: 11px; border: 1px solid rgba(70,224,138,.3); transition: border-color .2s, color .2s; }
+.g3d-go::after { content: ""; position: absolute; inset: 0; z-index: 1; }   /* the link covers the whole card */
+.g3d-card:hover .g3d-go { border-color: var(--green); color: var(--green); }
+.g3d-go:focus-visible { outline: none; }
+.g3d-card:has(.g3d-go:focus-visible) { outline: 2px solid var(--green); outline-offset: 3px; }
+.g3d-pic { position: relative; padding-bottom: 38px; width: 100%; max-width: 420px; margin: 0 auto; }
+.g3d-pic::before { content: ""; position: absolute; left: 2%; right: 2%; bottom: 14px; height: 30%; border-radius: 50%; border: 1px solid rgba(70,224,138,.28); background: radial-gradient(closest-side, rgba(70,224,138,.2), transparent); }
+.g3d-pic img { position: relative; width: 100%; height: auto; transition: transform .6s cubic-bezier(.16,1,.3,1); }
+.g3d-card:hover .g3d-pic img { transform: translateY(-6px) rotate(-1.5deg); }
+.g3d-tag { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); padding: 7px 13px; background: #0c1a12; border: 1px solid var(--border); border-radius: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--green); width: max-content; max-width: 100%; text-align: center; }
+@media (max-width: 680px) {
+  .g3d-card { grid-template-columns: minmax(0,1fr); }
+  .g3d-pic { order: -1; max-width: 340px; }
+  .g3d-tag { font-size: 10.5px; letter-spacing: .04em; }
+}
+@media (prefers-reduced-motion: reduce) { .g3d-card, .g3d-card * { transition: none !important; } .g3d-card:hover .g3d-pic img { transform: none; } }
 
 /* FAQ */
 .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 12px; }
@@ -421,6 +454,22 @@ img { display: block; max-width: 100%; }
         <div style="position:absolute; bottom:22%; left:-30%; padding:7px 13px; background:#0c1a12; border:1px solid var(--border); border-radius:10px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; color:var(--amber); white-space:nowrap; box-shadow:0 8px 28px rgba(0,0,0,.4);">
           ⬡ MYTHIC FIND
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D GALLERY -->
+  <section class="g3d-entry" aria-labelledby="g3d-heading">
+    <div class="g3d-card">
+      <div>
+        <div class="pdx-eyebrow">// 3D GALLERY · IN YOUR BROWSER</div>
+        <h2 id="g3d-heading">See fossils from every angle.</h2>
+        <p>Turn and zoom 91 models: skulls, jaws, teeth, shells and skeletons. Nearly all are scans of museum specimens, and each one names its specimen and source.</p>
+        <a class="g3d-go" href="/3d/">OPEN THE 3D GALLERY →</a>
+      </div>
+      <div class="g3d-pic">
+        <img src="/3d/entry/allosaurus-880.webp" srcset="/3d/entry/allosaurus-520.webp 520w, /3d/entry/allosaurus-880.webp 880w" sizes="(max-width:680px) 300px, (max-width:1000px) 40vw, 420px" width="880" height="565" loading="lazy" decoding="async" alt="3D model of an Allosaurus upper jaw">
+        <span class="g3d-tag">ALLOSAURUS · UPPER JAW · 35 CM</span>
       </div>
     </div>
   </section>
@@ -1123,6 +1172,7 @@ img { display: block; max-width: 100%; }
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:24px; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:.06em; color:var(--muted2);">
         <a href="/features/" style="transition:color .2s;" onmouseover="this.style.color='#46e08a'" onmouseout="this.style.color=''">FEATURES</a>
+        <a href="/3d/" style="transition:color .2s;" onmouseover="this.style.color='#46e08a'" onmouseout="this.style.color=''">3D GALLERY</a>
         <a href="#how" style="transition:color .2s;" onmouseover="this.style.color='#46e08a'" onmouseout="this.style.color=''">HOW IT WORKS</a>
         <a href="#data" style="transition:color .2s;" onmouseover="this.style.color='#46e08a'" onmouseout="this.style.color=''">THE DATA</a>
         <a href="#faq" style="transition:color .2s;" onmouseover="this.style.color='#46e08a'" onmouseout="this.style.color=''">FAQ</a>
