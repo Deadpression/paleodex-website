@@ -3,7 +3,7 @@
 // Wording of pieces and kinds is the same as in the app (model3d in its lib/i18n files).
 
 // ── The only addresses in the gallery. Change BASE here and nowhere else. ────────────────────────
-const BASE = 'https://pub-2e9af6f02b8046149d5526294cea76ae.r2.dev';   // test address, rate-limited, not for launch
+const BASE = 'https://models.paleodex.co';
 const VIEWER = 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
 const DECODER = 'https://www.gstatic.com/draco/versioned/decoders/1.5.6/';
 
