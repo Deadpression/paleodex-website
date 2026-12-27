@@ -193,7 +193,8 @@ h1:focus,h2:focus{outline:none}
   .reads-one p{font-size:17px}
   .reads-one .read-foot{padding-top:24px}
 }
-.also .mgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.also .mgrid{grid-template-columns:repeat(6,minmax(0,1fr))}   /* the script puts the cards in sixes, so 6, 3 or 2 in a row leave no gap */
+@media(max-width:1023px){.also .mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cta-band{margin-top:80px}
 
 @media(min-width:901px) and (max-height:800px){.one-facts{margin-top:16px}.facts div{padding:11px 0}}
@@ -219,7 +220,7 @@ h1:focus,h2:focus{outline:none}
   .results select{max-width:48vw;font-size:16px}
   .toolbar{flex-wrap:wrap;justify-content:flex-end}
   .hint{flex:1 0 100%;margin:0;padding:0;text-align:center}
-  .mgrid,.also .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
   .mcard-name{font-size:16.5px}
   .also{margin-top:46px}
   .genus{margin-top:40px;padding-top:28px}
@@ -227,5 +228,6 @@ h1:focus,h2:focus{outline:none}
   .read-text{padding:18px 18px 16px}
   .read h3{font-size:21px}
 }
-@media(max-width:350px){.logo-text{display:none}}
+@media(max-width:560px){.also .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:350px){.logo-text{display:none}.mcard-name{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.mcard:hover img,.read:hover .read-pic img,.read:hover .read-go svg{transform:none}}
