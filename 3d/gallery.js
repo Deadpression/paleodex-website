@@ -153,10 +153,10 @@ function readCatalog(c) {
       key: `${m.genus}-${m.slug}`.toLowerCase(), genus: m.genus, slug: m.slug, glb: `${BASE}/${m.glb}`, bytes: m.glb_bytes, thumb: `${BASE}/${m.thumb}`,
       code, kind, made, badge: W.badge[ofCast ? 'ofCast' : kind], piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail, called: detail && both ? `${W.pieces[code]} ${detail}` : detail ?? W.pieces[code],
       metres: m.length_m > 0 ? m.length_m : null, orbit: str(m.camera_orbit) ?? '0deg 75deg auto', age, place: readPlace(str(m.locality)),
-      specimen: readSpecimen(str(m.specimen)), numbered: !/^Not stated/.test(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit)?.replace(/&amp;/g, '&') ?? null, changes: /^None\b/.test(m.changes) && m.credit_required !== true ? null : str(m.changes),
+      specimen: readSpecimen(str(m.specimen)), numbered: !/^Not stated/.test(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), changes: /^None\b/.test(m.changes) && m.credit_required !== true ? null : str(m.changes),
       licence: str(m.licence), licenceUrl: link(m.licence_url), source: link(m.source_url),
     };
-    out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, out.titled, Object.hasOwn(WRONG_PLACE, m.locality ?? '') ? null : m.locality, m.geologic_age].join(' '));
+    out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, out.titled, m.locality, m.geologic_age].join(' '));
     return out;
   });
   return list.length ? list : null;
@@ -237,19 +237,11 @@ const PLACE_ES = { 'United States': 'Estados Unidos', 'New Zealand': 'Nueva Zela
   'Basse-Normandie': 'Baja Normandía', Auvergne: 'Auvernia', 'Rhône-Alpes': 'Ródano-Alpes', Bordeaux: 'Burdeos', Paris: 'París', Prague: 'Praga', 'St. Petersburg': 'San Petersburgo', Veneto: 'Véneto', 'South Moravian Region': 'Región de Moravia Meridional', 'Leicestershire and Warwickshire': 'Leicestershire y Warwickshire',
   'British Columbia': 'Columbia Británica', 'Nova Scotia': 'Nueva Escocia', Newfoundland: 'Terranova', 'Kenai Peninsula': 'Península de Kenai', 'Gaspe Peninsula': 'Península de Gaspé', 'Western Australia': 'Australia Occidental', 'Southwest Japan': 'suroeste de Japón', 'Hyogo Prefecture': 'Prefectura de Hyogo', 'Northern Cape': 'Cabo del Norte', 'Cape Prov': 'Provincia del Cabo', 'southern Namibia': 'sur de Namibia', 'Espiritu Santo': 'Espíritu Santo', 'Northeastern Part': 'parte nororiental', 'Osaka and Hokkaido': 'Osaka y Hokkaido', 'Awaji Island': 'Isla Awaji', 'Tenere Desert': 'Desierto del Teneré', 'Anti Atlas Mountains': 'Antiatlas',
   'Seymour Island': 'Isla Seymour', 'Snow Hill Island': 'Isla Cerro Nevado', 'central Transantarctic Mountains': 'centro de los montes Transantárticos', 'southern Victoria Land': 'sur de la Tierra de Victoria', 'Queen Maud Range': 'Montañas de la Reina Maud' };
-// Some places in the catalog were cut out of a longer description. Checked against the source on 28 December 2026: these are not where the
-// fossil was found (the author's other collections, authors of a paper, an institute, the museum's town, where a replica stands), so they
-// are left out, or replaced where the source names the place. The others only have the start of the next sentence behind them.
-// Once the catalog is corrected, none of this applies any more.
-const WRONG_PLACE = { 'San Francisco, Paris': null, 'Bishop, Scofield': null, 'Geological Sciences, Polish Academy': null, 'Geology, Geophysics': null, 'Norman, OK. For': null, 'Knuthenborg Safaripark, Denmark. The': null, 'Poland, Germany': null,
-  'Metasequoia, M': 'Alberta, Canada', 'Japan, New': 'Awaji Island, Hyogo Prefecture, Japan', 'Brazil, Araripe, Germany': 'Araripe, Brazil' };
-const NEXT_SENTENCE = /\. (Specimen|The|This|Data|Bulletin|PeerJ|Pliocene\. On|UWZP\d*|NHM R\d*)\b.*$/;
 const NO_PLACE = /^(Espagne|pal\.?|carr\.|ESP|BY|Earth|unrecorded|unknown or invalid)$/;
 // Museum records carry codes ("Eichstätt =loc<BY<D, pal."), field labels ("Township: ") and the same name twice. Those go; the names stay.
 function readPlace(text) {
-  if (text && Object.hasOwn(WRONG_PLACE, text)) text = WRONG_PLACE[text];
   if (!text) return null;
-  let parts = text.replace(NEXT_SENTENCE, '').replace(/\s*\[=[^\]]*\]/g, '').replace(/\b(Nearest Named Place|Township): /g, '').split(/, |; |\|/)
+  let parts = text.replace(/\s*\[=[^\]]*\]/g, '').replace(/\b(Nearest Named Place|Township): /g, '').split(/, |; |\|/)
     .map(p => p.replace(/\s*=\S.*$/, '').replace(/\s*[\w.-]*<.*$/, '').replace(/^\[(.+)\]$/, '$1').trim()).filter(p => p && !NO_PLACE.test(p));
   if (parts.length > 1 && /^(North America|South America|Africa|Europe|Asia|Oceania)$/.test(parts.at(-1))) parts.pop();
   if (LANG === 'es') parts = parts.map(p => PLACE_ES[p] ?? p.replace(/^(.+) County$/, 'Condado de $1').replace(/^(.+) Province$/, 'Provincia de $1').replace(/^(.+) State$/, 'Estado de $1').replace(/^Isle of /, 'Isla de ').replace(/^[Nn]ear (?=[A-Z])/, 'cerca de '));
