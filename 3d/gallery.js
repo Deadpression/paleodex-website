@@ -31,11 +31,11 @@ const W = {
     about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: '[…] marks a passage left out.', inEnglish: null, unfold: 'Read more', fold: 'Show less',
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
-    kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', other: '3D model' },
+    kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', photo_reconstruction: 'Reconstruction from photos, not a scan', fossil_scan: 'Scan of a fossil', other: '3D model' },
     labels: { 'CT scan of a museum specimen': 'CT scan of a museum specimen', 'CT scan of a museum specimen, digitally restored': 'CT scan of a museum specimen, digitally restored' },
-    badge: { cast_scan: 'Cast', relief_slab: 'From a photo' },
+    badge: { cast_scan: 'Cast', relief_slab: 'From a photo', photo_reconstruction: 'From photos' },
     pieces: { skeleton: 'Skeleton', slab: 'Fossil slab', skull: 'Skull', jaw: 'Jaw', tooth: 'Tooth', limb_bone: 'Limb bone', vertebra: 'Vertebra', bone: 'Bone', exoskeleton: 'Exoskeleton', shell: 'Shell', plant: 'Fossil plant', trackway: 'Trackway', other: 'Fossil' },
-    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton', 'foot': 'foot', 'with lower jaw': 'with lower jaw', 'cranium without lower jaw': 'without lower jaw' },
+    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton', 'foot': 'foot', 'with lower jaw': 'with lower jaw', 'cranium without lower jaw': 'without lower jaw', 'hand': 'hand', 'braincase': 'braincase', 'part of the skeleton': 'part of the skeleton', 'skull and neck': 'skull and neck', 'footprint': 'footprint', 'egg': 'egg', 'armour plate': 'armour plate', 'leaf': 'leaf', 'cone': 'cone', 'seed or fruit': 'seed or fruit', 'flower': 'flower', 'wing': 'wing', 'vertebrae': 'vertebrae' },
     error: { offline: 'You are offline. Reconnect to load this model.', model: 'This model could not be loaded.', viewer: 'The 3D viewer could not start.', stalled: 'This is taking too long. Check your connection.', graphics: 'This device ran out of graphics memory.', webgl: 'This browser cannot show 3D, so here is a picture instead. Try another browser or device to turn the model.' },
   },
   es: {
@@ -56,11 +56,11 @@ const W = {
     about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: '[…] indica un pasaje omitido.', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
-    kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', other: 'Modelo 3D' },
+    kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', photo_reconstruction: 'Reconstrucción a partir de fotos, no es un escaneo', fossil_scan: 'Escaneo de un fósil', other: 'Modelo 3D' },
     labels: { 'CT scan of a museum specimen': 'Escaneo por tomografía (TC) de un ejemplar de museo', 'CT scan of a museum specimen, digitally restored': 'Escaneo por tomografía (TC) de un ejemplar de museo, con restauración digital' },
-    badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto' },
+    badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto', photo_reconstruction: 'Desde fotos' },
     pieces: { skeleton: 'Esqueleto', slab: 'Losa fósil', skull: 'Cráneo', jaw: 'Quijada', tooth: 'Diente', limb_bone: 'Hueso de extremidad', vertebra: 'Vértebra', bone: 'Hueso', exoskeleton: 'Exoesqueleto', shell: 'Concha', plant: 'Planta fósil', trackway: 'Rastro de huellas', other: 'Fósil' },
-    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado', 'foot': 'pie', 'with lower jaw': 'con mandíbula inferior', 'cranium without lower jaw': 'sin mandíbula inferior' },
+    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado', 'foot': 'pie', 'with lower jaw': 'con mandíbula inferior', 'cranium without lower jaw': 'sin mandíbula inferior', 'hand': 'mano', 'braincase': 'neurocráneo', 'part of the skeleton': 'parte del esqueleto', 'skull and neck': 'cráneo y cuello', 'footprint': 'huella', 'egg': 'huevo', 'armour plate': 'placa ósea', 'leaf': 'hoja', 'cone': 'cono', 'seed or fruit': 'semilla o fruto', 'flower': 'flor', 'wing': 'ala', 'vertebrae': 'vértebras' },
     error: { offline: 'Sin conexión. Conéctate para cargar este modelo.', model: 'No se pudo cargar este modelo.', viewer: 'No se pudo iniciar el visor 3D.', stalled: 'Está tardando demasiado. Revisa tu conexión.', graphics: 'El dispositivo se quedó sin memoria gráfica.', webgl: 'Este navegador no puede mostrar 3D, así que aquí tienes una imagen. Prueba con otro navegador o dispositivo para girar el modelo.' },
   },
 }[LANG];
@@ -136,7 +136,7 @@ function readCatalog(c) {
     const detail = Object.hasOwn(W.details, m.depicts_detail ?? '') ? W.details[m.depicts_detail] : null;
     const code = RANK.includes(m.depicts) ? m.depicts : 'other';
     // Sometimes the detail is the whole name: "Skeleton · mounted skeleton" says the same thing twice.
-    const alone = detail && /mounted|sea-urchin/.test(m.depicts_detail);
+    const alone = detail && /mounted|sea-urchin|^(part of the skeleton|skull and neck|footprint|egg|vertebrae)$/.test(m.depicts_detail);
     // "With lower jaw" says nothing without the piece it belongs to, so the page title gives both.
     const both = /\bwith(out)? /.test(m.depicts_detail);
     const kind = Object.hasOwn(W.kind, m.kind) ? m.kind : 'other';
@@ -179,6 +179,7 @@ const GEO_ES = {
   Cambrian: 'Cámbrico', Ordovician: 'Ordovícico', Silurian: 'Silúrico', Devonian: 'Devónico', Carboniferous: 'Carbonífero', Permian: 'Pérmico', Triassic: 'Triásico', Jurassic: 'Jurásico', Cretaceous: 'Cretácico', Paleogene: 'Paleógeno', Neogene: 'Neógeno', Quaternary: 'Cuaternario', Tertiary: 'Terciario',
   Paleocene: 'Paleoceno', Eocene: 'Eoceno', Oligocene: 'Oligoceno', Miocene: 'Mioceno', Pliocene: 'Plioceno', Pleistocene: 'Pleistoceno', Holocene: 'Holoceno', Early: 'Temprano', Middle: 'Medio', Late: 'Tardío',
   Albian: 'Albiense', Cenomanian: 'Cenomaniense', Campanian: 'Campaniense', Maastrichtian: 'Maastrichtiense', Kimmeridgian: 'Kimmeridgiense',
+  Santonian: 'Santoniense', Coniacian: 'Coniaciense', Turonian: 'Turoniense', Aptian: 'Aptiense', Barremian: 'Barremiense', Hauterivian: 'Hauteriviense', Valanginian: 'Valanginiense', Berriasian: 'Berriasiense', Tithonian: 'Titoniense', Oxfordian: 'Oxfordiense', Callovian: 'Calloviense', Bathonian: 'Bathoniense', Bajocian: 'Bajociense', Aalenian: 'Aaleniense', Toarcian: 'Toarciense', Pliensbachian: 'Pliensbachiense', Sinemurian: 'Sinemuriense', Hettangian: 'Hettangiense', Rhaetian: 'Rhaetiense', Norian: 'Noriense', Carnian: 'Carniense', Ladinian: 'Ladiniense', Anisian: 'Anisiense', Olenekian: 'Olenekiense', Induan: 'Induense', Changhsingian: 'Changhsingiense', Wuchiapingian: 'Wuchiapingiense', Capitanian: 'Capitaniense', Wordian: 'Wordiense', Roadian: 'Roadiense', Kungurian: 'Kunguriense', Artinskian: 'Artinskiense', Sakmarian: 'Sakmariense', Asselian: 'Asseliense', Gzhelian: 'Gzheliense', Kasimovian: 'Kasimoviense', Moscovian: 'Moscoviense', Bashkirian: 'Bashkiriense', Serpukhovian: 'Serpukhoviense', Visean: 'Viseense', Tournaisian: 'Tournaisiense', Famennian: 'Fameniense', Frasnian: 'Frasniense', Givetian: 'Givetiense', Eifelian: 'Eifeliense', Emsian: 'Emsiense', Pragian: 'Pragiense', Lochkovian: 'Lochkoviense', Ludfordian: 'Ludfordiense', Gorstian: 'Gorstiense', Homerian: 'Homeriense', Sheinwoodian: 'Sheinwoodiense', Telychian: 'Telychiense', Aeronian: 'Aeroniense', Rhuddanian: 'Rhuddaniense', Hirnantian: 'Hirnantiense', Katian: 'Katiense', Sandbian: 'Sandbiense', Darriwilian: 'Darriwiliense', Dapingian: 'Dapingiense', Floian: 'Floiense', Tremadocian: 'Tremadociense', Danian: 'Daniense', Selandian: 'Selandiense', Thanetian: 'Thanetiense', Ypresian: 'Ypresiense', Lutetian: 'Luteciense', Bartonian: 'Bartoniense', Priabonian: 'Priaboniense', Rupelian: 'Rupeliense', Chattian: 'Chattiense', Aquitanian: 'Aquitaniense', Burdigalian: 'Burdigaliense', Langhian: 'Langhiense', Serravallian: 'Serravalliense', Tortonian: 'Tortoniense', Messinian: 'Messiniense', Zanclean: 'Zancliense', Piacenzian: 'Piacenziense', Gelasian: 'Gelasiense', Calabrian: 'Calabriense', Chibanian: 'Chibaniense', Mississippian: 'Misisípico', Pennsylvanian: 'Pensilvánico',
 };
 const geo = s => (LANG === 'es' && GEO_ES[s]) || s;
 const period = geo;
@@ -204,7 +205,8 @@ function readAge(text) {
   return { short: spans.map(s => s.label).join(` ${W.to} `), long: spans.map(s => s.label + (s.stage ? ` (${s.stage})` : '')).join(` ${W.to} `), period: spans[0].period, order: spans[0].order };
 }
 
-const PLACE_ES = { 'United States': 'Estados Unidos', 'New Zealand': 'Nueva Zelanda', 'South Africa': 'Sudáfrica', France: 'Francia', Morocco: 'Marruecos', Peru: 'Perú', Panama: 'Panamá', Oregon: 'Oregón', 'New Mexico': 'Nuevo México', 'North Carolina': 'Carolina del Norte', 'South Dakota': 'Dakota del Sur', 'West Virginia': 'Virginia Occidental', 'Orange Free State': 'Estado Libre de Orange' };
+const PLACE_ES = { 'United States': 'Estados Unidos', 'New Zealand': 'Nueva Zelanda', 'South Africa': 'Sudáfrica', France: 'Francia', Morocco: 'Marruecos', Peru: 'Perú', Panama: 'Panamá', Oregon: 'Oregón', 'New Mexico': 'Nuevo México', 'North Carolina': 'Carolina del Norte', 'South Dakota': 'Dakota del Sur', 'West Virginia': 'Virginia Occidental', 'Orange Free State': 'Estado Libre de Orange',
+  Germany: 'Alemania', 'United Kingdom': 'Reino Unido', England: 'Inglaterra', Scotland: 'Escocia', Wales: 'Gales', Ireland: 'Irlanda', Canada: 'Canadá', Mexico: 'México', Brazil: 'Brasil', Russia: 'Rusia', Spain: 'España', Italy: 'Italia', Belgium: 'Bélgica', Switzerland: 'Suiza', Luxembourg: 'Luxemburgo', Netherlands: 'Países Bajos', Hungary: 'Hungría', Poland: 'Polonia', 'Czech Republic': 'República Checa', Turkey: 'Turquía', Lebanon: 'Líbano', Sweden: 'Suecia', Norway: 'Noruega', Denmark: 'Dinamarca', Greenland: 'Groenlandia', Japan: 'Japón', Egypt: 'Egipto', Algeria: 'Argelia', Tunisia: 'Túnez', Niger: 'Níger', Kenya: 'Kenia', Ethiopia: 'Etiopía', Kazakhstan: 'Kazajistán', Pennsylvania: 'Pensilvania', 'New Jersey': 'Nueva Jersey', 'New York': 'Nueva York', 'South Carolina': 'Carolina del Sur', 'North Dakota': 'Dakota del Norte' };
 function readPlace(text) {
   if (!text) return null;
   const parts = text.split(', ');
@@ -236,7 +238,7 @@ const say = text => { $('g3d-say').textContent = text; };
 
 // ── State lives in the address, so every view can be shared and Back works ───────────────────────
 const indexBox = $('g3d-index'), modelBox = $('g3d-model'), listBox = $('g3d-list');
-let models = null, shown = [], cards = new Map(), indexScroll = 0, indexUrl = HOME, viewer = null;
+let models = null, shown = [], cards = new Map(), placed = '', indexScroll = 0, indexUrl = HOME, viewer = null;
 const filters = { q: '', piece: '', age: '', sort: 'piece' };
 
 function readFilters() {
@@ -287,7 +289,7 @@ function buildIndex() {
   if (models.some(m => ageKey(m) === 'none')) ages.push(['none', W.notStated]);
   const search = el('input', { type: 'search', id: 'g3d-q', placeholder: W.searchHint, autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search', oninput: e => { filters.q = e.target.value; apply(); } });
   const sort = el('select', { id: 'g3d-sort', onchange: e => { filters.sort = e.target.value; apply(); } }, Object.entries(W.sorts).map(([v, t]) => el('option', { value: v }, t)));
-  cards = new Map(models.map(m => [m.key, card(m)]));
+  cards = new Map(models.map(m => [m.key, card(m)])); placed = '';
   listBox.replaceChildren(
     el('form', { class: 'tools', role: 'search', onsubmit: e => { e.preventDefault(); search.blur(); } },
       el('div', { class: 'field field-q' }, el('label', { for: 'g3d-q' }, W.search), search),
@@ -312,9 +314,10 @@ function apply(keepUrl) {
       input.parentNode.querySelector('b').textContent = n;
     }
   }
+  // Cards move only when the order changes. A search or a filter just hides some, which keeps typing quick in a long list.
+  if (placed !== filters.sort) { placed = filters.sort; $('g3d-grid').append(...[...models].sort(SORTS[placed]).map(m => cards.get(m.key))); }
   const keep = new Set(shown.map(m => m.key));
-  for (const [key, node] of cards) node.hidden = !keep.has(key);
-  $('g3d-grid').append(...shown.map(m => cards.get(m.key)));
+  for (const [key, node] of cards) if (node.hidden === keep.has(key)) node.hidden = !node.hidden;
   for (const m of shown.slice(0, 10)) cards.get(m.key).querySelector('img')?.setAttribute('loading', 'eager');
   $('g3d-count').textContent = W.count(shown.length, models.length, new Set(models.map(m => m.genus)).size);
   const empty = $('g3d-empty');
