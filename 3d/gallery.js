@@ -30,12 +30,14 @@ const W = {
     older: 'Older', younger: 'Younger', to: 'to', more: g => `More from ${g}`, similar: 'similar fossils', others: 'other fossils', and: 'and', read: 'Read more on PaleoDex', open: 'Read the article', photo: 'Photo: ', cropped: ', cropped',
     about: g => `About the genus ${g}`, aboutNote: 'This is about the genus in general, not about the piece shown above.', excerpt: ['Excerpts from the Wikipedia article ', ', under the licence ', '.'], version: d => ` (version of ${d})`, changed: 'The article may have changed since.', under: (g, a) => `Wikipedia covers ${g} in its article on ${a}.`, cut: '[…] marks a passage left out.', inEnglish: null, unfold: 'Read more', fold: 'Show less',
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
-    describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
-    kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', photo_reconstruction: 'Reconstruction from photos, not a scan', fossil_scan: 'Scan of a fossil', other: '3D model' },
+    describe: (g, p, k) => `${g} in 3D. ${p}. ${k.replace(/\.$/, '')}. Turn it, zoom in, and see the specimen, credit and licence.`,
+    kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', photo_reconstruction: 'Rebuilt from photos, not a scan. The hidden sides are estimated.', fossil_scan: 'Scan of a fossil', other: '3D model' },
+    ofCast: { relief_slab: 'Slab built from a photo of a cast, not a scan', photo_reconstruction: 'Rebuilt from photos of a cast, not a scan. The hidden sides are estimated.' },
+    remarks: { 'The photographed skull is a museum reconstruction.': 'The photographed skull is a museum reconstruction.', 'The photographed skull is an exhibition mount.': 'The photographed skull is an exhibition mount.' },
     labels: { 'CT scan of a museum specimen': 'CT scan of a museum specimen', 'CT scan of a museum specimen, digitally restored': 'CT scan of a museum specimen, digitally restored' },
-    badge: { cast_scan: 'Cast', relief_slab: 'From a photo', photo_reconstruction: 'From photos' },
+    badge: { cast_scan: 'Cast', relief_slab: 'From a photo', photo_reconstruction: 'From photos', ofCast: 'Cast, from a photo' },
     pieces: { skeleton: 'Skeleton', slab: 'Fossil slab', skull: 'Skull', jaw: 'Jaw', tooth: 'Tooth', limb_bone: 'Limb bone', vertebra: 'Vertebra', bone: 'Bone', exoskeleton: 'Exoskeleton', shell: 'Shell', plant: 'Fossil plant', trackway: 'Trackway', other: 'Fossil' },
-    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton', 'foot': 'foot', 'with lower jaw': 'with lower jaw', 'cranium without lower jaw': 'without lower jaw', 'hand': 'hand', 'braincase': 'braincase', 'part of the skeleton': 'part of the skeleton', 'skull and neck': 'skull and neck', 'footprint': 'footprint', 'egg': 'egg', 'armour plate': 'armour plate', 'leaf': 'leaf', 'cone': 'cone', 'seed or fruit': 'seed or fruit', 'flower': 'flower', 'wing': 'wing', 'vertebrae': 'vertebrae' },
+    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'tail club': 'tail club', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton', 'foot': 'foot', 'with lower jaw': 'with lower jaw', 'cranium without lower jaw': 'without lower jaw', 'hand': 'hand', 'braincase': 'braincase', 'part of the skeleton': 'part of the skeleton', 'skull and neck': 'skull and neck', 'footprint': 'footprint', 'egg': 'egg', 'armour plate': 'armour plate', 'leaf': 'leaf', 'cone': 'cone', 'seed or fruit': 'seed or fruit', 'flower': 'flower', 'wing': 'wing', 'vertebrae': 'vertebrae' },
     error: { offline: 'You are offline. Reconnect to load this model.', model: 'This model could not be loaded.', viewer: 'The 3D viewer could not start.', stalled: 'This is taking too long. Check your connection.', graphics: 'This device ran out of graphics memory.', webgl: 'This browser cannot show 3D, so here is a picture instead. Try another browser or device to turn the model.' },
   },
   es: {
@@ -55,12 +57,14 @@ const W = {
     older: 'Más antiguo', younger: 'Más reciente', to: 'a', more: g => `Más de ${g}`, similar: 'fósiles parecidos', others: 'otros fósiles', and: 'y', read: 'Sigue leyendo en PaleoDex', open: 'Leer el artículo', photo: 'Foto: ', cropped: ', recortada',
     about: g => `Sobre el género ${g}`, aboutNote: 'Trata del género en general, no de la pieza que se ve arriba.', excerpt: ['Extractos del artículo de Wikipedia ', ', con licencia ', '.'], version: d => ` (versión del ${d})`, changed: 'El artículo puede haber cambiado desde entonces.', under: (g, a) => `Wikipedia trata ${g} en su artículo sobre ${a}.`, cut: '[…] indica un pasaje omitido.', inEnglish: 'Está en inglés porque no tenemos un texto en español sobre este género.', unfold: 'Leer más', fold: 'Leer menos',
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
-    describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
-    kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', photo_reconstruction: 'Reconstrucción a partir de fotos, no es un escaneo', fossil_scan: 'Escaneo de un fósil', other: 'Modelo 3D' },
+    describe: (g, p, k) => `${g} en 3D. ${p}. ${k.replace(/\.$/, '')}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
+    kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', photo_reconstruction: 'Reconstruido a partir de fotos, no es un escaneo. Los lados ocultos son una estimación.', fossil_scan: 'Escaneo de un fósil', other: 'Modelo 3D' },
+    ofCast: { relief_slab: 'Losa creada a partir de una foto de una réplica, no es un escaneo', photo_reconstruction: 'Reconstruido a partir de fotos de una réplica, no es un escaneo. Los lados ocultos son una estimación.' },
+    remarks: { 'The photographed skull is a museum reconstruction.': 'El cráneo fotografiado es una reconstrucción de museo.', 'The photographed skull is an exhibition mount.': 'El cráneo fotografiado es un montaje de exposición.' },
     labels: { 'CT scan of a museum specimen': 'Escaneo por tomografía (TC) de un ejemplar de museo', 'CT scan of a museum specimen, digitally restored': 'Escaneo por tomografía (TC) de un ejemplar de museo, con restauración digital' },
-    badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto', photo_reconstruction: 'Desde fotos' },
+    badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto', photo_reconstruction: 'Desde fotos', ofCast: 'Réplica, desde una foto' },
     pieces: { skeleton: 'Esqueleto', slab: 'Losa fósil', skull: 'Cráneo', jaw: 'Quijada', tooth: 'Diente', limb_bone: 'Hueso de extremidad', vertebra: 'Vértebra', bone: 'Hueso', exoskeleton: 'Exoesqueleto', shell: 'Concha', plant: 'Planta fósil', trackway: 'Rastro de huellas', other: 'Fósil' },
-    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado', 'foot': 'pie', 'with lower jaw': 'con mandíbula inferior', 'cranium without lower jaw': 'sin mandíbula inferior', 'hand': 'mano', 'braincase': 'neurocráneo', 'part of the skeleton': 'parte del esqueleto', 'skull and neck': 'cráneo y cuello', 'footprint': 'huella', 'egg': 'huevo', 'armour plate': 'placa ósea', 'leaf': 'hoja', 'cone': 'cono', 'seed or fruit': 'semilla o fruto', 'flower': 'flor', 'wing': 'ala', 'vertebrae': 'vértebras' },
+    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'tail club': 'maza de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado', 'foot': 'pie', 'with lower jaw': 'con mandíbula inferior', 'cranium without lower jaw': 'sin mandíbula inferior', 'hand': 'mano', 'braincase': 'neurocráneo', 'part of the skeleton': 'parte del esqueleto', 'skull and neck': 'cráneo y cuello', 'footprint': 'huella', 'egg': 'huevo', 'armour plate': 'placa ósea', 'leaf': 'hoja', 'cone': 'cono', 'seed or fruit': 'semilla o fruto', 'flower': 'flor', 'wing': 'ala', 'vertebrae': 'vértebras' },
     error: { offline: 'Sin conexión. Conéctate para cargar este modelo.', model: 'No se pudo cargar este modelo.', viewer: 'No se pudo iniciar el visor 3D.', stalled: 'Está tardando demasiado. Revisa tu conexión.', graphics: 'El dispositivo se quedó sin memoria gráfica.', webgl: 'Este navegador no puede mostrar 3D, así que aquí tienes una imagen. Prueba con otro navegador o dispositivo para girar el modelo.' },
   },
 }[LANG];
@@ -141,12 +145,15 @@ function readCatalog(c) {
     const both = /\bwith(out)? /.test(m.depicts_detail);
     const kind = Object.hasOwn(W.kind, m.kind) ? m.kind : 'other';
     // Some museum scans say more in their label, such as a digital restoration. A label not known here falls back to the kind.
-    const made = kind === 'museum_scan' && Object.hasOwn(W.labels, m.label ?? '') ? W.labels[m.label] : W.kind[kind];
+    // A model built from a photo may show a cast. Only the list of changes says so, and a cast is always called a cast.
+    const ofCast = Object.hasOwn(W.ofCast, kind) && /\b(photos? of a|shows? a) cast\b/i.test(m.changes);
+    const remark = Object.keys(W.remarks).find(r => m.changes?.includes(r));
+    const made = (kind === 'museum_scan' && Object.hasOwn(W.labels, m.label ?? '') ? W.labels[m.label] : ofCast ? W.ofCast[kind] : W.kind[kind]) + (remark ? ` ${W.remarks[remark]}` : '');
     const out = {
       key: `${m.genus}-${m.slug}`.toLowerCase(), genus: m.genus, slug: m.slug, glb: `${BASE}/${m.glb}`, bytes: m.glb_bytes, thumb: `${BASE}/${m.thumb}`,
-      code, kind, made, piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail, called: detail && both ? `${W.pieces[code]} ${detail}` : detail ?? W.pieces[code],
+      code, kind, made, badge: W.badge[ofCast ? 'ofCast' : kind], piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail, called: detail && both ? `${W.pieces[code]} ${detail}` : detail ?? W.pieces[code],
       metres: m.length_m > 0 ? m.length_m : null, orbit: str(m.camera_orbit) ?? '0deg 75deg auto', age, place: readPlace(str(m.locality)),
-      specimen: str(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), changes: /^None\b/.test(m.changes) && m.credit_required !== true ? null : str(m.changes),
+      specimen: readSpecimen(str(m.specimen)), numbered: !/^Not stated/.test(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), changes: /^None\b/.test(m.changes) && m.credit_required !== true ? null : str(m.changes),
       licence: str(m.licence), licenceUrl: link(m.licence_url), source: link(m.source_url),
     };
     out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, out.titled, m.locality, m.geologic_age].join(' '));
@@ -161,7 +168,9 @@ const byPiece = (a, b) => rank(a) - rank(b) || (b.metres ?? 0) - (a.metres ?? 0)
 // Among the pieces of one genus, as in the app: the same type of piece as a scan comes before one rebuilt from photos, whatever its size.
 const photos = m => (m.kind === 'photo_reconstruction' ? 1 : 0);
 const inGenus = (a, b) => rank(a) - rank(b) || photos(a) - photos(b) || byPiece(a, b);
-const SORTS = { piece: byPiece, az: (a, b) => byName(a, b) || inGenus(a, b), age: (a, b) => (a.age?.order ?? 1e6) - (b.age?.order ?? 1e6) || byName(a, b) || inGenus(a, b) };
+// The list itself shows the slabs built from one photo after the scans: there are hundreds of them.
+const flat = m => (m.kind === 'relief_slab' ? 1 : 0);
+const SORTS = { piece: (a, b) => flat(a) - flat(b) || byPiece(a, b), az: (a, b) => byName(a, b) || inGenus(a, b), age: (a, b) => (a.age?.order ?? 1e6) - (b.age?.order ?? 1e6) || byName(a, b) || inGenus(a, b) };
 
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -177,8 +186,10 @@ function metres(m) {      // same steps as the app
 const PERIODS = ['Cambrian', 'Ordovician', 'Silurian', 'Devonian', 'Carboniferous', 'Permian', 'Triassic', 'Jurassic', 'Cretaceous', 'Paleogene', 'Neogene', 'Quaternary'];
 const EPOCHS = ['Paleocene', 'Eocene', 'Oligocene', 'Miocene', 'Pliocene', 'Pleistocene', 'Holocene'];
 const PARTS = ['Early', 'Middle', 'Late'];
-const WITHIN = { Mississippian: 'Carboniferous', Pennsylvanian: 'Carboniferous' };
+const ERAS = ['Paleozoic', 'Mesozoic', 'Cenozoic'];
+const WITHIN = { Mississippian: 'Carboniferous', Pennsylvanian: 'Carboniferous', Paleocene: 'Paleogene', Eocene: 'Paleogene', Oligocene: 'Paleogene', Miocene: 'Neogene', Pliocene: 'Neogene', Pleistocene: 'Quaternary', Holocene: 'Quaternary' };
 const GEO_ES = {
+  Paleozoic: 'Paleozoico', Mesozoic: 'Mesozoico', Cenozoic: 'Cenozoico', Terreneuvian: 'Terreneuviense', Miaolingian: 'Miaolingiense', Furongian: 'Furongiense', Cisuralian: 'Cisuraliense', Guadalupian: 'Guadalupiense', Lopingian: 'Lopingiense',
   Cambrian: 'Cámbrico', Ordovician: 'Ordovícico', Silurian: 'Silúrico', Devonian: 'Devónico', Carboniferous: 'Carbonífero', Permian: 'Pérmico', Triassic: 'Triásico', Jurassic: 'Jurásico', Cretaceous: 'Cretácico', Paleogene: 'Paleógeno', Neogene: 'Neógeno', Quaternary: 'Cuaternario', Tertiary: 'Terciario',
   Paleocene: 'Paleoceno', Eocene: 'Eoceno', Oligocene: 'Oligoceno', Miocene: 'Mioceno', Pliocene: 'Plioceno', Pleistocene: 'Pleistoceno', Holocene: 'Holoceno', Early: 'Temprano', Middle: 'Medio', Late: 'Tardío',
   Albian: 'Albiense', Cenomanian: 'Cenomaniense', Campanian: 'Campaniense', Maastrichtian: 'Maastrichtiense', Kimmeridgian: 'Kimmeridgiense',
@@ -187,21 +198,32 @@ const GEO_ES = {
 const geo = s => (LANG === 'es' && GEO_ES[s]) || s;
 const period = geo;
 
-// "Mesozoic / Jurassic / Late / Kimmeridgian" → Late Jurassic (Kimmeridgian). Null when the record gives no age.
+// "Arikareean Early" → Early Arikareean.
+function stageName(s) {
+  const [, name, part] = s.match(/^(\w+) (Early|Middle|Late|zone)$/) ?? [];
+  if (!part || (part === 'zone' && LANG === 'en')) return geo(s);
+  return part === 'zone' ? `zona de ${name}` : LANG === 'es' ? `${geo(name)} ${geo(part)}` : `${part} ${name}`;
+}
+
+// "Mesozoic / Jurassic / Late / Kimmeridgian" → Late Jurassic (Kimmeridgian), "Jurassic / UpperJurassic" → Late Jurassic.
+// An era alone stays an era. Null when the record gives no age.
 function readAge(text) {
   if (!text) return null;
   const spans = text.split(/\s+to\s+/).map(s => s.split('/').map(t => t.trim()).filter(Boolean)).filter(s => s.length).map(tokens => {
     const names = [];
     for (const t of tokens) {
-      if (/^(Paleozoic|Mesozoic|Cenozoic)$/.test(t)) continue;
-      if (PARTS.includes(t) && names.length) names.at(-1).part = t; else names.push({ name: t });
+      if (ERAS.includes(t)) continue;
+      const [, level, name] = t.match(/^(Lower|Middle|Upper)([A-Z][a-z]+)$/) ?? [];
+      if (level) names.push({ name, part: PARTS[['Lower', 'Middle', 'Upper'].indexOf(level)] });
+      else if (PARTS.includes(t) && names.length) names.at(-1).part = t; else names.push({ name: t });
     }
-    const known = n => PERIODS.includes(n.name) || EPOCHS.includes(n.name) || n.name in WITHIN || n.name === 'Tertiary';
+    const known = n => PERIODS.includes(n.name) || n.name in WITHIN || n.name === 'Tertiary', era = !names.length && tokens.find(t => ERAS.includes(t));
+    if (era) return { label: geo(era), stage: '', period: null, order: 9e5 };
     const main = names.findLast(known);
     if (!main) return null;
     const label = !main.part ? geo(main.name) : LANG === 'es' ? `${geo(main.name)} ${geo(main.part)}` : `${main.part} ${main.name}`;
     const p = names.map(n => WITHIN[n.name] ?? n.name).find(n => PERIODS.includes(n)) ?? null;
-    return { label, stage: names.slice(names.indexOf(main) + 1).map(n => geo(n.name)).join(', '), period: p,
+    return { label, stage: names.slice(names.indexOf(main) + 1).map(n => stageName(n.name)).join(', '), period: p,
       order: p ? PERIODS.indexOf(p) * 100 + (EPOCHS.indexOf(main.name) + 1) * 10 + PARTS.indexOf(main.part) + 1 : 9e5 };
   });
   if (!spans.length || spans.includes(null)) return { short: text, long: text, period: null, order: 9e5 };
@@ -209,14 +231,27 @@ function readAge(text) {
 }
 
 const PLACE_ES = { 'United States': 'Estados Unidos', 'New Zealand': 'Nueva Zelanda', 'South Africa': 'Sudáfrica', France: 'Francia', Morocco: 'Marruecos', Peru: 'Perú', Panama: 'Panamá', Oregon: 'Oregón', 'New Mexico': 'Nuevo México', 'North Carolina': 'Carolina del Norte', 'South Dakota': 'Dakota del Sur', 'West Virginia': 'Virginia Occidental', 'Orange Free State': 'Estado Libre de Orange',
-  Germany: 'Alemania', 'United Kingdom': 'Reino Unido', England: 'Inglaterra', Scotland: 'Escocia', Wales: 'Gales', Ireland: 'Irlanda', Canada: 'Canadá', Mexico: 'México', Brazil: 'Brasil', Russia: 'Rusia', Spain: 'España', Italy: 'Italia', Belgium: 'Bélgica', Switzerland: 'Suiza', Luxembourg: 'Luxemburgo', Netherlands: 'Países Bajos', Hungary: 'Hungría', Poland: 'Polonia', 'Czech Republic': 'República Checa', Turkey: 'Turquía', Lebanon: 'Líbano', Sweden: 'Suecia', Norway: 'Noruega', Denmark: 'Dinamarca', Greenland: 'Groenlandia', Japan: 'Japón', Egypt: 'Egipto', Algeria: 'Argelia', Tunisia: 'Túnez', Niger: 'Níger', Kenya: 'Kenia', Ethiopia: 'Etiopía', Kazakhstan: 'Kazajistán', Pennsylvania: 'Pensilvania', 'New Jersey': 'Nueva Jersey', 'New York': 'Nueva York', 'South Carolina': 'Carolina del Sur', 'North Dakota': 'Dakota del Norte' };
+  Germany: 'Alemania', 'United Kingdom': 'Reino Unido', England: 'Inglaterra', Scotland: 'Escocia', Wales: 'Gales', Ireland: 'Irlanda', Canada: 'Canadá', Mexico: 'México', Brazil: 'Brasil', Russia: 'Rusia', Spain: 'España', Italy: 'Italia', Belgium: 'Bélgica', Switzerland: 'Suiza', Luxembourg: 'Luxemburgo', Netherlands: 'Países Bajos', Hungary: 'Hungría', Poland: 'Polonia', 'Czech Republic': 'República Checa', Turkey: 'Turquía', Lebanon: 'Líbano', Sweden: 'Suecia', Norway: 'Noruega', Denmark: 'Dinamarca', Greenland: 'Groenlandia', Japan: 'Japón', Egypt: 'Egipto', Algeria: 'Argelia', Tunisia: 'Túnez', Niger: 'Níger', Kenya: 'Kenia', Ethiopia: 'Etiopía', Kazakhstan: 'Kazajistán', Pennsylvania: 'Pensilvania', 'New Jersey': 'Nueva Jersey', 'New York': 'Nueva York', 'South Carolina': 'Carolina del Sur', 'North Dakota': 'Dakota del Norte',
+  USA: 'Estados Unidos', UK: 'Reino Unido', Holland: 'Holanda', Czechia: 'Chequia', Ukraine: 'Ucrania', Kyrgyzstan: 'Kirguistán', Antarctica: 'Antártida', 'Svalbard and Jan Mayen': 'Svalbard y Jan Mayen',
+  Bavaria: 'Baviera', Bayern: 'Baviera', Hessen: 'Hesse', 'Rhineland-Palatinate': 'Renania-Palatinado', 'North Rhine-Westphalia': 'Renania del Norte-Westfalia', 'Nordrhein-Westfalen': 'Renania del Norte-Westfalia', 'Baden-Württemberg': 'Baden-Wurtemberg', 'Baden-Wuerttemberg': 'Baden-Wurtemberg', Niedersachsen: 'Baja Sajonia', Saarland: 'Sarre', Limburg: 'Limburgo', Gelderland: 'Güeldres', Skåne: 'Escania',
+  'Basse-Normandie': 'Baja Normandía', Auvergne: 'Auvernia', 'Rhône-Alpes': 'Ródano-Alpes', Bordeaux: 'Burdeos', Paris: 'París', Prague: 'Praga', 'St. Petersburg': 'San Petersburgo', Veneto: 'Véneto', 'South Moravian Region': 'Región de Moravia Meridional', 'Isle of Skye': 'Isla de Skye', 'Leicestershire and Warwickshire': 'Leicestershire y Warwickshire',
+  'British Columbia': 'Columbia Británica', 'Nova Scotia': 'Nueva Escocia', Newfoundland: 'Terranova', 'Kenai Peninsula': 'Península de Kenai', 'Gaspe Peninsula': 'Península de Gaspé', 'Western Australia': 'Australia Occidental', 'Victoria State': 'Estado de Victoria', 'Northern Cape': 'Cabo del Norte', 'Cape Prov': 'Provincia del Cabo', 'southern Namibia': 'sur de Namibia', 'Espiritu Santo': 'Espíritu Santo', 'Northeastern Part': 'parte nororiental', 'Osaka and Hokkaido': 'Osaka y Hokkaido', 'Awaji Island': 'Isla Awaji', 'Tenere Desert': 'Desierto del Teneré', 'Anti Atlas Mountains': 'Antiatlas',
+  'Seymour Island': 'Isla Seymour', 'Snow Hill Island': 'Isla Cerro Nevado', 'central Transantarctic Mountains': 'centro de los montes Transantárticos', 'southern Victoria Land': 'sur de la Tierra de Victoria', 'Queen Maud Range': 'Montañas de la Reina Maud' };
+const NO_PLACE = /^(Espagne|pal\.?|carr\.|ESP|Earth|unrecorded|unknown or invalid)$/;
+// Museum records carry codes ("Eichstätt =loc<BY<D, pal."), field labels ("Township: ") and the same name twice. Those go; the names stay.
 function readPlace(text) {
   if (!text) return null;
-  const parts = text.split(', ');
-  if (parts.length > 1 && /^(North America|South America|Africa|Europe|Asia|Oceania|Antarctica)$/.test(parts.at(-1))) parts.pop();
-  if (LANG === 'en') return parts.join(', ');
-  return parts.map(p => PLACE_ES[p] ?? p.replace(/^(.+) County$/, 'Condado de $1').replace(/^(.+) Province$/, 'Provincia de $1')).join(', ');
+  let parts = text.replace(/\s*\[=[^\]]*\]/g, '').replace(/\b(Nearest Named Place|Township): /g, '').split(/, |; |\|/)
+    .map(p => p.replace(/\s*=\S.*$/, '').replace(/\s*[\w.-]*<.*$/, '').replace(/^\[(.+)\]$/, '$1').trim()).filter(p => p && !NO_PLACE.test(p));
+  if (parts.length > 1 && /^(North America|South America|Africa|Europe|Asia|Oceania)$/.test(parts.at(-1))) parts.pop();
+  if (LANG === 'es') parts = parts.map(p => PLACE_ES[p] ?? p.replace(/^(.+) County$/, 'Condado de $1').replace(/^(.+) Province$/, 'Provincia de $1').replace(/^[Nn]ear (?=[A-Z])/, 'cerca de '));
+  const names = parts.map(fold), last = names.length - 1;
+  return cap(parts.filter((p, i) => i === last || (names[i] !== names[last] && names.indexOf(names[i]) === i)).join(', ')) || null;
 }
+
+// A piece without a number is described in English. The set phrases are translated; names of animals, people and museums stay.
+const SPECIMEN_ES = [[/^Not stated at the source$/, 'No indicado en la fuente'], [/^Skull cast of /, 'Réplica del cráneo de '], [/^Skull cast,? /, 'Réplica de un cráneo, '], [/^Skull of a juvenile$/, 'Cráneo de un ejemplar joven'], [/^Skull of /, 'Cráneo de '], [/^Skull reconstruction, /, 'Reconstrucción de un cráneo, '], [/^Skull mount, exhibition at the /, 'Montaje de un cráneo, exposición en el '], [/^Skull,? (?![a-z])/, 'Cráneo, '], [/^Cast of /, 'Réplica de '], [/^Cast, /, 'Réplica, '], [/^Tail club, /, 'Maza de la cola, '], [/^Front limb, /, 'Extremidad anterior, '], [/^Front foot of /, 'Pie delantero de '], [/^Foot of /, 'Pie de '], [/^Claw of /, 'Garra de '], [/^Tooth of /, 'Diente de '], [/^Replica skeleton, /, 'Réplica de un esqueleto, '], [/^Reconstructed skull, /, 'Cráneo reconstruido, '], [/ \(cast\)$/, ' (réplica)'], [/^(SPbU|Sauriermuseum Aathal) cast$/, 'Réplica, $1'], [/ \(holotype\)$/, ' (holotipo)'], [/, holotype$/, ', holotipo'], [/, skull and neck$/, ', cráneo y cuello'], [/, seen from above$/, ', visto desde arriba'], [/, displayed at the /, ', expuesto en el ']];
+const readSpecimen = s => (LANG === 'es' && s ? SPECIMEN_ES.reduce((t, [from, to]) => t.replace(from, to), s) : s);
 
 // ── Small helpers ────────────────────────────────────────────────────────────────────────────────
 // Text always goes in as text, never as HTML, because it comes from a fetched file.
@@ -272,12 +307,12 @@ function card(m) {
   return el('a', { class: 'mcard', href: modelUrl(m), 'data-key': m.key },
     el('span', { class: 'mcard-pic' },
       el('img', { src: m.thumb, alt: '', width: 512, height: 512, loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() }),
-      W.badge[m.kind] && el('span', { class: 'mcard-badge' }, W.badge[m.kind])),
+      m.badge && el('span', { class: 'mcard-badge' }, m.badge)),
     el('span', { class: 'mcard-name', style: `--n:${m.genus.length}` }, m.genus),
     el('span', { class: 'mcard-piece' }, m.piece + (m.detail ? ` · ${m.detail}` : '')),
     m.age && el('span', { class: 'mcard-age' }, m.age.short),
     m.titled && el('span', { class: 'mcard-age' }, `${W.titled}: ${m.titled}`),   // why a search for the museum's name finds this one
-    twin && el('span', { class: 'mcard-age' }, m.specimen));
+    twin && m.numbered && el('span', { class: 'mcard-age' }, m.specimen));
 }
 
 function chips(name, legend, options) {
@@ -481,11 +516,11 @@ async function aboutGenus(box, genus) {
 }
 
 function timeline(p) {
-  const i = PERIODS.indexOf(p), last = PERIODS.length - 1;
+  const i = PERIODS.indexOf(p), last = PERIODS.length - 1, room = LANG === 'es' ? 4 : 3;   // the Spanish words at the two ends are longer
   const at = i === 0 ? 'left:0;transform:none' : i === last ? 'right:0;transform:none' : `left:${((i + 0.5) / PERIODS.length * 100).toFixed(1)}%`;
   return el('span', { class: 'time' },
     el('span', { class: 'time-bar', 'aria-hidden': 'true' }, PERIODS.map(x => el('i', { class: x === p ? 'on' : null, title: period(x) }))),
-    el('span', { class: 'time-ends' }, el('span', { class: i < 3 && 'gone' }, W.older), el('b', { style: at }, period(p)), el('span', { class: i > last - 3 && 'gone' }, W.younger)));
+    el('span', { class: 'time-ends' }, el('span', { class: i < room && 'gone' }, W.older), el('b', { style: at }, period(p)), el('span', { class: i > last - room && 'gone' }, W.younger)));
 }
 
 // ── The viewer. One at a time: closing it removes the model from memory. ─────────────────────────
