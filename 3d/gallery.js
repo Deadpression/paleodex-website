@@ -32,9 +32,10 @@ const W = {
     title: (g, p) => `${g} in 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} in 3D. ${p}. ${k}. Turn it, zoom in, and see the specimen, credit and licence.`,
     kind: { museum_scan: 'Scan of a museum specimen', cast_scan: 'Scan of a museum cast, not the original fossil', relief_slab: 'Slab built from a photo, not a scan', other: '3D model' },
+    labels: { 'CT scan of a museum specimen': 'CT scan of a museum specimen', 'CT scan of a museum specimen, digitally restored': 'CT scan of a museum specimen, digitally restored' },
     badge: { cast_scan: 'Cast', relief_slab: 'From a photo' },
     pieces: { skeleton: 'Skeleton', slab: 'Fossil slab', skull: 'Skull', jaw: 'Jaw', tooth: 'Tooth', limb_bone: 'Limb bone', vertebra: 'Vertebra', bone: 'Bone', exoskeleton: 'Exoskeleton', shell: 'Shell', plant: 'Fossil plant', trackway: 'Trackway', other: 'Fossil' },
-    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton' },
+    details: { 'bone fragment': 'bone fragment', 'claw': 'claw', 'mandible (lower jaw)': 'lower jaw', 'maxilla (upper jaw)': 'upper jaw', 'femur': 'femur', 'humerus': 'humerus', 'tibia': 'tibia', 'sternum (breastbone)': 'breastbone', 'rib': 'rib', 'pelvis': 'pelvis', 'horn core': 'horn core', 'part of a skull': 'part of a skull', 'snout (front of the skull)': 'snout', 'tail spike': 'tail spike', 'test (sea-urchin shell)': 'sea-urchin shell', 'sea-urchin shell and spines on rock': 'sea-urchin shell and spines on rock', 'mounted skeleton': 'mounted skeleton', 'foot': 'foot', 'with lower jaw': 'with lower jaw', 'cranium without lower jaw': 'without lower jaw' },
     error: { offline: 'You are offline. Reconnect to load this model.', model: 'This model could not be loaded.', viewer: 'The 3D viewer could not start.', stalled: 'This is taking too long. Check your connection.', graphics: 'This device ran out of graphics memory.', webgl: 'This browser cannot show 3D, so here is a picture instead. Try another browser or device to turn the model.' },
   },
   es: {
@@ -56,9 +57,10 @@ const W = {
     title: (g, p) => `${g} en 3D: ${p} — PaleoDex`,
     describe: (g, p, k) => `${g} en 3D. ${p}. ${k}. Gíralo, acércate y consulta el ejemplar, el crédito y la licencia.`,
     kind: { museum_scan: 'Escaneo de un ejemplar de museo', cast_scan: 'Escaneo de una réplica de museo, no del fósil original', relief_slab: 'Losa creada a partir de una foto, no es un escaneo', other: 'Modelo 3D' },
+    labels: { 'CT scan of a museum specimen': 'Escaneo por tomografía (TC) de un ejemplar de museo', 'CT scan of a museum specimen, digitally restored': 'Escaneo por tomografía (TC) de un ejemplar de museo, con restauración digital' },
     badge: { cast_scan: 'Réplica', relief_slab: 'Desde una foto' },
     pieces: { skeleton: 'Esqueleto', slab: 'Losa fósil', skull: 'Cráneo', jaw: 'Quijada', tooth: 'Diente', limb_bone: 'Hueso de extremidad', vertebra: 'Vértebra', bone: 'Hueso', exoskeleton: 'Exoesqueleto', shell: 'Concha', plant: 'Planta fósil', trackway: 'Rastro de huellas', other: 'Fósil' },
-    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado' },
+    details: { 'bone fragment': 'fragmento de hueso', 'claw': 'garra', 'mandible (lower jaw)': 'mandíbula inferior', 'maxilla (upper jaw)': 'maxilar superior', 'femur': 'fémur', 'humerus': 'húmero', 'tibia': 'tibia', 'sternum (breastbone)': 'esternón', 'rib': 'costilla', 'pelvis': 'pelvis', 'horn core': 'núcleo óseo del cuerno', 'part of a skull': 'parte de un cráneo', 'snout (front of the skull)': 'hocico', 'tail spike': 'púa de la cola', 'test (sea-urchin shell)': 'caparazón de erizo de mar', 'sea-urchin shell and spines on rock': 'caparazón y púas de erizo de mar sobre roca', 'mounted skeleton': 'esqueleto montado', 'foot': 'pie', 'with lower jaw': 'con mandíbula inferior', 'cranium without lower jaw': 'sin mandíbula inferior' },
     error: { offline: 'Sin conexión. Conéctate para cargar este modelo.', model: 'No se pudo cargar este modelo.', viewer: 'No se pudo iniciar el visor 3D.', stalled: 'Está tardando demasiado. Revisa tu conexión.', graphics: 'El dispositivo se quedó sin memoria gráfica.', webgl: 'Este navegador no puede mostrar 3D, así que aquí tienes una imagen. Prueba con otro navegador o dispositivo para girar el modelo.' },
   },
 }[LANG];
@@ -135,12 +137,16 @@ function readCatalog(c) {
     const code = RANK.includes(m.depicts) ? m.depicts : 'other';
     // Sometimes the detail is the whole name: "Skeleton · mounted skeleton" says the same thing twice.
     const alone = detail && /mounted|sea-urchin/.test(m.depicts_detail);
+    // "With lower jaw" says nothing without the piece it belongs to, so the page title gives both.
+    const both = /\bwith(out)? /.test(m.depicts_detail);
     const kind = Object.hasOwn(W.kind, m.kind) ? m.kind : 'other';
+    // Some museum scans say more in their label, such as a digital restoration. A label not known here falls back to the kind.
+    const made = kind === 'museum_scan' && Object.hasOwn(W.labels, m.label ?? '') ? W.labels[m.label] : W.kind[kind];
     const out = {
       key: `${m.genus}-${m.slug}`.toLowerCase(), genus: m.genus, slug: m.slug, glb: `${BASE}/${m.glb}`, bytes: m.glb_bytes, thumb: `${BASE}/${m.thumb}`,
-      code, kind, piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail,
+      code, kind, made, piece: alone ? cap(detail) : W.pieces[code], detail: alone ? null : detail, called: detail && both ? `${W.pieces[code]} ${detail}` : detail ?? W.pieces[code],
       metres: m.length_m > 0 ? m.length_m : null, orbit: str(m.camera_orbit) ?? '0deg 75deg auto', age, place: readPlace(str(m.locality)),
-      specimen: str(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), creditRequired: m.credit_required === true, changes: str(m.changes),
+      specimen: str(m.specimen), titled: str(m.title_at_source), doubt: DOUBT[m.specimen]?.[0] === m.genus ? DOUBT[m.specimen][1] : null, credit: str(m.credit), changes: /^None\b/.test(m.changes) && m.credit_required !== true ? null : str(m.changes),
       licence: str(m.licence), licenceUrl: link(m.licence_url), source: link(m.source_url),
     };
     out.text = fold([out.genus, out.piece, W.pieces[code], detail, age?.long, age?.period && period(age.period), out.place, out.specimen, out.titled, m.locality, m.geologic_age].join(' '));
@@ -262,7 +268,7 @@ function card(m) {
     el('span', { class: 'mcard-pic' },
       el('img', { src: m.thumb, alt: '', width: 512, height: 512, loading: 'lazy', decoding: 'async', onerror: e => e.target.remove() }),
       W.badge[m.kind] && el('span', { class: 'mcard-badge' }, W.badge[m.kind])),
-    el('span', { class: 'mcard-name' }, m.genus),
+    el('span', { class: 'mcard-name', style: `--n:${m.genus.length}` }, m.genus),
     el('span', { class: 'mcard-piece' }, m.piece + (m.detail ? ` · ${m.detail}` : '')),
     m.age && el('span', { class: 'mcard-age' }, m.age.short),
     m.titled && el('span', { class: 'mcard-age' }, `${W.titled}: ${m.titled}`),   // why a search for the museum's name finds this one
@@ -366,14 +372,14 @@ function modelPage(m) {
   origin = [
     row(W.credit, m.credit),
     row(W.licence, m.licence && (m.licenceUrl ? out(m.licenceUrl, m.licence) : m.licence)),
-    m.creditRequired && row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
+    row(W.changes, m.changes && el('span', { lang: 'en' }, m.changes)),
     row(W.source, m.source && out(m.source, /^https:\/\/n2t\.net\//.test(m.source) ? W.museumRecord : W.viewSource)),
   ].filter(Boolean);
   const stage = el('div', { class: 'stage' }), about = el('section', { class: 'genus', hidden: true });
   modelBox.replaceChildren(
     el('p', { class: 'crumb' }, el('a', { href: LANG === 'es' ? '/es/' : '/' }, 'PaleoDex'), ' → ', el('a', { href: indexUrl, 'data-back': '' }, W.allModels), ` → ${m.genus}`),
     el('div', { class: 'one' },
-      el('header', { class: 'one-head' }, el('h1', { tabindex: '-1' }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, W.kind[m.kind]), m.doubt && el('p', { class: 'one-kind' }, m.doubt)),
+      el('header', { class: 'one-head' }, el('h1', { tabindex: '-1', style: `--n:${m.genus.length}` }, m.genus), el('p', { class: 'one-piece' }, name), el('p', { class: 'one-kind' }, m.made), m.doubt && el('p', { class: 'one-kind' }, m.doubt)),
       el('div', { class: 'one-view' }, stage, el('div', { class: 'under' }, el('nav', { class: 'steps' }, step(order[at - 1], 'prev'), step(order[at + 1], 'next')), share)),
       el('dl', { class: 'facts one-facts' },
         row(W.size, m.metres && metres(m.metres)),
@@ -615,9 +621,8 @@ function route(moved) {
   } else {
     if (id !== m.key) history.replaceState(null, '', modelUrl(m));
     modelPage(m);
-    const name = m.detail ?? m.piece;
-    document.title = W.title(m.genus, name.toLowerCase());
-    document.querySelector('meta[name=description]').content = W.describe(m.genus, cap(name), W.kind[m.kind]) + (m.doubt ? ` ${m.doubt}` : '');
+    document.title = W.title(m.genus, m.called.toLowerCase());
+    document.querySelector('meta[name=description]').content = W.describe(m.genus, cap(m.called), m.made) + (m.doubt ? ` ${m.doubt}` : '');
   }
   languageLinks();
   if (moved) { scrollTo({ top: 0, behavior: 'instant' }); modelBox.querySelector('h1, h2')?.focus({ preventScroll: true }); }
