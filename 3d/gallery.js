@@ -158,7 +158,10 @@ const museumGenus = m => m.titled?.split(' ')[0];   // only where the museum's n
 const rank = m => { const i = RANK.indexOf(m.code); return i < 0 ? RANK.length : i; };
 const byName = (a, b) => (a.genus < b.genus ? -1 : a.genus > b.genus ? 1 : 0);
 const byPiece = (a, b) => rank(a) - rank(b) || (b.metres ?? 0) - (a.metres ?? 0) || byName(a, b) || (a.slug < b.slug ? -1 : 1);
-const SORTS = { piece: byPiece, az: (a, b) => byName(a, b) || byPiece(a, b), age: (a, b) => (a.age?.order ?? 1e6) - (b.age?.order ?? 1e6) || byName(a, b) || byPiece(a, b) };
+// Among the pieces of one genus, as in the app: the same type of piece as a scan comes before one rebuilt from photos, whatever its size.
+const photos = m => (m.kind === 'photo_reconstruction' ? 1 : 0);
+const inGenus = (a, b) => rank(a) - rank(b) || photos(a) - photos(b) || byPiece(a, b);
+const SORTS = { piece: byPiece, az: (a, b) => byName(a, b) || inGenus(a, b), age: (a, b) => (a.age?.order ?? 1e6) - (b.age?.order ?? 1e6) || byName(a, b) || inGenus(a, b) };
 
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -353,11 +356,11 @@ function distance(a, b) {
 function findModel(id) {
   const key = id.toLowerCase();
   // The whole address first; a genus alone (?m=bison) opens its best piece, the same one the app shows.
-  const exact = models.find(m => m.key === key) ?? models.filter(m => m.genus.toLowerCase() === key).sort(byPiece)[0];
+  const exact = models.find(m => m.key === key) ?? models.filter(m => m.genus.toLowerCase() === key).sort(inGenus)[0];
   if (exact) return exact;
   // An address from before the catalog corrected a genus: the specimen in it is still the same, or the name is the museum's.
   const before = models.filter(m => /^[a-z]+$/.test(key.slice(0, -m.slug.length - 1)) && key.endsWith(`-${m.slug.toLowerCase()}`));
-  return (before.length === 1 ? before[0] : models.filter(m => museumGenus(m)?.toLowerCase() === key).sort(byPiece)[0]) ?? null;
+  return (before.length === 1 ? before[0] : models.filter(m => museumGenus(m)?.toLowerCase() === key).sort(inGenus)[0]) ?? null;
 }
 
 function modelPage(m) {
@@ -404,7 +407,7 @@ function modelPage(m) {
 // nearest age, then the nearest place. Only if the type runs out, other types by age and place. The catalog names no animal groups, so
 // none are used, and the title says "similar" only when every added piece is of the same type.
 function morePieces(m) {
-  const family = models.filter(o => o !== m && o.genus === m.genus).sort(byPiece), here = m.place?.split(', ') ?? [];
+  const family = models.filter(o => o !== m && o.genus === m.genus).sort(inGenus), here = m.place?.split(', ') ?? [];
   const part = o => (o.piece === m.piece && o.detail === m.detail ? 0 : 1);
   const years = o => (o.age?.period && m.age?.period ? Math.abs(o.age.order - m.age.order) : 1e6);
   const near = o => o.place?.split(', ').filter(p => here.includes(p)).length ?? 0;
